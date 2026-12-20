@@ -15,8 +15,8 @@ export default defineConfig({
       manifest: {
         name: "My English Companion",
         short_name: "Companion",
-        theme_color: "#164b3e",
-        background_color: "#faf7ee",
+        theme_color: "#123e43",
+        background_color: "#f6f6f1",
         display: "standalone",
         start_url: "/",
         icons: [192, 512].map((n) => ({
@@ -26,9 +26,11 @@ export default defineConfig({
         })),
       },
       workbox: {
-        navigateFallbackAllowlist: [/^\/(?:\?.*)?$/],
+        navigateFallbackAllowlist: [
+          /^\/(?:welcome|tutor|journey|lesson|practise|studio|activity|progress|profile)?(?:\?.*)?$/,
+        ],
         globPatterns: [
-          "assets/*.{js,css,woff2}",
+          "assets/*.{js,css,woff2,svg}",
           "index.html",
           "registerSW.js",
           "icon-192.png",

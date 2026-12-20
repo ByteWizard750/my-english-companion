@@ -1,0 +1,474 @@
+:root {
+  --ink: #132f36;
+  --violet: #00625b;
+  --line: #d9e1de;
+  background: #f5f6f2;
+  color: var(--ink);
+}
+p,
+small {
+  color: #485f62;
+}
+.brand span,
+.primary,
+.mic {
+  background: #00655f;
+  color: white;
+  box-shadow: none;
+}
+.primary {
+  border-radius: 13px;
+  padding: 14px 19px;
+}
+.active,
+.language,
+.hint,
+[aria-pressed="true"],
+.slots button {
+  background: #dfefeb;
+  color: #00544e;
+  border-color: #36837b;
+}
+.active svg {
+  fill: #c6e7db;
+}
+summary {
+  color: #125c57;
+}
+progress::-webkit-progress-bar {
+  background: #dce6e3;
+}
+progress::-webkit-progress-value {
+  background: #007770;
+}
+section,
+.row {
+  border-radius: 16px;
+}
+.stage,
+.academy,
+.faculty {
+  background: radial-gradient(circle at 68% 42%, #487477, #163f46 65%, #10333a);
+  box-shadow: none;
+}
+.stage b {
+  background: #10373b;
+}
+.academy {
+  position: relative;
+  border-radius: 24px;
+  isolation: isolate;
+  overflow: hidden;
+  color: #fff;
+  padding: clamp(18px, 4vw, 42px);
+  margin-top: 22px;
+}
+.academy:before,
+.faculty:before {
+  content: "";
+  position: absolute;
+  width: 46%;
+  aspect-ratio: 1;
+  right: 2%;
+  bottom: -3%;
+  border-radius: 50%;
+  background: #e7bb7526;
+  border: 1px solid #ffdda85c;
+  box-shadow:
+    0 0 0 16px #d3ecdc0a,
+    0 0 0 38px #eeffed0a;
+  z-index: -1;
+}
+.academy .maya {
+  position: absolute;
+  width: 45%;
+  right: 2%;
+  max-width: 375px;
+  bottom: 0;
+  z-index: -1;
+}
+.lessoncopy {
+  width: 57%;
+}
+.academy h2 {
+  font-size: clamp(1.7rem, 4vw, 3rem);
+  margin: 20px 0 10px;
+}
+.academy p,
+.academy small,
+.faculty small {
+  color: #e5efea;
+}
+.academy .primary {
+  background: #ffda88;
+  color: #12363d;
+  margin-top: 24px;
+}
+.eyeline,
+.kicker {
+  font-size: 0.82rem;
+  letter-spacing: 0.04em;
+  color: #ffdc92;
+}
+.kicker {
+  color: #17665d;
+}
+.classroom {
+  max-width: 950px;
+  margin: auto;
+}
+.classgrid {
+  display: grid;
+  grid-template-columns: 32% 1fr;
+  gap: 26px;
+  margin-top: 22px;
+}
+.classgrid article {
+  background: white;
+  border: 1px solid var(--line);
+  padding: clamp(16px, 2.5vw, 30px);
+  border-radius: 21px;
+  min-width: 0;
+  animation: enter 0.3s;
+}
+.classgrid h1 {
+  font-size: 1.4rem;
+}
+.classroom h2 {
+  margin: 16px 0;
+  font-size: 1.4rem;
+  line-height: 1.35;
+}
+.classroom progress {
+  height: 5px;
+}
+.classgrid .primary {
+  width: 100%;
+  margin: 13px 0 5px;
+}
+.faculty {
+  position: sticky;
+  top: 18px;
+  align-self: start;
+  isolation: isolate;
+  overflow: hidden;
+  border-radius: 21px;
+  color: white;
+}
+.faculty:before {
+  width: 90%;
+  bottom: 25%;
+  right: 5%;
+}
+.faculty > div {
+  background: #12363d;
+  padding: 16px;
+}
+.blackboard {
+  margin: 14px 0 8px;
+  padding: 12px 20px 20px;
+  background: linear-gradient(130deg, #183a42, #102b35);
+  border-radius: 17px;
+  color: white;
+}
+.blackboard small,
+.blackboard .quiet,
+.blackboard .listen span {
+  color: #fff;
+}
+.blocks,
+.timeline,
+.example,
+.courseLink {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.blocks > div {
+  background: #e1f4e7;
+  color: #12483b;
+  padding: 10px 12px;
+  font-weight: 800;
+  border-radius: 10px;
+  animation: enter 0.55s both;
+}
+.blocks > div:nth-child(even) {
+  background: #ffe3a3;
+  color: #653a01;
+  animation-delay: 0.2s;
+}
+.blocks > div:nth-child(3n) {
+  background: #dee5fd;
+  color: #283665;
+  animation-delay: 0.35s;
+}
+.blocks > div:nth-child(4) {
+  animation-delay: 0.48s;
+}
+.blocks small {
+  color: inherit;
+  font-size: 0.72rem;
+  font-weight: 600;
+}
+.timeline {
+  margin-top: 20px;
+  border-top: 1px solid #618185;
+  justify-content: space-around;
+}
+.timeline button {
+  padding: 0 9px;
+  border-radius: 0 0 10px 10px;
+  font-size: 0.9rem;
+}
+.timeline [aria-pressed="true"] {
+  background: #ffda88;
+  color: #173b3f;
+}
+.example {
+  justify-content: space-between;
+  animation: enter 0.4s;
+  font-size: 1.08rem;
+  font-weight: 700;
+}
+.compare {
+  border-top: 1px solid #537079;
+  padding-top: 12px;
+  margin-top: 12px;
+  color: #ffdfa2;
+  font-size: 0.95rem;
+}
+.contrast {
+  color: var(--ink);
+}
+.contrast svg,
+.greeting .head,
+.explaining .head {
+  animation: nod 1.55s infinite alternate;
+}
+.correcting .head {
+  animation: ponder 2s infinite alternate;
+}
+.explaining .mouth {
+  animation: say 0.6s alternate 5;
+}
+.stats,
+.pantry {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(105px, 1fr));
+  gap: 9px;
+  margin: 20px 0;
+}
+.stats > div,
+.pantry button {
+  background: white;
+  border-radius: 14px;
+  padding: 12px;
+  border: 1px solid var(--line);
+}
+.stats strong {
+  font-size: 1.6rem;
+}
+.pantry {
+  grid-template-columns: repeat(5, 1fr);
+}
+.pantry button {
+  flex-direction: column;
+  padding: 4px;
+  font-size: 0.8rem;
+}
+.utensil {
+  width: 54px;
+  color: #07645e;
+  max-width: 100%;
+}
+.syllabus {
+  border-left: 3px dashed #9bbeba;
+  padding-left: 18px;
+  margin-left: 8px;
+}
+.syllabus section {
+  position: relative;
+}
+.syllabus section:before {
+  content: "";
+  position: absolute;
+  left: -29px;
+  top: 27px;
+  border-radius: 50%;
+  width: 18px;
+  height: 18px;
+  background: #18675f;
+  border: 4px solid #daeae6;
+}
+.syllabus h2,
+.outlineList h2 {
+  margin: 6px 0;
+}
+.courseLink {
+  border-top: 1px solid var(--line);
+  padding: 18px 0;
+  margin-top: 12px;
+  flex-wrap: nowrap;
+}
+.courseLink > div {
+  flex: 1;
+}
+.courseLink > span {
+  background: #ecf4f0;
+  padding: 11px;
+  border-radius: 12px;
+  font-weight: 800;
+}
+.courseLink.now > span {
+  background: #10625e;
+  color: white;
+}
+.courseLink b {
+  font-size: 0.86rem;
+  color: #05635b;
+}
+@media (max-width: 740px) {
+  .classgrid {
+    display: block;
+    margin-top: 10px;
+  }
+  .faculty {
+    display: flex;
+    align-items: center;
+    position: relative;
+    top: 0;
+    border-radius: 17px 17px 0 0;
+  }
+  .faculty .maya {
+    width: 95px;
+  }
+  .faculty > div {
+    background: none;
+  }
+  .faculty:before {
+    display: none;
+  }
+  .classgrid article {
+    border-radius: 0 0 17px 17px;
+  }
+  .oral .faculty .maya {
+    width: 136px;
+  }
+  .academy .maya {
+    width: 53%;
+    right: -6%;
+    bottom: 58px;
+  }
+  .academy:before {
+    bottom: 64px;
+  }
+  .academy .primary {
+    width: 100%;
+  }
+  .lessoncopy {
+    width: 62%;
+  }
+  .academy h2 {
+    margin-top: 14px;
+  }
+  .academy p {
+    font-size: 0.95rem;
+  }
+  .blackboard {
+    padding: 5px 12px 14px;
+  }
+  .blocks > div {
+    padding: 7px 9px;
+  }
+  .blocks {
+    gap: 5px;
+  }
+  .pantry {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .classroom .between > b {
+    font-size: 0.97rem;
+  }
+  .classroom .between .quiet {
+    font-size: 0.87rem;
+  }
+  .classroom .bank,
+  .classroom label {
+    margin: 4px 0;
+  }
+  .classroom .assist .hint {
+    max-width: 100%;
+  }
+  .classroom .between:has(.assist) {
+    flex-wrap: wrap;
+  }
+}
+@media (min-width: 741px) {
+  .academy {
+    min-height: 333px;
+  }
+  .academy .maya {
+    max-width: 332px;
+  }
+  .classgrid article {
+    min-height: 360px;
+  }
+}
+@media (max-width: 740px) {
+  .academy .maya {
+    max-width: 230px;
+    bottom: 65px;
+  }
+  .academy h2 {
+    font-size: 1.59rem;
+  }
+  .academy .lessoncopy {
+    width: 58%;
+  }
+  .academy .primary {
+    position: relative;
+  }
+}
+.bars i {
+  background: #217872;
+}
+.mic {
+  box-shadow: 0 0 0 8px #dcebe6;
+}
+.pantry button[aria-pressed="true"] {
+  background: #dbf4e6;
+}
+.assist:has(.hint) {
+  width: 100%;
+}
+.diagram {
+  display: grid;
+  animation: enter 0.36s;
+  gap: 5px;
+}
+.diagram svg {
+  grid-row: 1/4;
+}
+.diagram :is(strong, span, .listen) {
+  grid-column: 2;
+}
+.blackboard mark {
+  background: #ffdb90;
+  color: #12353a;
+  border-radius: 4px;
+  padding: 1px 5px;
+}
+.example mark {
+  display: inline-block;
+  animation: flip 0.6s ease-out;
+}
+.contrast ellipse:first-child {
+  animation: mouthShape 3s ease-in-out infinite;
+  transform-origin: center;
+}
+@keyframes mouthShape {
+  50% {
+    transform: scaleX(0.82);
+  }
+}

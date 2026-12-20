@@ -26,3 +26,7 @@ See the [research report](research/PHASE_0_5A_REPORT.md) for dated evidence. No 
 
 ## Consolidated Phase 0.5
 ROADMAP phases 0–9 supersede earlier numbering. Combine the Telugu bridge, interactive lessons and scenarios in Phase 5. One prompt and independent review per major phase. Follow the [provisional stack](research/PHASE_0_5_REPORT.md) and VALIDATION_PLAN. Keep turn-based PWA and editable PostgreSQL memory. Local transport tests cannot clear a vendor or learner-facing scores. No split tutor or separate translator without educational evidence.
+
+## Phase 1 redesign · pending visual approval
+
+Use versioned local content, objective checks and explicit rehearsal confirmations to demonstrate progression before learner accounts. Keep completion separate from assessment evidence. The four-level v3 education map supersedes the earlier six-level preview. All eight current classes can be entered independently. The original v2 document still governs technical architecture. The latest brief replaces fixed drill counts with short evidence-based practice. See [v3](EDUCATION_V3.md) for the educational proposal. A reusable SVG character accepts discrete expression states with CSS motion and an accessible reduced-motion mode. Do not connect a live voice provider, record audio, grant proficiency or create database tables in this preview. See [the review report](PHASE_1_REPORT.md) for measurements, dependencies and risks.

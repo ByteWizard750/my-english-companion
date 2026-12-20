@@ -18,7 +18,7 @@ for (const size of [192, 512]) {
   expected.push(filename);
 }
 const assets = readdirSync("dist/assets").filter((name) =>
-  /\.(js|css|woff2)$/.test(name),
+  /\.(js|css|woff2|svg)$/.test(name),
 );
 for (const ext of ["js", "css", "woff2"])
   assert(assets.some((name) => name.endsWith("." + ext)));
