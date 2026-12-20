@@ -1,13 +1,7 @@
-import { version } from "./course";
+import { version, policy } from "./course";
 import { repairItems, type Lesson, type Exercise } from "./course";
 import type { Mood } from "./Maya";
-export const policy = {
-  days: [1, 2, 4, 7, 14, 30],
-  core: 4,
-  repair: 2,
-  limit: 3,
-  pass: 7,
-};
+export { policy };
 export function today(date = new Date()) {
   return (
     Date.UTC(date.getFullYear(), date.getMonth(), date.getDate()) / 86400000

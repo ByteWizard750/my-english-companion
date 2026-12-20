@@ -1,3 +1,4 @@
+import { useAccount, Setup } from "./account";
 import { useContext, useState } from "react";
 import { Link } from "react-router-dom";
 import {
@@ -19,13 +20,16 @@ import { usePlan } from "./preview";
 import { dateLabel, standing, overdue, today, type Run } from "./director";
 export const href = (l: Lesson) => "/lesson?id=" + l.id;
 function Review({ l, r }: { l: Lesson; r: Run }) {
+  const { student } = useAccount();
   return (
     <Row
       icon={CalendarDays}
       title={l.title}
       sub={
-        overdue(r)
-          ? (r.due < today() ? "Overdue · " : "Due today · ") + dateLabel(r.due)
+        overdue(r, student?.day)
+          ? (r.due < (student?.day ?? today())
+              ? "Overdue · "
+              : "Due today · ") + dateLabel(r.due)
           : "Review " + (r.review + 1) + " · " + dateLabel(r.due)
       }
       to={href(l)}
@@ -33,14 +37,41 @@ function Review({ l, r }: { l: Lesson; r: Run }) {
     />
   );
 }
+function Recent({ limit }: { limit: number }) {
+  const { student } = useAccount();
+  if (!student?.history.length) return null;
+  return (
+    <div>
+      <strong>Recent learning</strong>
+      {student.history.slice(0, limit).map((event, i) => (
+        <small key={i}>
+          {new Date(event.created).toLocaleDateString("en-IN", {
+            timeZone: student.profile.zone,
+            day: "numeric",
+            month: "short",
+          })}{" "}
+          · {lessons.find((x) => x.id === event.progress__lesson)?.title} ·{" "}
+          {event.action === "classComplete"
+            ? "Class completed"
+            : event.independent
+              ? "Independent recall"
+              : "Review completed with practice"}
+        </small>
+      ))}
+    </div>
+  );
+}
 export function Home() {
+  const { student } = useAccount();
   const { next: l, run, due } = usePlan();
   const completed = lessons.filter((x) => run(x).origin).length;
   return (
     <>
       <div className="between">
-        <h1>Today’s class</h1>
-        <small>Local preview</small>
+        <h1>{student ? "Hello, " + student.profile.name : "Today’s class"}</h1>
+        <small>
+          {student ? student.profile.minutes + " min today" : "Local preview"}
+        </small>
       </div>
       <div className="academy">
         <div className="lessoncopy">
@@ -64,6 +95,29 @@ export function Home() {
         </Link>
       </div>
       <progress value={completed} max={8} aria-label="Classes" />
+      {student && (
+        <section>
+          <Recent limit={1} />
+          <strong>Today’s plan</strong>
+          <p>
+            {student.profile.minutes <= 10
+              ? "Work through one stage"
+              : "Study the rule and practise aloud"}{" "}
+            · {student.profile.goals.join(" · ")}
+          </p>
+          {student.plan.gaps.length > 0 && (
+            <small>Placement practice · {student.plan.gaps.join(", ")}</small>
+          )}
+          {student.plan.upcoming.length > 0 && (
+            <small>
+              Coming up ·{" "}
+              {student.plan.upcoming
+                .map((id) => lessons.find((x) => x.id === id)?.title)
+                .join(" and ")}
+            </small>
+          )}
+        </section>
+      )}
       <h2>Revision</h2>
       {due.length ? (
         due.map((x) => <Review key={x.id} l={x} r={run(x)} />)
@@ -102,6 +156,7 @@ export function Home() {
   );
 }
 export function Journey() {
+  const { student } = useAccount();
   const { next, run } = usePlan();
   const [list, set] = useState(false),
     [level, select] = useState(Number(next.unit[0]));
@@ -113,6 +168,19 @@ export function Journey() {
           {list ? "Path view" : "List view"}
         </button>
       </div>
+      {student && (
+        <section>
+          <strong>
+            Suggested start ·{" "}
+            {lessons.find((x) => x.id === student.plan.recommended)?.title}
+          </strong>
+          {student.plan.prerequisites.map((id) => (
+            <small key={id}>
+              Review · {topics.find((x) => x.id === id)?.title}
+            </small>
+          ))}
+        </section>
+      )}
       <p>Choose any available class. Prerequisites are recommendations.</p>
       <div className="choices">
         {levels.map((name, i) => (
@@ -150,9 +218,9 @@ export function Journey() {
                       <small>{l.objective}</small>
                       <b>
                         {next === l ? "Current · " : ""}
-                        {standing(l, run(l)) === "Not started"
+                        {standing(l, run(l), student?.day) === "Not started"
                           ? "Available"
-                          : standing(l, run(l))}{" "}
+                          : standing(l, run(l), student?.day)}{" "}
                         · {l.check.length} checks
                       </b>
                       {!!run(l).due && (
@@ -195,6 +263,7 @@ export function Journey() {
   );
 }
 export function Progress() {
+  const { student } = useAccount();
   const { run } = usePlan();
   const all = lessons.map(run);
   const sum = (
@@ -204,7 +273,10 @@ export function Progress() {
   return (
     <>
       <h1>Learning evidence</h1>
-      <p>Local preview · {completed}/8 classes complete</p>
+      <p>
+        {student ? "Your progress" : "Local preview"} · {completed}/8 classes
+        complete
+      </p>
       <progress max={8} value={completed} aria-label="Classes complete" />
       <div className="stats">
         {Object.entries({
@@ -222,10 +294,13 @@ export function Progress() {
           </div>
         ))}
       </div>
+      <Recent limit={8} />
       <h2>Skills and reviews</h2>
       <p>
         Checks count first-try answers without hints. Spoken practice is
         self-confirmed. Mastery is provisional and limited to these exercises.
+        {student &&
+          " Listening choices are practice only. The server cannot verify device playback."}
       </p>
       {lessons.map((l) => (
         <section key={l.id}>
@@ -234,13 +309,24 @@ export function Progress() {
             <strong>{l.title}</strong>
           </Link>
           <p>
-            {standing(l, run(l))} · {run(l).stage}
+            {standing(l, run(l), student?.day)} · {run(l).stage}
           </p>
           {!!run(l).origin && (
             <small>
               {run(l).check}/{l.check.length} independent checks ·{" "}
               {run(l).retained} independent reviews
             </small>
+          )}
+          {!!run(l).origin && student && (
+            <p>
+              {l.id === "VW"
+                ? "Listen to a pair, then compare the initial sounds aloud."
+                : run(l).check < (l.id === "K1" ? 8 : 7)
+                  ? "Repeat the class to practise without hints."
+                  : run(l).retained < 3
+                    ? "Try the next scheduled review without notes."
+                    : "Use this pattern in a new conversation."}
+            </p>
           )}
           {!!run(l).due && <Review l={l} r={run(l)} />}
         </section>
@@ -249,13 +335,31 @@ export function Progress() {
   );
 }
 export function Profile() {
+  const { student, exit } = useAccount();
   const { prefs, update } = useContext(Settings),
     { reset } = usePlan(),
     [ask, set] = useState(false);
   return (
     <>
       <h1>Profile</h1>
-      <p>Local preview · no account</p>
+      {student ? (
+        <>
+          <button className="quiet" onClick={exit}>
+            Sign out
+          </button>
+          <section>
+            <h2>Learning profile</h2>
+            <Setup learner={student} />
+          </section>
+        </>
+      ) : (
+        <>
+          <p>Local preview · no account</p>
+          <button className="quiet" onClick={exit}>
+            Return to sign in
+          </button>
+        </>
+      )}
       <section>
         <h2>Language assistance</h2>
         <Assistance />
@@ -282,13 +386,23 @@ export function Profile() {
       />
       <section>
         <h2>Privacy</h2>
-        <p>
-          Display preferences, lesson position, review dates and preview counts
-          stay on this device. No voice capture or saved answers.
-        </p>
-        <button className="quiet" onClick={() => set(true)}>
-          Reset preview progress
-        </button>
+        {student ? (
+          <p>
+            Class progress and profile are saved to your account. No microphone
+            recordings or typed lesson answers are retained. Contact your family
+            administrator for export or deletion.
+          </p>
+        ) : (
+          <>
+            <p>
+              Display preferences, lesson position, review dates and preview
+              counts stay on this device. No voice capture or saved answers.
+            </p>
+            <button className="quiet" onClick={() => set(true)}>
+              Reset preview progress
+            </button>
+          </>
+        )}
       </section>
       {ask && (
         <Dialog title="Clear all preview progress?" close={() => set(false)}>

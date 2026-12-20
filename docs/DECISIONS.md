@@ -30,3 +30,7 @@ ROADMAP phases 0–9 supersede earlier numbering. Combine the Telugu bridge, int
 ## Phase 1 redesign · pending visual approval
 
 Use versioned local content, objective checks and explicit rehearsal confirmations to demonstrate progression before learner accounts. Keep completion separate from assessment evidence. The four-level v3 education map supersedes the earlier six-level preview. All eight current classes can be entered independently. The original v2 document still governs technical architecture. The latest brief replaces fixed drill counts with short evidence-based practice. See [v3](EDUCATION_V3.md) for the educational proposal. A reusable SVG character accepts discrete expression states with CSS motion and an accessible reduced-motion mode. Do not connect a live voice provider, record audio, grant proficiency or create database tables in this preview. See [the review report](PHASE_1_REPORT.md) for measurements, dependencies and risks.
+
+## Phase 2 private academy
+
+Use operator-created accounts, Django database sessions and same-origin CSRF protection. Keep preview data separate. PostgreSQL owns authenticated progress and revision dates. A versioned JSON curriculum snapshot and server-side Director validate each event under a learner lock. Preserve old catalogues for historical migrations. The TypeScript Director continues to support the offline demonstration. See [contracts, limits and evidence](PHASE_2_REPORT.md).

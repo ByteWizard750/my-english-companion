@@ -1,0 +1,1559 @@
+{
+  "kitchen": [
+    ["stove", "స్టవ్", "Heat the milk on the stove."],
+    ["pot", "గిన్నె", "Boil water in a deep pot."],
+    ["spoon", "చెంచా", "Stir the soup with a spoon."],
+    ["knife", "కత్తి", "Cut a tomato with a knife."],
+    ["plate", "పళ్లెం", "Put the toast on a plate."],
+    ["fridge", "ఫ్రిజ్", "Keep milk cold in the fridge."],
+    ["jar", "జాడీ", "Store tea in a jar."],
+    ["basket", "బుట్ట", "Carry fruit in a basket."],
+    ["tap", "కుళాయి", "Turn off the tap."],
+    ["pan", "పెనం", "Fry an egg in a shallow pan."]
+  ],
+  "lessons": [
+    {
+      "id": "G5",
+      "unit": "1.2",
+      "title": "Simple present",
+      "objective": "Describe your morning and someone else’s routine.",
+      "rule": "Use the base verb for I, you, we and they. With he, she or it, add -s or -es. Listen to the change from drink to drinks.",
+      "te": "రోజూ చేసే పనులకు సాధారణ వర్తమాన కాలం వాడతాం. he, she, it తో క్రియకు సాధారణంగా s లేదా es చేరుతుంది.",
+      "hint": "One person described as she, he or it needs the extra ending.",
+      "blocks": ["I", "drink", "tea", "every morning"],
+      "labels": ["Who", "Action", "What", "When"],
+      "examples": [
+        "She drinks tea every morning.",
+        "They cook dinner together.",
+        "My sister goes to work at nine."
+      ],
+      "drills": [
+        {
+          "kind": "Translate",
+          "prompt": "ఆమె రోజూ పాఠశాలకు వెళ్తుంది.",
+          "accept": [
+            "She goes to school every day",
+            "Every day she goes to school",
+            "She goes to school daily"
+          ]
+        },
+        {
+          "kind": "Arrange",
+          "prompt": "Build the sentence from the words.",
+          "accept": ["They drink tea"]
+        },
+        {
+          "kind": "Complete",
+          "prompt": "My mother ___ every day. (cook)",
+          "accept": ["cooks"]
+        },
+        {
+          "kind": "Correct",
+          "prompt": "Correct the verb or missing word. Keep the other words. “He go to work.”",
+          "accept": ["He goes to work"]
+        },
+        {
+          "kind": "Build",
+          "prompt": "Write a sentence using these cues in order. He / work / a bank",
+          "accept": ["He works at a bank", "He works in a bank"]
+        },
+        {
+          "kind": "Choose",
+          "prompt": "Choose the everyday habit.",
+          "accept": ["She walks daily."],
+          "choices": ["She is walking now.", "She walks daily."]
+        }
+      ],
+      "questions": [
+        "What do you do each morning?",
+        "What does a friend do before work?"
+      ],
+      "model": "I make tea. My friend reads the news.",
+      "free": "Compare two morning routines. Include a shared habit and one difference.",
+      "check": [
+        {
+          "kind": "Complete",
+          "prompt": "She ___ to school. (walk)",
+          "accept": ["walks"]
+        },
+        {
+          "kind": "Complete",
+          "prompt": "We ___ together. (study)",
+          "accept": ["study"]
+        },
+        {
+          "kind": "Complete",
+          "prompt": "My brother ___ lunch. (make)",
+          "accept": ["makes"]
+        },
+        {
+          "kind": "Complete",
+          "prompt": "They ___ at six. (leave)",
+          "accept": ["leave"]
+        },
+        {
+          "kind": "Complete",
+          "prompt": "I ___ to work. (go)",
+          "accept": ["go"]
+        },
+        {
+          "kind": "Complete",
+          "prompt": "He ___ the dishes. (wash)",
+          "accept": ["washes"]
+        },
+        {
+          "kind": "Complete",
+          "prompt": "You ___ early. (wake)",
+          "accept": ["wake"]
+        },
+        {
+          "kind": "Complete",
+          "prompt": "The bus ___ here. (stop)",
+          "accept": ["stops"]
+        }
+      ],
+      "returns": [
+        {
+          "kind": "Recall",
+          "prompt": "My aunt ___ in Kochi. (live)",
+          "accept": ["lives"]
+        },
+        {
+          "kind": "Recall",
+          "prompt": "I ___ bread. (bake)",
+          "accept": ["bake"]
+        },
+        {
+          "kind": "Recall",
+          "prompt": "He ___ Hindi. (teach)",
+          "accept": ["teaches"]
+        },
+        {
+          "kind": "Recall",
+          "prompt": "We ___ on Sundays. (meet)",
+          "accept": ["meet"]
+        },
+        {
+          "kind": "Recall",
+          "prompt": "She ___ fruit. (buy)",
+          "accept": ["buys"]
+        },
+        {
+          "kind": "Recall",
+          "prompt": "My son ___ music. (study)",
+          "accept": ["studies"]
+        }
+      ]
+    },
+    {
+      "id": "G10",
+      "unit": "2.2",
+      "title": "Simple past",
+      "objective": "Tell a short story about yesterday.",
+      "rule": "A finished action needs a past verb. Regular verbs often add -ed. Learn irregular changes as pairs, like go → went and eat → ate.",
+      "te": "నిన్న పూర్తయిన పని చెప్పేటప్పుడు భూతకాలం వాడాలి. go కి went, eat కి ate వస్తాయి.",
+      "hint": "Use one past form. Go changes completely, so don’t add -ed.",
+      "blocks": ["I", "cooked", "rice", "yesterday"],
+      "labels": ["Who", "Action", "What", "When"],
+      "examples": [
+        "She visited us last night.",
+        "I went to the market.",
+        "We ate lunch together."
+      ],
+      "drills": [
+        {
+          "kind": "Translate",
+          "prompt": "నేను నిన్న మార్కెట్‌కి వెళ్లాను.",
+          "accept": [
+            "I went to the market yesterday",
+            "Yesterday I went to the market",
+            "I went to market yesterday",
+            "Yesterday I went to market"
+          ]
+        },
+        {
+          "kind": "Arrange",
+          "prompt": "Build the sentence from the words.",
+          "accept": ["We bought fresh fruit"]
+        },
+        {
+          "kind": "Transform",
+          "prompt": "Change visit to the past tense.",
+          "accept": ["visited"]
+        },
+        {
+          "kind": "Correct",
+          "prompt": "Correct the verb or missing word. Keep the other words. “I eated rice.”",
+          "accept": ["I ate rice"]
+        },
+        {
+          "kind": "Build",
+          "prompt": "Write a sentence using these cues in order. She / watch / TV / last night",
+          "accept": [
+            "She watched TV last night",
+            "She watched television last night"
+          ]
+        },
+        {
+          "kind": "Choose",
+          "prompt": "Which happened yesterday?",
+          "accept": ["I saw a friend."],
+          "choices": ["I see a friend.", "I saw a friend."]
+        }
+      ],
+      "questions": [
+        "What did you do yesterday morning?",
+        "Who did you meet and what did you say?"
+      ],
+      "model": "I walked to the market and saw a friend.",
+      "free": "Tell me about your last trip. Use three completed actions, including an irregular verb.",
+      "check": [
+        {
+          "kind": "Complete",
+          "prompt": "I ___ lunch yesterday. (cook)",
+          "accept": ["cooked"]
+        },
+        {
+          "kind": "Complete",
+          "prompt": "She ___ a mango. (eat)",
+          "accept": ["ate"]
+        },
+        {
+          "kind": "Complete",
+          "prompt": "We ___ a film. (see)",
+          "accept": ["saw"]
+        },
+        {
+          "kind": "Complete",
+          "prompt": "They ___ home. (go)",
+          "accept": ["went"]
+        },
+        {
+          "kind": "Complete",
+          "prompt": "He ___ tea. (buy)",
+          "accept": ["bought"]
+        },
+        {
+          "kind": "Complete",
+          "prompt": "Mira ___ a friend. (meet)",
+          "accept": ["met"]
+        },
+        {
+          "kind": "Complete",
+          "prompt": "I ___ late. (arrive)",
+          "accept": ["arrived"]
+        },
+        {
+          "kind": "Complete",
+          "prompt": "We ___ chess. (play)",
+          "accept": ["played"]
+        }
+      ],
+      "returns": [
+        {
+          "kind": "Recall",
+          "prompt": "Last week I ___ to Goa. (go)",
+          "accept": ["went"]
+        },
+        {
+          "kind": "Recall",
+          "prompt": "Yesterday I ___ a sari. (buy)",
+          "accept": ["bought"]
+        },
+        {
+          "kind": "Recall",
+          "prompt": "They ___ early. (leave)",
+          "accept": ["left"]
+        },
+        {
+          "kind": "Recall",
+          "prompt": "We ___ our cousins. (visit)",
+          "accept": ["visited"]
+        },
+        {
+          "kind": "Recall",
+          "prompt": "I ___ my keys. (find)",
+          "accept": ["found"]
+        },
+        {
+          "kind": "Recall",
+          "prompt": "She ___ a letter. (write)",
+          "accept": ["wrote"]
+        }
+      ]
+    },
+    {
+      "id": "G4",
+      "unit": "1.4",
+      "title": "Articles • a, an, the",
+      "objective": "Introduce an object and refer to it again.",
+      "rule": "Use a or an for one new countable thing. Use an before a vowel sound, even in hour. Use the when both people know which thing.",
+      "te": "మొదటిసారి ఒక వస్తువు గురించి చెప్పేటప్పుడు a లేదా an వాడాలి. అదే వస్తువును మళ్లీ చెప్పేటప్పుడు the వాడాలి.",
+      "hint": "Say the next word aloud. An hour starts with a vowel sound, a university with a y sound.",
+      "blocks": ["I saw", "a", "stove.", "The", "stove was new."],
+      "labels": ["Intro", "New", "Thing", "Known", "Detail"],
+      "examples": [
+        "I bought an apple. The apple was sweet.",
+        "Wait an hour.",
+        "She works at a university."
+      ],
+      "drills": [
+        {
+          "kind": "Choose",
+          "prompt": "A new object • ___ egg",
+          "accept": ["an"],
+          "choices": ["a", "an"]
+        },
+        {
+          "kind": "Arrange",
+          "prompt": "Build the sentence from the words.",
+          "accept": ["I found an umbrella"]
+        },
+        {
+          "kind": "Complete",
+          "prompt": "I have a book. ___ book is good.",
+          "accept": ["the"]
+        },
+        {
+          "kind": "Build",
+          "prompt": "Write a sentence using these cues in order. I / buy (past) / one new orange. Use an article.",
+          "accept": ["I bought an orange"]
+        },
+        {
+          "kind": "Choose",
+          "prompt": "Which starts with a consonant sound?",
+          "accept": ["university"],
+          "choices": ["hour", "university"]
+        }
+      ],
+      "questions": [
+        "Introduce an item in your kitchen.",
+        "Now tell me its colour. Which article changed?"
+      ],
+      "model": "There’s a fridge. The fridge is white.",
+      "free": "Describe two things you bought and then explain why you chose one.",
+      "check": [
+        {
+          "kind": "Complete",
+          "prompt": "New • ___ apple",
+          "accept": ["an"]
+        },
+        {
+          "kind": "Complete",
+          "prompt": "New • ___ coat",
+          "accept": ["a"]
+        },
+        {
+          "kind": "Complete",
+          "prompt": "We bought a lamp. ___ lamp is blue.",
+          "accept": ["the"]
+        },
+        {
+          "kind": "Complete",
+          "prompt": "New • ___ hour",
+          "accept": ["an"]
+        },
+        {
+          "kind": "Complete",
+          "prompt": "New • ___ unit",
+          "accept": ["a"]
+        },
+        {
+          "kind": "Complete",
+          "prompt": "New • ___ onion",
+          "accept": ["an"]
+        },
+        {
+          "kind": "Complete",
+          "prompt": "I saw a cat. ___ cat ran.",
+          "accept": ["the"]
+        },
+        {
+          "kind": "Complete",
+          "prompt": "New • ___ useful tool",
+          "accept": ["a"]
+        }
+      ],
+      "returns": [
+        {
+          "kind": "Recall",
+          "prompt": "New • ___ honest person",
+          "accept": ["an"]
+        },
+        {
+          "kind": "Recall",
+          "prompt": "New • ___ bag",
+          "accept": ["a"]
+        },
+        {
+          "kind": "Recall",
+          "prompt": "I saw a kite. ___ kite fell.",
+          "accept": ["the"]
+        },
+        {
+          "kind": "Recall",
+          "prompt": "New • ___ ear",
+          "accept": ["an"]
+        },
+        {
+          "kind": "Recall",
+          "prompt": "New • ___ European city",
+          "accept": ["a"]
+        },
+        {
+          "kind": "Recall",
+          "prompt": "New • ___ empty jar",
+          "accept": ["an"]
+        }
+      ]
+    },
+    {
+      "id": "G7",
+      "unit": "1.4",
+      "title": "In, on and at",
+      "objective": "Say where something is and when to meet.",
+      "rule": "In marks a space or longer period. On marks a surface or day. At marks a point or exact time. Learn exceptions like at night as a phrase.",
+      "te": "గదిలో అంటే in the room, బల్ల మీద అంటే on the table, ఆరు గంటలకు అంటే at six.",
+      "hint": "Zoom from a month to a day to a specific time. In June → on Monday → at six.",
+      "blocks": ["In", "June", "on", "Monday", "at", "six"],
+      "labels": ["Period", "Month", "Day", "Name", "Point", "Time"],
+      "examples": [
+        "The phone is on the shelf.",
+        "I live in Hyderabad.",
+        "Meet me at the door."
+      ],
+      "drills": [
+        {
+          "kind": "Complete",
+          "prompt": "My keys rest ___ the table. Choose in, on or at.",
+          "accept": ["on"]
+        },
+        {
+          "kind": "Arrange",
+          "prompt": "Build the sentence from the words.",
+          "accept": ["I wake up at six"]
+        },
+        {
+          "kind": "Choose",
+          "prompt": "My birthday is ___ June.",
+          "accept": ["in"],
+          "choices": ["at", "in"]
+        },
+        {
+          "kind": "Build",
+          "prompt": "Write a sentence using these cues in order. We / meet / Monday",
+          "accept": [
+            "We meet on Monday",
+            "We will meet on Monday",
+            "We’ll meet on Monday"
+          ]
+        },
+        {
+          "kind": "Complete",
+          "prompt": "We sleep ___ night.",
+          "accept": ["at"]
+        }
+      ],
+      "questions": ["Where is your phone?", "When do you normally leave home?"],
+      "model": "It’s on my desk. I leave at eight.",
+      "free": "Arrange a meeting with a friend. Include the city, the day and a precise time.",
+      "check": [
+        {
+          "kind": "Complete",
+          "prompt": "___ July",
+          "accept": ["in"]
+        },
+        {
+          "kind": "Complete",
+          "prompt": "___ Friday",
+          "accept": ["on"]
+        },
+        {
+          "kind": "Complete",
+          "prompt": "___ noon",
+          "accept": ["at"]
+        },
+        {
+          "kind": "Complete",
+          "prompt": "___ the morning",
+          "accept": ["in"]
+        },
+        {
+          "kind": "Complete",
+          "prompt": "___ Sunday morning",
+          "accept": ["on"]
+        },
+        {
+          "kind": "Complete",
+          "prompt": "___ 9 pm",
+          "accept": ["at"]
+        },
+        {
+          "kind": "Complete",
+          "prompt": "___ 2020",
+          "accept": ["in"]
+        },
+        {
+          "kind": "Complete",
+          "prompt": "___ the surface",
+          "accept": ["on"]
+        }
+      ],
+      "returns": [
+        {
+          "kind": "Recall",
+          "prompt": "___ midnight",
+          "accept": ["at"]
+        },
+        {
+          "kind": "Recall",
+          "prompt": "___ Tuesday",
+          "accept": ["on"]
+        },
+        {
+          "kind": "Recall",
+          "prompt": "___ April",
+          "accept": ["in"]
+        },
+        {
+          "kind": "Recall",
+          "prompt": "___ 3 pm",
+          "accept": ["at"]
+        },
+        {
+          "kind": "Recall",
+          "prompt": "___ the afternoon",
+          "accept": ["in"]
+        },
+        {
+          "kind": "Recall",
+          "prompt": "___ Saturday evening",
+          "accept": ["on"]
+        }
+      ]
+    },
+    {
+      "id": "G9",
+      "unit": "2.1",
+      "title": "Asking questions",
+      "objective": "Ask for details using do and does.",
+      "rule": "Put do or does before the subject. For more detail put a question word first. Does carries the ending, so use the base verb after it.",
+      "te": "ఎక్కడ అనే ప్రశ్నకు Where ముందుగా వస్తుంది. తర్వాత do లేదా does, కర్త, క్రియ వస్తాయి.",
+      "hint": "She likes tea → Does she like tea? Move the ending onto does.",
+      "blocks": ["Where", "do", "you", "live?"],
+      "labels": ["Detail", "Helper", "Who", "Verb"],
+      "examples": [
+        "Do you work here?",
+        "Does he teach English?",
+        "When does the train leave?"
+      ],
+      "drills": [
+        {
+          "kind": "Translate",
+          "prompt": "మీరు ఎక్కడ ఉంటారు?",
+          "accept": [
+            "Where do you live",
+            "Where do you stay",
+            "Where are you staying"
+          ]
+        },
+        {
+          "kind": "Arrange",
+          "prompt": "Build the sentence from the words.",
+          "accept": ["What do you enjoy"]
+        },
+        {
+          "kind": "Correct",
+          "prompt": "Correct the verb or missing word. Keep the other words. “Does she likes tea?”",
+          "accept": ["Does she like tea"]
+        },
+        {
+          "kind": "Transform",
+          "prompt": "Turn this into a yes/no question. He works here.",
+          "accept": ["Does he work here"]
+        },
+        {
+          "kind": "Choose",
+          "prompt": "___ you read daily?",
+          "accept": ["Do"],
+          "choices": ["Does", "Do"]
+        }
+      ],
+      "questions": [
+        "Ask me when I get up.",
+        "Ask whether my sister works here."
+      ],
+      "model": "What time do you get up? Does your sister work here?",
+      "free": "Interview a new neighbour. Ask a yes/no question and two follow-up questions.",
+      "check": [
+        {
+          "kind": "Complete",
+          "prompt": "___ he work here? (do/does)",
+          "accept": ["does"]
+        },
+        {
+          "kind": "Complete",
+          "prompt": "Where ___ you study? (do/does)",
+          "accept": ["do"]
+        },
+        {
+          "kind": "Complete",
+          "prompt": "Does she ___? (drive)",
+          "accept": ["drive"]
+        },
+        {
+          "kind": "Complete",
+          "prompt": "___ they play? (do/does)",
+          "accept": ["do"]
+        },
+        {
+          "kind": "Complete",
+          "prompt": "When ___ he leave? (do/does)",
+          "accept": ["does"]
+        },
+        {
+          "kind": "Complete",
+          "prompt": "Does it ___? (rain)",
+          "accept": ["rain"]
+        },
+        {
+          "kind": "Complete",
+          "prompt": "___ we agree? (do/does)",
+          "accept": ["do"]
+        },
+        {
+          "kind": "Complete",
+          "prompt": "Does Ravi ___ tea? (like)",
+          "accept": ["like"]
+        }
+      ],
+      "returns": [
+        {
+          "kind": "Recall",
+          "prompt": "Does he ___? (swim)",
+          "accept": ["swim"]
+        },
+        {
+          "kind": "Recall",
+          "prompt": "___ they travel? (do/does)",
+          "accept": ["do"]
+        },
+        {
+          "kind": "Recall",
+          "prompt": "Where ___ she live? (do/does)",
+          "accept": ["does"]
+        },
+        {
+          "kind": "Recall",
+          "prompt": "Does she ___ music? (teach)",
+          "accept": ["teach"]
+        },
+        {
+          "kind": "Recall",
+          "prompt": "___ I turn here? (do/does)",
+          "accept": ["do"]
+        },
+        {
+          "kind": "Recall",
+          "prompt": "Does it ___? (work)",
+          "accept": ["work"]
+        }
+      ]
+    },
+    {
+      "id": "G14",
+      "unit": "2.4",
+      "title": "Subject–verb agreement",
+      "objective": "Choose the verb that matches the real subject.",
+      "rule": "Find the main noun before choosing is or are. The words after of can distract you. Everyone, nobody and news take singular verbs. People takes a plural verb.",
+      "te": "అందరూ అని అనిపించినా everyone ఇంగ్లీష్‌లో ఏకవచనం. ముఖ్యమైన కర్తను బట్టి క్రియను ఎంచుకోండి.",
+      "hint": "Cover the phrase of apples. One box is heavy. Two boxes are heavy.",
+      "blocks": ["The box", "of apples", "is", "heavy."],
+      "labels": ["Subject", "Detail", "Verb", "Quality"],
+      "examples": [
+        "Everyone is ready.",
+        "The news is good.",
+        "People are waiting."
+      ],
+      "drills": [
+        {
+          "kind": "Choose",
+          "prompt": "The box of apples is heavy. Find the main noun.",
+          "accept": ["box"],
+          "choices": ["apples", "box"]
+        },
+        {
+          "kind": "Arrange",
+          "prompt": "Build the sentence from the words.",
+          "accept": ["Everyone is here"]
+        },
+        {
+          "kind": "Complete",
+          "prompt": "My brother and sister ___ here. (be, present)",
+          "accept": ["are"]
+        },
+        {
+          "kind": "Correct",
+          "prompt": "Correct the verb or missing word. Keep the other words. “Nobody are home.”",
+          "accept": ["Nobody is home"]
+        },
+        {
+          "kind": "Build",
+          "prompt": "Write a sentence using these cues in order. The news / be (present) / good",
+          "accept": ["The news is good"]
+        }
+      ],
+      "questions": [
+        "What does one member of your family do?",
+        "What do two of them enjoy together?"
+      ],
+      "model": "My sister teaches. My cousins work together.",
+      "free": "Describe three members of a group. Finish with a sentence starting with everyone.",
+      "check": [
+        {
+          "kind": "Complete",
+          "prompt": "Everyone ___ here. (is/are)",
+          "accept": ["is"]
+        },
+        {
+          "kind": "Complete",
+          "prompt": "People ___ outside. (is/are)",
+          "accept": ["are"]
+        },
+        {
+          "kind": "Complete",
+          "prompt": "The basket of mangoes ___ full. (is/are)",
+          "accept": ["is"]
+        },
+        {
+          "kind": "Complete",
+          "prompt": "The news ___ encouraging. (is/are)",
+          "accept": ["is"]
+        },
+        {
+          "kind": "Complete",
+          "prompt": "The two sisters ___ teachers. (is/are)",
+          "accept": ["are"]
+        },
+        {
+          "kind": "Complete",
+          "prompt": "Nobody ___ late. (is/are)",
+          "accept": ["is"]
+        },
+        {
+          "kind": "Complete",
+          "prompt": "My friends ___ nearby. (live)",
+          "accept": ["live"]
+        },
+        {
+          "kind": "Complete",
+          "prompt": "The list of names ___ long. (is/are)",
+          "accept": ["is"]
+        }
+      ],
+      "returns": [
+        {
+          "kind": "Recall",
+          "prompt": "Everyone ___ music. (like)",
+          "accept": ["likes"]
+        },
+        {
+          "kind": "Recall",
+          "prompt": "The keys to the car ___ lost. (is/are)",
+          "accept": ["are"]
+        },
+        {
+          "kind": "Recall",
+          "prompt": "The news ___ surprising. (is/are)",
+          "accept": ["is"]
+        },
+        {
+          "kind": "Recall",
+          "prompt": "People ___ ready. (is/are)",
+          "accept": ["are"]
+        },
+        {
+          "kind": "Recall",
+          "prompt": "The jar of nuts ___ open. (is/are)",
+          "accept": ["is"]
+        },
+        {
+          "kind": "Recall",
+          "prompt": "Nobody ___ here. (work)",
+          "accept": ["works"]
+        }
+      ]
+    },
+    {
+      "id": "K1",
+      "unit": "1.2",
+      "title": "In the kitchen",
+      "objective": "Use ten kitchen words while describing a meal.",
+      "rule": "Name the tool by what you use it for. A pot is deep enough for soup. A pan can be shallow for frying.",
+      "te": "వంటగదిలో వస్తువులను అవి చేసే పనితో కలిపి గుర్తుపెట్టుకోండి.",
+      "hint": "Think of the action first. Cut with a knife, stir with a spoon. The k in knife is silent.",
+      "blocks": ["Put", "the pot", "on", "the stove"],
+      "labels": ["Action", "Tool", "Place", "Surface"],
+      "examples": [
+        "Heat the milk on the stove.",
+        "Boil water in a deep pot.",
+        "Stir the soup with a spoon.",
+        "Cut a tomato with a knife.",
+        "Put the toast on a plate.",
+        "Keep milk cold in the fridge.",
+        "Store tea in a jar.",
+        "Carry fruit in a basket.",
+        "Turn off the tap.",
+        "Fry an egg in a shallow pan."
+      ],
+      "drills": [
+        {
+          "kind": "Choose",
+          "prompt": "What keeps milk cold?",
+          "accept": ["fridge"],
+          "choices": ["stove", "fridge"]
+        },
+        {
+          "kind": "Arrange",
+          "prompt": "Build the sentence from the words.",
+          "accept": ["Turn off the tap"]
+        },
+        {
+          "kind": "Complete",
+          "prompt": "Cut the onion with a ___.",
+          "accept": ["knife"]
+        },
+        {
+          "kind": "Build",
+          "prompt": "Write a sentence using these cues in order. I / stir / soup / a spoon",
+          "accept": ["I stir soup with a spoon", "I stir the soup with a spoon"]
+        },
+        {
+          "kind": "Choose",
+          "prompt": "Which tool is deep?",
+          "accept": ["pot"],
+          "choices": ["plate", "pot"]
+        }
+      ],
+      "questions": [
+        "What do you use to fry an egg?",
+        "Where do you store milk?"
+      ],
+      "model": "I use a pan. I keep milk in the fridge.",
+      "free": "Explain how you cook your favourite meal using at least three kitchen words.",
+      "check": [
+        {
+          "kind": "Match",
+          "prompt": "Heat the milk on the ___.",
+          "accept": ["stove"],
+          "picture": 0
+        },
+        {
+          "kind": "Match",
+          "prompt": "Boil water in a deep ___.",
+          "accept": ["pot"],
+          "picture": 1
+        },
+        {
+          "kind": "Match",
+          "prompt": "Stir the soup with a ___.",
+          "accept": ["spoon"],
+          "picture": 2
+        },
+        {
+          "kind": "Match",
+          "prompt": "Cut a tomato with a ___.",
+          "accept": ["knife"],
+          "picture": 3
+        },
+        {
+          "kind": "Match",
+          "prompt": "Put the toast on a ___.",
+          "accept": ["plate"],
+          "picture": 4
+        },
+        {
+          "kind": "Match",
+          "prompt": "Keep milk cold in the ___.",
+          "accept": ["fridge"],
+          "picture": 5
+        },
+        {
+          "kind": "Match",
+          "prompt": "Store tea in a ___.",
+          "accept": ["jar"],
+          "picture": 6
+        },
+        {
+          "kind": "Match",
+          "prompt": "Carry fruit in a ___.",
+          "accept": ["basket"],
+          "picture": 7
+        },
+        {
+          "kind": "Match",
+          "prompt": "Turn off the ___.",
+          "accept": ["tap"],
+          "picture": 8
+        },
+        {
+          "kind": "Match",
+          "prompt": "Fry an egg in a shallow ___.",
+          "accept": ["pan"],
+          "picture": 9
+        }
+      ],
+      "returns": [
+        {
+          "kind": "Recall",
+          "prompt": "Name this kitchen item.",
+          "accept": ["stove"],
+          "picture": 0
+        },
+        {
+          "kind": "Recall",
+          "prompt": "Name this kitchen item.",
+          "accept": ["pot"],
+          "picture": 1
+        },
+        {
+          "kind": "Recall",
+          "prompt": "Name this kitchen item.",
+          "accept": ["spoon"],
+          "picture": 2
+        },
+        {
+          "kind": "Recall",
+          "prompt": "Name this kitchen item.",
+          "accept": ["knife"],
+          "picture": 3
+        },
+        {
+          "kind": "Recall",
+          "prompt": "Name this kitchen item.",
+          "accept": ["plate"],
+          "picture": 4
+        },
+        {
+          "kind": "Recall",
+          "prompt": "Name this kitchen item.",
+          "accept": ["fridge"],
+          "picture": 5
+        },
+        {
+          "kind": "Recall",
+          "prompt": "Name this kitchen item.",
+          "accept": ["jar"],
+          "picture": 6
+        },
+        {
+          "kind": "Recall",
+          "prompt": "Name this kitchen item.",
+          "accept": ["basket"],
+          "picture": 7
+        },
+        {
+          "kind": "Recall",
+          "prompt": "Name this kitchen item.",
+          "accept": ["tap"],
+          "picture": 8
+        },
+        {
+          "kind": "Recall",
+          "prompt": "Name this kitchen item.",
+          "accept": ["pan"],
+          "picture": 9
+        }
+      ]
+    },
+    {
+      "id": "VW",
+      "unit": "1.5",
+      "title": "The sounds /v/ and /w/",
+      "objective": "Notice two initial sounds in everyday words.",
+      "rule": "For /v/, let the upper teeth touch the lower lip lightly. For /w/, round the lips without tooth contact. Focus on being understood.",
+      "te": "v కోసం పై పళ్ళు కింది పెదవిని తేలికగా తాకాలి. w కోసం పెదవులు గుండ్రంగా ఉండాలి.",
+      "hint": "Listen for friction at the start of vest. West starts with rounded lips and a glide.",
+      "blocks": ["Visit", "the village", "in winter."],
+      "labels": ["V", "V", "W"],
+      "examples": ["Very good.", "Water is warm.", "We visited the village."],
+      "drills": [
+        {
+          "kind": "Choose",
+          "prompt": "Which sound uses rounded lips?",
+          "accept": ["/w/"],
+          "choices": ["/v/", "/w/"]
+        },
+        {
+          "kind": "Listen",
+          "prompt": "Which word did you hear?",
+          "accept": ["vine"],
+          "choices": ["vine", "wine"],
+          "audio": "vine"
+        },
+        {
+          "kind": "Listen",
+          "prompt": "Which word did you hear?",
+          "accept": ["vest"],
+          "choices": ["west", "vest"],
+          "audio": "vest"
+        },
+        {
+          "kind": "Listen",
+          "prompt": "Which word did you hear?",
+          "accept": ["whale"],
+          "choices": ["veil", "whale"],
+          "audio": "whale"
+        },
+        {
+          "kind": "Choose",
+          "prompt": "Which starts like voice?",
+          "accept": ["very"],
+          "choices": ["west", "very"]
+        }
+      ],
+      "questions": [
+        "Repeat very, wine, west and vest.",
+        "Say ‘Visit the village in winter’ slowly."
+      ],
+      "model": "We visited a village in winter.",
+      "free": "Describe a village you know. Try using water, village and winter.",
+      "check": [
+        {
+          "kind": "Listen",
+          "prompt": "Which word did you hear?",
+          "accept": ["vine"],
+          "choices": ["vine", "wine"],
+          "audio": "vine"
+        },
+        {
+          "kind": "Listen",
+          "prompt": "Which word did you hear?",
+          "accept": ["vest"],
+          "choices": ["west", "vest"],
+          "audio": "vest"
+        },
+        {
+          "kind": "Listen",
+          "prompt": "Which word did you hear?",
+          "accept": ["whale"],
+          "choices": ["veil", "whale"],
+          "audio": "whale"
+        },
+        {
+          "kind": "Listen",
+          "prompt": "Which word did you hear?",
+          "accept": ["wet"],
+          "choices": ["wet", "vet"],
+          "audio": "wet"
+        },
+        {
+          "kind": "Listen",
+          "prompt": "Which word did you hear?",
+          "accept": ["verse"],
+          "choices": ["worse", "verse"],
+          "audio": "verse"
+        },
+        {
+          "kind": "Listen",
+          "prompt": "Which word did you hear?",
+          "accept": ["vow"],
+          "choices": ["vow", "wow"],
+          "audio": "vow"
+        },
+        {
+          "kind": "Listen",
+          "prompt": "Which word did you hear?",
+          "accept": ["vent"],
+          "choices": ["vent", "went"],
+          "audio": "vent"
+        },
+        {
+          "kind": "Listen",
+          "prompt": "Which word did you hear?",
+          "accept": ["veil"],
+          "choices": ["wail", "veil"],
+          "audio": "veil"
+        }
+      ],
+      "returns": [
+        {
+          "kind": "Listen",
+          "prompt": "Which word did you hear?",
+          "accept": ["whale"],
+          "choices": ["veil", "whale"],
+          "audio": "whale"
+        },
+        {
+          "kind": "Listen",
+          "prompt": "Which word did you hear?",
+          "accept": ["wet"],
+          "choices": ["wet", "vet"],
+          "audio": "wet"
+        },
+        {
+          "kind": "Listen",
+          "prompt": "Which word did you hear?",
+          "accept": ["verse"],
+          "choices": ["worse", "verse"],
+          "audio": "verse"
+        },
+        {
+          "kind": "Listen",
+          "prompt": "Which word did you hear?",
+          "accept": ["vow"],
+          "choices": ["vow", "wow"],
+          "audio": "vow"
+        },
+        {
+          "kind": "Listen",
+          "prompt": "Which word did you hear?",
+          "accept": ["vent"],
+          "choices": ["vent", "went"],
+          "audio": "vent"
+        },
+        {
+          "kind": "Listen",
+          "prompt": "Which word did you hear?",
+          "accept": ["veil"],
+          "choices": ["wail", "veil"],
+          "audio": "veil"
+        }
+      ]
+    }
+  ],
+  "levels": [
+    "Foundations",
+    "Everyday Fluency",
+    "Confident Communication",
+    "Expressing Ideas"
+  ],
+  "repairItems": {
+    "G5": {
+      "kind": "Choose",
+      "prompt": "Compare I play and she plays. My sister ___ chess every day.",
+      "accept": ["plays"],
+      "choices": ["play", "plays"]
+    },
+    "G10": {
+      "kind": "Choose",
+      "prompt": "Go changes to went. Which past form completes ‘Last night I ___ dinner’?",
+      "accept": ["ate"],
+      "choices": ["eated", "ate"]
+    },
+    "G4": {
+      "kind": "Choose",
+      "prompt": "Say hour aloud. The h is silent. Choose the first mention.",
+      "accept": ["an hour"],
+      "choices": ["a hour", "an hour"]
+    },
+    "G7": {
+      "kind": "Choose",
+      "prompt": "Picture an exact point on a clock. Meet me ___ noon.",
+      "accept": ["at"],
+      "choices": ["in", "at"]
+    },
+    "G9": {
+      "kind": "Choose",
+      "prompt": "Does carries the ending. Does she ___ coffee?",
+      "accept": ["like"],
+      "choices": ["likes", "like"]
+    },
+    "G14": {
+      "kind": "Choose",
+      "prompt": "Cover ‘of roses’. The bunch of roses ___ fresh.",
+      "accept": ["is"],
+      "choices": ["are", "is"]
+    },
+    "K1": {
+      "kind": "Choose",
+      "prompt": "Think about the action. Which tool stirs tea?",
+      "accept": ["spoon"],
+      "choices": ["basket", "spoon"]
+    },
+    "VW": {
+      "kind": "Choose",
+      "prompt": "Which word starts with the teeth touching the lip?",
+      "accept": ["vine"],
+      "choices": ["wine", "vine"]
+    }
+  },
+  "topics": [
+    {
+      "id": "G1",
+      "title": "Sentence blocks: subject, verb, object",
+      "requires": [],
+      "objective": "Build SVO sentences → describe what you do"
+    },
+    {
+      "id": "G2",
+      "title": "To be, subject pronouns",
+      "requires": ["G1"],
+      "objective": "Introduce yourself and others"
+    },
+    {
+      "id": "G3",
+      "title": "Nouns: plural, countable/uncountable",
+      "requires": ["G1"],
+      "objective": "Name and count things"
+    },
+    {
+      "id": "G4",
+      "title": "Articles a/an/the, intro",
+      "requires": ["G3"],
+      "objective": "Mention vs re-mention"
+    },
+    {
+      "id": "G5",
+      "title": "Simple present, 3rd person -s",
+      "requires": ["G2", "G3"],
+      "objective": "Routines and facts"
+    },
+    {
+      "id": "G6",
+      "title": "Simple present negative and questions (do/does)",
+      "requires": ["G5"],
+      "objective": "Likes, dislikes, asking routines"
+    },
+    {
+      "id": "G7",
+      "title": "Prepositions of place and time (in/on/at)",
+      "requires": ["G3"],
+      "objective": "Where and when"
+    },
+    {
+      "id": "G8",
+      "title": "Present continuous",
+      "requires": ["G2"],
+      "objective": "Now and around now"
+    },
+    {
+      "id": "G9",
+      "title": "Question formation: wh- and yes/no",
+      "requires": ["G6", "G8"],
+      "objective": "Ask for information"
+    },
+    {
+      "id": "G10",
+      "title": "Simple past, regular and irregular",
+      "requires": ["G5"],
+      "objective": "Tell yesterday"
+    },
+    {
+      "id": "G11",
+      "title": "Past negative and questions (did)",
+      "requires": ["G10", "G9"],
+      "objective": "Ask and deny about the past"
+    },
+    {
+      "id": "G12",
+      "title": "Past continuous vs simple past",
+      "requires": ["G10", "G8"],
+      "objective": "Set scene vs event"
+    },
+    {
+      "id": "G13",
+      "title": "Future: will, going to, plans",
+      "requires": ["G8"],
+      "objective": "Plans, promises"
+    },
+    {
+      "id": "G14",
+      "title": "Subject–verb agreement",
+      "requires": ["G5"],
+      "objective": "Agree with he/she/they/everyone"
+    },
+    {
+      "id": "G15",
+      "title": "Pronouns and possessives",
+      "requires": ["G2"],
+      "objective": "Whose is it"
+    },
+    {
+      "id": "G16",
+      "title": "Adjectives, adverbs, comparatives, superlatives",
+      "requires": ["G3"],
+      "objective": "Compare options"
+    },
+    {
+      "id": "G17",
+      "title": "Modals: can, could, should, must, may",
+      "requires": ["G6"],
+      "objective": "Ability, advice, permission"
+    },
+    {
+      "id": "G18",
+      "title": "Linking: and, but, because, so, although",
+      "requires": ["G1"],
+      "objective": "Longer sentences"
+    },
+    {
+      "id": "G19",
+      "title": "Articles, full (generic, zero, specific)",
+      "requires": ["G4"],
+      "objective": "Speak about things in general"
+    },
+    {
+      "id": "G20",
+      "title": "Prepositions of movement; common phrasal verbs",
+      "requires": ["G7"],
+      "objective": "Directions, requests"
+    },
+    {
+      "id": "G21",
+      "title": "Present perfect vs simple past",
+      "requires": ["G10"],
+      "objective": "Experience and results"
+    },
+    {
+      "id": "G22",
+      "title": "Present perfect continuous",
+      "requires": ["G21", "G8"],
+      "objective": "Duration"
+    },
+    {
+      "id": "G23",
+      "title": "Gerunds and infinitives",
+      "requires": ["G17"],
+      "objective": "Verb patterns"
+    },
+    {
+      "id": "G24",
+      "title": "Conditionals 0, 1, 2",
+      "requires": ["G13", "G17"],
+      "objective": "If-plans, advice"
+    },
+    {
+      "id": "G25",
+      "title": "Relative clauses (who, which, that)",
+      "requires": ["G18"],
+      "objective": "Describe and identify"
+    },
+    {
+      "id": "G26",
+      "title": "Passive (present, past)",
+      "requires": ["G10", "G21"],
+      "objective": "Processes, reports"
+    },
+    {
+      "id": "G27",
+      "title": "Reported speech",
+      "requires": ["G10", "G11"],
+      "objective": "Report messages"
+    },
+    {
+      "id": "G28",
+      "title": "Quantifiers: some, any, much, many, few",
+      "requires": ["G3"],
+      "objective": "Shopping, amounts"
+    },
+    {
+      "id": "G29",
+      "title": "Past perfect and narrative tenses",
+      "requires": ["G21"],
+      "objective": "Order of events"
+    },
+    {
+      "id": "G30",
+      "title": "Conditional 3, mixed, wish",
+      "requires": ["G24"],
+      "objective": "Regrets, hypotheticals"
+    },
+    {
+      "id": "G31",
+      "title": "Future perfect and continuous (light)",
+      "requires": ["G21"],
+      "objective": "Deadlines"
+    },
+    {
+      "id": "G32",
+      "title": "Error clinic",
+      "requires": [],
+      "objective": "Fix her own recurring errors"
+    },
+    {
+      "id": "G33",
+      "title": "Indirect questions, tag questions",
+      "requires": ["G9"],
+      "objective": "Polite asking"
+    }
+  ],
+  "units": [
+    {
+      "id": "1.1",
+      "title": "Introducing yourself",
+      "grammar": ["G1", "G2"],
+      "domain": "family, jobs",
+      "sound": "/θ ð/, final consonants"
+    },
+    {
+      "id": "1.2",
+      "title": "My home and day",
+      "grammar": ["G3", "G5"],
+      "domain": "household, time",
+      "sound": "s/z endings"
+    },
+    {
+      "id": "1.3",
+      "title": "Likes and routines",
+      "grammar": ["G6"],
+      "domain": "food, daily verbs",
+      "sound": "word stress basics"
+    },
+    {
+      "id": "1.4",
+      "title": "Around town",
+      "grammar": ["G7", "G4"],
+      "domain": "places",
+      "sound": "vowel length"
+    },
+    {
+      "id": "1.5",
+      "title": "Right now",
+      "grammar": ["G8"],
+      "domain": "actions",
+      "sound": "/v/ vs /w/"
+    },
+    {
+      "id": "1.6",
+      "title": "Capstone: a day in my life",
+      "grammar": [],
+      "domain": "mixed",
+      "sound": "rhythm"
+    },
+    {
+      "id": "2.1",
+      "title": "Asking and finding out",
+      "grammar": ["G9"],
+      "domain": "questions, directions",
+      "sound": "question intonation"
+    },
+    {
+      "id": "2.2",
+      "title": "Yesterday and stories",
+      "grammar": ["G10", "G11"],
+      "domain": "past events",
+      "sound": "-ed endings"
+    },
+    {
+      "id": "2.3",
+      "title": "Plans and invitations",
+      "grammar": ["G13", "G12"],
+      "domain": "social plans",
+      "sound": "weak forms"
+    },
+    {
+      "id": "2.4",
+      "title": "People and agreement",
+      "grammar": ["G14", "G15"],
+      "domain": "people, descriptions",
+      "sound": "linking"
+    },
+    {
+      "id": "2.5",
+      "title": "Comparing and choosing",
+      "grammar": ["G16", "G17"],
+      "domain": "shopping, health",
+      "sound": "stress in compounds"
+    },
+    {
+      "id": "2.6",
+      "title": "Capstone: shop, clinic, travel roleplay",
+      "grammar": ["G18", "G19", "G20"],
+      "domain": "mixed",
+      "sound": "clusters (school, street)"
+    },
+    {
+      "id": "3.1",
+      "title": "Life experience",
+      "grammar": ["G21"],
+      "domain": "experiences",
+      "sound": "contractions"
+    },
+    {
+      "id": "3.2",
+      "title": "Ongoing situations",
+      "grammar": ["G22", "G28"],
+      "domain": "work, home",
+      "sound": "sentence stress"
+    },
+    {
+      "id": "3.3",
+      "title": "Wants, plans, advice",
+      "grammar": ["G23", "G24"],
+      "domain": "goals",
+      "sound": "intonation in lists"
+    },
+    {
+      "id": "3.4",
+      "title": "Describing things and people",
+      "grammar": ["G25"],
+      "domain": "descriptions",
+      "sound": "chunking"
+    },
+    {
+      "id": "3.5",
+      "title": "How things are done",
+      "grammar": ["G26"],
+      "domain": "processes",
+      "sound": "stress shift"
+    },
+    {
+      "id": "3.6",
+      "title": "Capstone: report what happened",
+      "grammar": ["G27"],
+      "domain": "news, messages",
+      "sound": "reported-speech rhythm"
+    },
+    {
+      "id": "4.1",
+      "title": "Telling longer stories",
+      "grammar": ["G29"],
+      "domain": "narrative",
+      "sound": "pace and pause"
+    },
+    {
+      "id": "4.2",
+      "title": "Hypotheticals and regrets",
+      "grammar": ["G24", "G30"],
+      "domain": "opinions",
+      "sound": "emphasis"
+    },
+    {
+      "id": "4.3",
+      "title": "Future in detail",
+      "grammar": ["G31"],
+      "domain": "work, plans",
+      "sound": "connected speech"
+    },
+    {
+      "id": "4.4",
+      "title": "Polite and indirect speech",
+      "grammar": ["G33"],
+      "domain": "requests",
+      "sound": "politeness intonation"
+    },
+    {
+      "id": "4.5",
+      "title": "Error clinic",
+      "grammar": ["G32"],
+      "domain": "her own errors",
+      "sound": "her focus sounds"
+    },
+    {
+      "id": "4.6",
+      "title": "Capstone: give a short talk",
+      "grammar": [],
+      "domain": "her interests",
+      "sound": "full intelligibility"
+    }
+  ],
+  "version": 3,
+  "policy": {
+    "days": [1, 2, 4, 7, 14, 30],
+    "core": 4,
+    "repair": 2,
+    "limit": 3,
+    "pass": 7
+  }
+}

@@ -1,3 +1,4 @@
+import { useAccount } from "./account";
 import {
   createContext,
   useContext,
@@ -67,17 +68,19 @@ const Context = createContext({
   },
 });
 export function Preview({ children }: { children: ReactNode }) {
-  const [data, save] = useState(readDemo),
+  const { student } = useAccount();
+  const [data, save] = useState(() => (student ? empty : readDemo())),
     [failed, set] = useState(false);
   useEffect(() => {
     try {
+      if (student) return;
       localStorage.setItem(key, JSON.stringify(data));
     } catch {
       set(true);
     }
   }, [data]);
   return (
-    <Context.Provider value={{ data, save }}>
+    <Context.Provider value={{ data: student || data, save }}>
       {failed && <p role="alert">Preview progress applies to this tab only.</p>}
       {children}
     </Context.Provider>
@@ -85,9 +88,10 @@ export function Preview({ children }: { children: ReactNode }) {
 }
 export function usePlan() {
   const { data, save } = useContext(Context);
+  const { student, write } = useAccount();
   const run = (l: Lesson) => data.runs[l.id] || initial;
   const current = lessons.find((l) => l.id === data.current) || lessons[0];
-  const due = lessons.filter((l) => overdue(run(l)));
+  const due = lessons.filter((l) => overdue(run(l), student?.day));
   const next =
     run(current).stage === "Complete"
       ? lessons.find((l) => !run(l).origin) || current
@@ -96,7 +100,7 @@ export function usePlan() {
     data,
     run,
     current,
-    next,
+    next: lessons.find((l) => l.id === student?.plan.next) || next,
     due,
     reset: () => {
       save(empty);
@@ -106,10 +110,24 @@ export function usePlan() {
         /* unavailable */
       }
     },
-    send: (l: Lesson, e: Event) =>
+    send: (l: Lesson, e: Event) => {
+      if (student) {
+        const type =
+          e.type === "next" &&
+          ["Guided speaking", "Free speaking"].includes(run(l).stage)
+            ? "selfConfirm"
+            : e.type;
+        void write("events", {
+          lesson: l.id,
+          type,
+          ...(e.type === "answer" ? { value: e.value } : {}),
+        });
+        return;
+      }
       save({
         current: l.id,
         runs: { ...data.runs, [l.id]: direct(l, run(l), e, today()) },
-      }),
+      });
+    },
   };
 }

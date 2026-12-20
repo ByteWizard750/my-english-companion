@@ -1,3 +1,4 @@
+import { useAccount } from "./account";
 import { Preview } from "./preview";
 import { useState, useEffect, lazy, Suspense } from "react";
 import { Routes, Route, NavLink, Link, useLocation } from "react-router-dom";
@@ -41,13 +42,16 @@ function readSettings() {
 export function App() {
   const [drill, remember] =
     useState<React.ContextType<typeof Settings>["drill"]>(null);
-  const [prefs, set] = useState(readSettings);
+  const { student, write } = useAccount();
+  const [display, set] = useState(() => (student ? defaults : readSettings()));
+  const prefs = student?.profile || display;
   const [local, setLocal] = useState(true);
   const [help, show] = useState(false);
   const loc = useLocation();
   useEffect(() => {
     document.documentElement.classList.toggle("large", prefs.large);
     document.documentElement.classList.toggle("still", prefs.reduced);
+    if (student) return;
     try {
       localStorage.setItem("companion.display", JSON.stringify(prefs));
     } catch {
@@ -67,7 +71,10 @@ export function App() {
         prefs,
         drill,
         remember,
-        update: (patch) => set({ ...prefs, ...patch }),
+        update: (patch) => {
+          if (student) void write("profile", patch);
+          else set({ ...prefs, ...patch });
+        },
       }}
     >
       <a className="skip" href="#content">

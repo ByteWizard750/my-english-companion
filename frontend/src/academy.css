@@ -472,3 +472,50 @@ section,
     transform: scaleX(0.82);
   }
 }
+.accountShell {
+  display: contents;
+}
+.noticebox,
+.saving {
+  position: fixed;
+  top: env(safe-area-inset-top);
+  right: 0;
+  max-width: 100%;
+  background: #15373c;
+  color: white;
+  z-index: 12;
+  padding: 12px 18px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 18px;
+  border-radius: 10px;
+}
+.saving {
+  font-size: 0.85rem;
+  pointer-events: none;
+}
+.faculty.intro {
+  display: flex;
+  align-items: center;
+  margin: 12px 0;
+  position: relative;
+  top: auto;
+}
+.intro .maya {
+  width: 32%;
+}
+.intro p {
+  color: white;
+}
+form input,
+form select {
+  background: white;
+  cursor: auto;
+}
+form .choices button[aria-pressed="true"]:before {
+  content: "✓ ";
+}
+select {
+  min-width: 0;
+}

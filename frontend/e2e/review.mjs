@@ -12,7 +12,7 @@ const server = await preview({
 });
 const browser = await chromium.launch({ channel: "chrome" });
 const viewport = { width: 390, height: 844 };
-const dir = "../docs/academy";
+const dir = process.env.MEC_CAPTURES ?? "../docs/academy";
 mkdirSync(dir, { recursive: true });
 try {
   const context = await browser.newContext({
@@ -22,6 +22,9 @@ try {
     recordVideo: video ? { dir: tmpdir(), size: viewport } : undefined,
   });
   const p = await context.newPage();
+  await p.addInitScript(() =>
+    sessionStorage.setItem("companion.previewOnly", "yes"),
+  );
   p.setDefaultTimeout(6000);
   const errors = [],
     issues = [];

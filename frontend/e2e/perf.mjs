@@ -6,6 +6,9 @@ const server = await preview({
 const browser = await chromium.launch({ channel: "chrome" });
 try {
   const p = await browser.newPage({ viewport: { width: 390, height: 844 } });
+  await p.addInitScript(() =>
+    sessionStorage.setItem("companion.previewOnly", "yes"),
+  );
   await p.goto("http://127.0.0.1:4184/");
   await p.locator("h1").waitFor();
   await p.waitForTimeout(550);

@@ -27,3 +27,14 @@ handler400 = lambda request, exception: problem(400)
 handler403 = lambda request, exception: problem(403)
 handler404 = lambda request, exception: problem(404)
 handler500 = lambda request: problem(500)
+
+from learners import views
+
+urlpatterns += [
+    path("api/v1/session", views.session),
+    path("api/v1/login", views.signin),
+    path("api/v1/logout", views.signout),
+    path("api/v1/curriculum", views.curriculum),
+    *[path("api/v1/" + area, views.mutate, {"area": area})
+      for area in ("profile", "onboarding", "placement", "start", "events")],
+]

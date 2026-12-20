@@ -51,3 +51,17 @@ AUTH_PASSWORD_VALIDATORS = [
     )
 ]
 DEFAULT_AUTO_FIELD = "django.db.models.AutoField"
+
+INSTALLED_APPS += ["django.contrib.sessions", "learners"]
+MIDDLEWARE.insert(1, "django.contrib.sessions.middleware.SessionMiddleware")
+MIDDLEWARE.insert(2, "django.contrib.auth.middleware.AuthenticationMiddleware")
+MIDDLEWARE.insert(0, "learners.security.PrivateResponses")
+REST_FRAMEWORK["DEFAULT_AUTHENTICATION_CLASSES"] = ["rest_framework.authentication.SessionAuthentication"]
+REST_FRAMEWORK["DEFAULT_PARSER_CLASSES"] = ["rest_framework.parsers.JSONParser"]
+SESSION_COOKIE_AGE = 7 * 86400
+SESSION_COOKIE_HTTPONLY = CSRF_COOKIE_HTTPONLY = True
+SESSION_COOKIE_SAMESITE = CSRF_COOKIE_SAMESITE = "Lax"
+CSRF_FAILURE_VIEW = "learners.security.csrf_failure"
+AUTH_PASSWORD_VALIDATORS[1]["OPTIONS"] = {"min_length": 12}
+USE_TZ = True
+TIME_ZONE = "UTC"

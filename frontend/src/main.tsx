@@ -1,3 +1,4 @@
+import { Gate } from "./account";
 import { createRoot } from "react-dom/client";
 import { BrowserRouter } from "react-router-dom";
 import "@fontsource/noto-sans-telugu/telugu-400.css";
@@ -6,6 +7,8 @@ import "./academy.css";
 import { App } from "./App";
 createRoot(document.getElementById("root")!).render(
   <BrowserRouter>
-    <App />
+    <Gate>
+      <App />
+    </Gate>
   </BrowserRouter>,
 );

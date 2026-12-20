@@ -1,3 +1,4 @@
+import { useAccount } from "./account";
 import { useContext, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import {
@@ -395,6 +396,7 @@ function Speak({ l, r, send }: Props) {
   );
 }
 export function LessonView({ solo }: { solo: boolean }) {
+  const { student } = useAccount();
   const [q] = useSearchParams(),
     plan = usePlan();
   const l = lessons.find((x) => x.id === q.get("id")) || plan.next;
@@ -549,20 +551,21 @@ export function LessonView({ solo }: { solo: boolean }) {
                 <strong>
                   {r.check}/{l.check.length} independent checks
                 </strong>
-                {standing(l, r)} · written or listening practice only
+                {standing(l, r, student?.day)} · written or listening practice
+                only
               </div>
               <p>
                 {r.attempts} attempts · {r.independent} independent correct ·{" "}
                 {r.review} reviews complete
               </p>
               <p>
-                {overdue(r)
+                {overdue(r, student?.day)
                   ? "Review due now"
                   : r.due
                     ? "Next review · " + dateLabel(r.due)
                     : "Review sequence complete"}
               </p>
-              {overdue(r) ? (
+              {overdue(r, student?.day) ? (
                 <button
                   className="primary"
                   onClick={() => send({ type: "review" })}

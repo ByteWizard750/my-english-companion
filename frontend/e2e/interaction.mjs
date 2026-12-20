@@ -10,6 +10,9 @@ try {
     baseURL: "http://127.0.0.1:4185",
     viewport: { width: 390, height: 844 },
   });
+  await p.addInitScript(() =>
+    sessionStorage.setItem("companion.previewOnly", "yes"),
+  );
   p.setDefaultTimeout(5000);
   const key = async (name) => {
     const el = p.getByRole("button", { name, exact: true });
@@ -17,7 +20,13 @@ try {
     await p.keyboard.press("Enter");
   };
   const snap = async (name) =>
-    p.screenshot({ path: "../docs/academy/" + name + "-390.png" });
+    p.screenshot({
+      path:
+        (process.env.MEC_CAPTURES ?? "../docs/academy") +
+        "/" +
+        name +
+        "-390.png",
+    });
   await p.goto("/lesson?id=G10");
   await key("Begin class");
   await p.waitForTimeout(400);
