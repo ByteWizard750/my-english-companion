@@ -1,0 +1,15 @@
+services:
+  db:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Run python3 scripts/setup.py}
+      POSTGRES_DB: companion
+    ports: ["127.0.0.1:55437:5432"]
+    volumes: ["data:/var/lib/postgresql/data"]
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "postgres", "-d", "companion"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+volumes:
+  data:

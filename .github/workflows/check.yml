@@ -1,0 +1,30 @@
+name: checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  foundation:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: frontend/.nvmrc
+      - run: |
+          python scripts/setup.py
+          python -m pip install -r backend/requirements.txt
+          docker compose up -d --wait
+          cd backend
+          python manage.py check
+          python manage.py makemigrations --check --dry-run
+          python manage.py migrate
+          python manage.py test
+      - working-directory: frontend
+        run: |
+          npm ci --engine-strict
+          npm run lint
+          npm test
+          npm run build

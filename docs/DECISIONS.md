@@ -1,0 +1,22 @@
+# Decision record
+
+## Approved
+Revision 2 governs product intent subject to the Phase 0 request. Use the approved modular stack. Compose runs PostgreSQL only in development so the two hot-reload processes use local tooling. Pin Python distributions and npm dependencies with lockfile. Use Django 5.2 LTS for Python 3.13 and Vite 7 for Node 22.13+ on the 22 line. Track PostgreSQL 17 patch updates via the alpine tag. No motion library until a motion requirement exists.
+
+## Provisional
+§22 D4/D8/D12/D13 read as commitments. The request reopens recognition, assessment, model, worker and hosting. All providers, locales, phoneme coverage, terms and costs await validation. §7 mentions scores on transcription while §8 excludes default conversation scoring. Keep separate contracts. §15 state stores deferred until justified. §17 live spikes require separate consent and budget.
+
+## Approved amendments following independent review
+Select by measured learning outcomes, pronunciation accuracy, natural voice, Telugu quality, premium mobile UX, latency, reliability, privacy, security, maintainability and extensibility. Ignore familiarity, prior experience and popularity. Within an explicit approved budget prioritise quality over cost. Require measurable benefit and approval before replacing the stack or adding infrastructure.
+
+Keep GitHub Actions and the mobile-first PWA. Consider Radix UI or shadcn/ui for accessible controls, TanStack Query for server state, Framer Motion for purposeful animation, Playwright for browser journeys, pytest/pytest-django for expanded tests and Caddy for HTTPS only when needed. If physical Android results show material limitations, compare Capacitor, React Native, Flutter and native Android on the same tasks. Prefer reuse when quality is comparable. No migration approved.
+
+accounts.User extends AbstractUser from 0001_initial. Retain Django hashing and password validation. Use settings.AUTH_USER_MODEL for relations and get_user_model() at runtime. Keep learner fields separate. Login identifier and recovery remain open. Future sessions need CSRF, revocation, login throttling, owner checks for all queries, writes and jobs, isolation tests and export/deletion.
+
+Retain XP, achievements, badges, daily missions, gentle streaks, milestones and personal recognition for Phase 8. Reward verified learning, allow opting out where appropriate, avoid pressure, missed-day penalties, childish visuals and default rankings. Start revision with mastery and simple schedules before evaluating FSRS. ROADMAP supersedes §17 sequencing and earlier release assumptions. Phase 0.5 must precede design. All provider candidates remain unselected.
+
+## Rejected for this scope
+Microservices, Redis/Celery, vector storage, orchestration frameworks, Kubernetes, custom training and additional client stores add unproven operating cost. No simulated progress or AI scoring.
+
+## Open risks
+Confirm target handset, low-connectivity behaviour, native reviewers, false correction tolerance, spending cap, retention and backup deletion windows. Browser retry persistence conflicts with zero retention until explicit expiry and user controls exist.
