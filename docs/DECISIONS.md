@@ -13,10 +13,16 @@ Keep GitHub Actions and the mobile-first PWA. Consider Radix UI or shadcn/ui for
 
 accounts.User extends AbstractUser from 0001_initial. Retain Django hashing and password validation. Use settings.AUTH_USER_MODEL for relations and get_user_model() at runtime. Keep learner fields separate. Login identifier and recovery remain open. Future sessions need CSRF, revocation, login throttling, owner checks for all queries, writes and jobs, isolation tests and export/deletion.
 
-Retain XP, achievements, badges, daily missions, gentle streaks, milestones and personal recognition for Phase 8. Reward verified learning, allow opting out where appropriate, avoid pressure, missed-day penalties, childish visuals and default rankings. Start revision with mastery and simple schedules before evaluating FSRS. ROADMAP supersedes §17 sequencing and earlier release assumptions. Phase 0.5 must precede design. All provider candidates remain unselected.
+Retain XP, achievements, badges, daily missions, gentle streaks, milestones and personal recognition for Phase 7. Reward verified learning, allow opting out where appropriate, avoid pressure, missed-day penalties, childish visuals and default rankings. Start revision with mastery and simple schedules before evaluating FSRS. ROADMAP supersedes §17 sequencing and earlier release assumptions. Provisional selection precedes design. Live evaluation gates affected production features. All provider candidates remain unselected.
 
 ## Rejected for this scope
 Microservices, Redis/Celery, vector storage, orchestration frameworks, Kubernetes, custom training and additional client stores add unproven operating cost. No simulated progress or AI scoring.
 
 ## Open risks
 Confirm target handset, low-connectivity behaviour, native reviewers, false correction tolerance, spending cap, retention and backup deletion windows. Browser retry persistence conflicts with zero retention until explicit expiry and user controls exist.
+
+## Phase 0.5A research findings · 20 December 2026 · provisional
+See the [research report](research/PHASE_0_5A_REPORT.md) for dated evidence. No provider, contract, budget or architecture change is approved. Compare a single tutor and turn-based PWA first. Test mixed-language transcription separately from literal preservation. Azure lists en-IN assessment but US-only phoneme labels and prosody prevent parity assumptions. Hold Speechace pending retention and evaluation rights review. Human intelligibility and privacy are gates before enabling assessment. Keep numeric feedback unavailable if calibration fails. The [shortlist](research/BENCHMARK_SHORTLIST.md) proposes future comparisons only.
+
+## Consolidated Phase 0.5
+ROADMAP phases 0–9 supersede earlier numbering. Combine the Telugu bridge, interactive lessons and scenarios in Phase 5. One prompt and independent review per major phase. Follow the [provisional stack](research/PHASE_0_5_REPORT.md) and VALIDATION_PLAN. Keep turn-based PWA and editable PostgreSQL memory. Local transport tests cannot clear a vendor or learner-facing scores. No split tutor or separate translator without educational evidence.

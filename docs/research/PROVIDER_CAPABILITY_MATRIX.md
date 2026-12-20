@@ -1,0 +1,58 @@
+# Provider capabilities and evidence gaps
+
+20 December 2026 · Documentation review only · [Source key and evidence limits](RESEARCH_SOURCES.md)
+
+Each link identifies the evidence for its row. Product documentation establishes an interface or listing. Quality, reliability, latency, preservation of errors, safety and native fluency are unmeasured across **all** rows. Access requires eligible account, region and quotas unless local weights are specified. See [assessment](PRONUNCIATION_CAPABILITY_MATRIX.md) and [eligibility](PROVIDER_PRIVACY_MATRIX.md).
+
+## Tutor APIs
+Target English, Telugu and mixed turns for every model. None of these catalogues validates intermediate adult pedagogy, regional colloquialisms or factual correction precision.
+
+|API identifier|Documented reason to compare|Risk or unresolved limitation|
+|---|---|---|
+|OpenAI gpt-5-mini [EE](https://developers.openai.com/api/docs/models/gpt-5-mini)|Structured outputs supported. Test a single reply plus correction schema.|Valid JSON can still contain invented grammar rules. Measure reasoning tokens and tail latency.|
+|Google Gemini API gemini-3.8-flash [GA](https://aistudio.google.com/docs/pricing) [DO](https://ai.google.dev/gemini-api/docs/get-started?%3Bauthuser=51&lang=node)|Priced text model with thinking included in billed output. Candidate bilingual comparator.|Verify schema subset and mixed-language explanations. Paid terms essential.|
+|Anthropic claude-haiku-5-5 [CG](https://platform.claude.com/docs/en/models/haiku-5-5/overview) [EF](https://platform.claude.com/docs/en/about-claude/models/overview)|1M context listing, adaptive thinking. Compact alternative to Sonnet.|Large window does not guarantee accurate recall. Check effort settings, schema and rate limits.|
+|DeepSeek deepseek-flash and deepseek-v4-pro [L](https://api-docs.deepseek.com/quick_start/pricing/)|Hosted alternatives with explicit model IDs. Avoid legacy alias drift.|No demonstrated Telugu teaching advantage or approved processing terms.|
+|Alibaba Model Studio qwen-plus [M](https://www.alibabacloud.com/help/en/model-studio/newly-released-models)|Hosted Qwen comparison. Pin revision and deployment region before trials.|Alias can change. Regional availability, error correction and Telugu remain open.|
+|Sarvam hosted deepseekv4.1-flash-1017 [EG](https://docs.sarvam.ai/api/getting-started/pricing)|Serverless route to a named checkpoint for comparison with direct hosting.|Introductory tariff. Verify checkpoint licence, terms and actual regional routing.|
+
+Start with one tutor per run. Test spoken brevity, grammar on incorrect and already-correct pairs, a context-dependent explanation, Telugu hints, mixed follow-ups, lesson generation from only verified errors and recall after a distractor. Blind reviewers label helpfulness, false corrections and fabricated personal facts separately. Replay hostile transcript instructions as untrusted text. Track schema validity before repair, timeouts, inconsistent retries and first usable reply. Split analysis only if paired evidence shows sustained educational gains after added latency, cost and failure points.
+
+## Recognition
+No reviewed engine guarantees preservation of every mistake. Formatting numbers or punctuation differs from rewriting grammar. Compare literal human transcripts with provider output before applying normalisation.
+
+|Service|Language and delivery|What to inspect|
+|---|---|---|
+|Azure Speech real-time STT detailed results [CE](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/language-support) [DE](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/get-speech-recognition-results?pivots=programming-language-++csharp) [HG](https://learn.microsoft.com/en-us/azure/cognitive-services/speech-service/speech-to-text)|en-IN and te-IN service catalogue [JH](https://learn.microsoft.com/en-us/azure/ai-services/Speech-Service/language-support). Verify selected region and mode separately.|Keep lexical and display text distinct. Request word offsets and duration. Alternative confidence concerns recognition. Test whether lexical form retains repetitions.|
+|Google Cloud V2 chirp_3 [CD](https://docs.cloud.google.com/speech-to-text/docs/speech-to-text-supported-languages) [GE](https://docs.cloud.google.com/speech-to-text/docs/models/chirp-3)|en-IN and te-IN listed in US. Recognize, BatchRecognize and StreamingRecognize capabilities differ.|Word timestamps in synchronous and batch modes can reduce accuracy. Streaming lacks these timestamps. Google explicitly cautions against interpreting its word confidence value. Test punctuation and adaptation off first.|
+|OpenAI gpt-transcribe [GF](https://developers.openai.com/api/docs/guides/speech-to-text) [HF](https://developers.openai.com/api/docs/models/gpt-transcribe)|File, streamed file result or committed Realtime turns. WebM listed. Multiple language hints. Indian English dialect and Telugu coverage unconfirmed.|Keyword context may bias errors. Legacy whisper-1 timestamps do not establish parity. Guide flags older hosted Whisper and GPT-4o transcription endpoints for retirement.|
+|Deepgram nova-3-general [P](https://developers.deepgram.com/docs/models-languages-overview)|English includes en-IN. Compare nova-2 for filler identification.|Reconfirm filler flag, streaming word metadata, confidence and smart formatting per model. No Telugu assumption.|
+|AssemblyAI Universal-3 Pro [Q](https://www.assemblyai.com/blog/u3-pro-may-updates)|Vendor describes code-switching and disfluency updates.|English competitor. Indian accent, mixed Telugu pair, timestamp and streaming parity unresolved.|
+|Speechmatics English transcription [R](https://docs.speechmatics.com/speech-to-text/formatting)|English disfluency tagging and removal controls.|Disable removal. Verify region, word confidence, delivery mode and repeated-word handling.|
+|Sarvam saaras:v4 [S](https://docs.sarvam.ai/api/api-guides-tutorials/models/saaras) [CI](https://docs.sarvam.ai/api/api-guides-tutorials/speech-to-text/how-to/specify-language-codes) [EG](https://docs.sarvam.ai/api/getting-started/pricing)|Commercial REST, streaming and batch. Indian English and Telugu te-IN listed.|verbatim preserves fillers and spoken numbers by design. codemix writes English in Latin and Indic words in native script with digit normalisation. Test translit separately. No promise of both literal and mixed-script properties in one mode.|
+|AI4Bharat ai4bharat/indic-conformer-600m-multilingual [T](https://huggingface.co/ai4bharat/indic-conformer-600m-multilingual)|Indic model card for local evaluation. Check Telugu artefact access and licence.|No assumed commercial streaming endpoint, word timings, native mixed output or latency.|
+|OpenAI Whisper local transcribe [HO](https://github.com/openai/whisper/blob/main/whisper/transcribe.py)|Local transcription implementation with word timing option. Separate from hosted API.|Pin multilingual weights and verify Telugu, device throughput, silence hallucination and licence. No managed SLA assumed.|
+
+Test “I, um, I go yesterday” against its grammatical counterpart. Include long mid-sentence silence, hesitation before a number, a name in noise, unfamiliar words and regional Telugu speakers saying the same mixed request. Record missing fillers, grammatical repairs, inserted words and script switches alongside WER. Compare native mobile blobs with the same decoded PCM input. Treat timings and confidence as unavailable wherever the exact endpoint lacks documentation.
+
+## Synthesis
+Use the same adult voice ID for a word, a sentence and a slow repeat. Blind-rate consonant clarity, warmth, stress, phrase boundaries, consistency after restart and code-switch intelligibility. Measure first playable packet and gaps on mobile. A streaming label does not establish fast playback.
+
+|Engine|Documented scope|Control and risk|
+|---|---|---|
+|Azure Neural en-IN-ArjunNeural, te-IN-ShrutiNeural, te-IN-MohanNeural [CE](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/language-support)|Locale-specific catalogue voices.|Use SSML prosody [IC](https://learn.microsoft.com/en-us/azure/cognitive-services/speech-service/speech-synthesis-markup-voice). Compare rate changes with normal playback. Verify style and streaming support for each. Separate voices may disrupt continuity.|
+|Google Cloud en-IN-Standard-A and te-IN-Chirp3-HD-Achernar [CM](https://docs.cloud.google.com/text-to-speech/docs/list-voices-and-types) [HA](https://docs.cloud.google.com/text-to-speech/docs/list-voices-and-types) [DN](https://docs.cloud.google.com/text-to-speech/docs/ssml?hl=en)|Indian English Standard and Telugu HD entries.|Do not transfer Standard pricing or SSML rate features to HD. Check region, streaming and pacing separately.|
+|Sarvam bulbul:v4-flash [DL](https://docs.sarvam.ai/api/api-guides-tutorials/text-to-speech/how-to/set-the-language) [EG](https://docs.sarvam.ai/api/getting-started/pricing) and bulbul:v3 [Y](https://docs.sarvam.ai/api/api-guides-tutorials/text-to-speech/bulbul-v3-best-practices)|Telugu te-IN, REST, HTTP and WebSocket routes. v3 lists Telugu speakers including neha.|Compare pace and mixed text across revisions. Confirm generated-audio commercial rights.|
+|ElevenLabs Eleven v3 [W](https://elevenlabs.io/docs/overview/models/)|Telugu in multilingual list. Expressive dialogue is a vendor claim.|No proof of native regional pronunciation. Confirm voice licence, latency and speed per route.|
+|OpenAI gpt-4o-mini-tts [U](https://developers.openai.com/api/docs/guides/text-to-speech)|Guide flags January 2027 shutdown and migration toward gpt-realtime-2.1-mini.|Avoid building a new dependency on this endpoint. Indian English and Telugu educational quality unverified.|
+|Cartesia sonic-3.6 [ED](https://docs.cartesia.ai/build-with-cartesia/tts-models/latest)|Snapshot option for repeatability and expressive synthesis claims.|Check exact regional voice inventory, timing and delivery rights.|
+|AI4Bharat ai4bharat/indic-parler-tts [Z](https://huggingface.co/ai4bharat/indic-parler-tts)|Indic open model comparison for Telugu.|Confirm speaker/language pairing, compute cost, licence and streaming suitability.|
+
+## Bilingual teaching
+Test both directions with polite versus familiar requests, idioms, tense explanations and embedded English names. Score intended meaning, register, script and teachability independently. A fluent translation may obscure the learner’s grammar mistake.
+
+- Tutor first. Provide the original utterance, situation and desired register. Keep reviewed explanations separate from generated hints.
+- Sarvam mayura:v1 /translate [AA](https://docs.sarvam.ai/api/api-guides-tutorials/models/mayura) lists te-IN. Check mixed segments and transliteration separately.
+- IndicTrans2 ai4bharat/indictrans2-en-indic-dist-200M [AB](https://huggingface.co/ai4bharat/indictrans2-en-indic-dist-200M) and indictrans2-indic-en-1B [AB1](https://huggingface.co/ai4bharat/indictrans2-indic-en-1B) are directional artefacts. Evaluate tel_Telu with eng_Latn after access and licence checks. No built-in teaching contract assumed.
+- Google Cloud Translation language list [AC1](https://docs.cloud.google.com/translate/docs/languages) and Azure Translator [AD](https://learn.microsoft.com/en-us/azure/ai-services/translator/language-support?source=recommendations) provide Telugu text comparators. Azure lists Telugu Telu ↔ Latn transliteration. Verify Google transliteration method and model separately.
+- Add a dedicated translator only for a reproducible gain on bilingual human review. Transliteration changes script, not meaning or instructional accuracy.

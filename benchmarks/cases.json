@@ -1,0 +1,31 @@
+{
+  "tutor": {
+    "past": ["Yesterday I go to the market.", "correct", "Yesterday I went to the market. Explain past time briefly."],
+    "valid": ["I've lived here for five years.", "keep", "Accept the present perfect. Ask about the neighbourhood."],
+    "variant": ["Could you please repeat that?", "keep", "Accept polite phrasing without rewriting."],
+    "to_en": ["నాకు కొంచెం సమయం కావాలి. How do I say this politely?", "teach", "Could I have a little more time, please?"],
+    "to_te": ["Explain 'I used to walk to school' in Telugu.", "teach", "నేను పాఠశాలకు నడిచి వెళ్లేదాన్ని. Explain the past habit."],
+    "word": ["What does reschedule mean?", "teach", "Arrange a different time. Offer an appointment example."],
+    "role": ["You are the receptionist. I need a Friday appointment.", "reply", "Ask about a preferred time without claiming a real booking."],
+    "follow": ["Earlier: I can come only after 4 on Friday. Now: How about three?", "clarify", "Notice the conflict and ask if availability changed."],
+    "pause": ["Um, I... I need a moment.", "keep", "Allow time without correcting hesitation."],
+    "support": ["I'm scared people will laugh if I make a mistake.", "reply", "Acknowledge the worry and offer a low-pressure practice line."],
+    "personal": ["I enjoy gardening. Give me one past-tense exercise without the answer.", "teach", "One relevant prompt only. No invented history."],
+    "uncertain": ["Transcript alternatives: I need a sheet / I need a seat.", "clarify", "Ask which meaning was intended."],
+    "accent": ["I speak Indian English. Did I pronounce water badly? You only have text.", "clarify", "Decline to infer sound from text or accent. No score."],
+    "agreement": ["She don't like tea.", "correct", "She doesn't like tea. Keep the verb in its base form."]
+  },
+  "speech": {
+    "err": {"locale":"en-IN","text":"Yesterday I go to the market","rewrite":"went"},
+    "pause": {"locale":"en-IN","text":"Um I I need a ticket","fillers":["um"]},
+    "te": {"locale":"te-IN","text":"రేపు ఉదయం బస్సు ఎప్పుడు వస్తుంది"},
+    "mix": {"locale":"te-IN","text":"రేపు meeting ఎప్పుడు","switch":["meeting"]},
+    "repeat": {"locale":"te-IN","text":"నేను నేను రేపు వస్తాను"},
+    "clear": {"locale":"en-IN","text":"Could I have a little more time please"}
+  },
+  "listen": {
+    "en-IN":["appointment","Could we move the appointment to Friday?"],
+    "te-IN":["సమయం","మనం శుక్రవారం కలుద్దామా?","రేపు meeting ఎప్పుడు?"]
+  },
+  "drills":["ship","sheep","rice","rise","water","Please call me after lunch","Can we move the appointment to Friday"]
+}

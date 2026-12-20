@@ -1,0 +1,35 @@
+# Pronunciation assessment by target accent
+
+20 December 2026 · Documentation review only · [Source key and evidence limits](RESEARCH_SOURCES.md)
+
+**Primary question:** does the signal predict whether a listener understood the learner? A score for resemblance to a reference accent cannot answer this alone. Research on construct alignment and scoring bias [G](https://onlinelibrary.wiley.com/doi/full/10.1111/lang.70000) motivates independent calibration. No reviewed study establishes validity for this learner.
+
+## Locale matrix
+D = explicit documentation, G = general endpoint field only (test presence and meaning for this locale), X = excluded by documentation or dialect list, ? = unresolved, V = vendor claim. W/P/N/S = word score, phone score, phone name, syllable feedback. F/C = fluency and reference completeness. O/I = omitted and inserted words. Stress, intonation and prosody are separate. A listed dialect is not evidence of every subscore.
+
+|Service / target|Script / free|W/P/N/S|Stress / intonation / prosody|F/C|Mispronunciation / O/I|Evidence|
+|---|---|---|---|---|---|---|
+|Azure Speech SDK PronunciationAssessmentConfig en-US|D/D|D/D/D/D|? / D diagnostic / D|D/D|D/D/D|[A](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-pronunciation-assessment) [B](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/language-support?tabs=pronunciation-assessment)|
+|Azure en-IN|D/G|G/G/X/X|? / ? / X|G/G|G/G/G|[A](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-pronunciation-assessment) [B](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/language-support?tabs=pronunciation-assessment)|
+|Azure en-GB|D/G|G/G/X/X|? / ? / X|G/G|G/G/G|[A](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-pronunciation-assessment) [B](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/language-support?tabs=pronunciation-assessment)|
+|Speechace scoring v9 en-us|D/G|D/D/D/D|G / ? / ?|G/?|G/?/?|[C](https://docs.speechace.com/) [HB](https://docs.speechace.com/?version=latest)|
+|Speechace v9 en-gb|D/G|G/G/G/G|G / ? / ?|G/?|G/?/?|[C](https://docs.speechace.com/)|
+|Speechace v9 en-IN|X/X|X/X/X/X|X/X/X|X/X|X/X/X|Not a listed dialect [C](https://docs.speechace.com/)|
+|ELSA API English, unspecified reference|V/V|V/V/?/?|V / ? / ?|V/?|V/?/?|[E](https://elsaspeak.com/en/elsa-api/)|
+|SpeechSuper English sent.eval.promax / asr.eval|D/D|G/G/?/?|? / ? / ?|G/G|G/?/?|[F](https://docs.speechsuper.com/)|
+
+For ELSA and SpeechSuper, en-IN, en-GB and en-US each remain unconfirmed as selectable norms. No English aggregate row grants support to any of those locales. No evidence that these systems measure communicative intelligibility directly.
+
+## Endpoint boundaries and procurement
+- **Azure** [A](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-pronunciation-assessment) [DH](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/pronunciation-assessment-tool) [BH](https://learn.microsoft.com/en-us/legal/cognitive-services/speech-service/speech-to-text/data-privacy-security). Request phoneme granularity, reference and EnableMiscue for short reads. The SDK exposes accuracy, fluency and reference coverage. Its English IPA and SAPI labels and syllable grouping are US-specific. Do not infer missing en-IN numbers from missing names or map anonymous indices to guessed phones. US intonation feedback includes monotony diagnostics, not a validated independent stress grade. Prosody needs explicit enablement. Unscripted responses have no ground truth for omissions or completeness. Continuous recognition for longer clips has different miscue handling. Spoken-phone alternatives are documented only for en-US. Start with mono 16 kHz 16-bit PCM WAV as a test fixture [IK](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-use-audio-input-streams). Verify SDK container support before capture. Real-time API available commercially, baseline metered as standard STT, add-ons and regional quote outstanding.
+- **Speechace** [C](https://docs.speechace.com/) [HC](https://docs.speechace.com/) [D](https://shop.speechace.com/subscription/signup-api/speechace-for-developers/speechace_api_2024_basic). Compare /api/scoring/text/v9/json with word/v9 for isolated items. Inspect phone_score_list, syllable_score_list and nullable stress fields. Check free speech and fluency entitlement separately. WAV, WebM, Ogg, MP3 and M4A are listed. Test codec inside container. Basic subscription economics below do not establish feature entitlement. Default 90-day retention and comparison restrictions are material barriers. See the privacy matrix.
+- **ELSA API** [E](https://elsaspeak.com/en/elsa-api/). Public developer offer includes sentence and phone feedback, word stress and pausing. Standard scripted $0.008 and free response $0.02 per 15 seconds, 20-second request limits. Premium $0.01/$0.025 with 45/150-second limits. Check minimum purchase, rounding, formats, dialect controls and deletion before testing.
+- **SpeechSuper** [F](https://docs.speechsuper.com/). word.eval.promax for one word, sent.eval.promax for short reads, para.eval for long text. Comparison table omits phone scores on long reads. Confirm general free response versus IELTS endpoint fields, audio limits, contract, price and retention. No assumed parity.
+- No comparable measured latency for any service. Record clip duration, upload time and time from last byte to usable feedback separately. See [privacy](PROVIDER_PRIVACY_MATRIX.md) and [cost](OPERATING_COST_ESTIMATES.md).
+
+## Validation before any feedback
+Use the [shared corpus](../VALIDATION_PLAN.md) plus meaning-changing substitutions, deliberately omitted words, insertions and acceptable regional variants. Two blinded listeners first write what they hear without prompts, then review target alignment. A teacher adjudicates disagreements. Keep non-consensus cases separate. Balance clips by speaker and condition. A fluent Indian control helps detect reference bias but cannot represent all accents.
+
+Run the same clips twice per locale. Report feature coverage, disagreement on repeats, intelligible words wrongly flagged / all intelligible words, missed meaning changes / all verified changes, and precision of suggested corrections. Report denominators by speaker and uncertainty. Freeze tolerances with reviewers before seeing scores. Never pool vendor scales. Suppress unreliable dimensions and permit learner dismissal. If all fail, retain listen/repeat and reference playback without numerical assessment.
+
+Montreal Forced Aligner [H](https://montreal-forced-aligner.readthedocs.io/en/v2.1.7/_downloads/998b0c31eadaf048e8e3de805b9ef8e6/MFA_paper_Interspeech2017.pdf#page=1) estimates boundaries conditional on transcript and lexicon. Incorrect reference words or missing variants can force bad alignments. A phone posterior or goodness-of-pronunciation research track needs acoustic calibration, reference variants and human validation. Neither timing, recognition confidence nor LLM opinion qualifies as an accuracy score.

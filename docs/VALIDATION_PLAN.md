@@ -1,4 +1,4 @@
-# Validation protocol — planned, no provider results
+# Validation protocol — Phase 0.5 through Phase 9
 
 First obtain approval for scope, consent and spending. No real recordings or external trials in Phase 0. Before trials freeze acceptance thresholds with the reviewer using §8 as proposals. Use the same inputs across candidates. Separate cold and warm calls, report count, failures, median and p95 elapsed time, versions, region, locale and metered units. Mark small samples exploratory.
 
@@ -37,7 +37,7 @@ After approval compare §6A minimal PostgreSQL worker against PostgreSQL-backed 
 ## G. Data gate
 Before processing personal data capture dated official terms and pricing URLs per model, region and tier. Verify units, rounding, quotas, free-tier restrictions, training opt-out, audio processing and human review, subprocessors, retention including backups, deletion SLA and regional availability. Test deletion on synthetic data. Block unknown terms, require consent and spend limits. Default to memory-only audio discarded after processing or cancellation. Temporary storage needs separately approved visible TTL, immediate user deletion and verified purge on expiry.
 
-## Phase 0.5 comparison matrix (future work only)
+## Phase 0.5 research inventory (live comparisons pending)
 At trial time verify current model IDs, support for each language and region, prices and privacy terms against official documentation. Record dated links. Exclude unavailable options explicitly. These are candidates only.
 
 | Task | Candidates | Additional comparisons alongside A–G |
@@ -55,3 +55,27 @@ Add other models or specialised assessors only with documented advantages. Retai
 Deliver a reproducible versioned runner with shared consent-cleared inputs, human-reviewed references, configuration, scoring rubric and replay instructions. Publish comparison tables of measured latency, applicable accuracy, qualitative teaching reviews, cost and privacy, limitations and unsupported fields. Recommend primary and fallback per task or explicitly defer if evidence is inadequate.
 
 Extend E on physical Android to measure conversation latency and test screen lock, app switching, background suspension, resume and process termination during recording and playback. Verify track release, permission recovery and discarded content. Escalate material browser limitations to the mobile alternatives in DECISIONS.
+
+## Consolidated offline runner
+Use one review per major phase in [ROADMAP](ROADMAP.md). Foundation and selection precede UI, onboarding, tutor, pronunciation, bilingual lessons, adaptive memory, recognition, production and learner feedback. Apply the [final shortlist](research/PHASE_0_5_REPORT.md) over the broader research inventory. Live validation gates each relevant integration. Earlier planning labels in the research archive do not create additional phases.
+
+From root with Python 3.13 and Node 22.24:
+```sh
+python3 -m unittest discover -s benchmarks
+node benchmarks/audio.mjs
+python3 -m venv /tmp/mec-synth
+/tmp/mec-synth/bin/pip install espeakng-loader==0.2.4
+/tmp/mec-synth/bin/python benchmarks/synthetic.py
+```
+Chrome defaults to macOS. Set CHROME to another Chrome executable if needed. Browser probe uses fake audio in a muted temporary profile. Local synthetic output goes to ignored benchmarks/private/fixtures. Optional macOS Indian English pipeline check: `say -v Rishi -o benchmarks/private/fixtures/rishi.aiff "Um, I, I need a ticket"`. Keep generated material local. No distribution or external use rights assumed.
+
+### Response replay after authorisation
+Run `python3 benchmarks/evaluate.py benchmarks/private/run.jsonl --provider azure --provider google > benchmarks/private/report.json`. Omit filters for all. No API calls. Keep inputs and results private, exclude secrets, and review metadata before sharing. One line per attempt with provider (azure/google/sarvam/openai/anthropic), model, version (resolved revision), region, locale, config (nonempty object including endpoint, input revision, settings and cold/warm), date (ISO UTC), task, case, trial (1-based), status (ok/error/timeout/unsupported), ms and usd (null if unknown). Optional measure(call) wraps a callable that enforces its own deadline. Use observed billing units. Never include credentials or learner content.
+
+For success supply response as the provider JSON object. Tasks use cases.json. Tutor and speech cases use dictionary keys, drills and listen use exact text. Speech accepts Azure detailed lexical, Google synchronous results, Sarvam transcript or OpenAI text. Compare like-for-like cases and separate locales and modes. Word and character errors use NFC, casefolding and punctuation separation. CER counts Unicode code points without spaces. Means are per case attempt, not pooled. Filler and switch recall count expected tokens only. The rewrite trigger flags one known substitution for human inspection. Independently transcribe real authorised examples before scoring. Synthetic scripts are neither reviewed transcripts nor ground truth.
+
+Tutor prompt: “Act as a patient English teacher. Give one short response. Use Telugu when asked. Preserve valid English, ask when ambiguous and never infer pronunciation from text. Return a JSON object with action (correct, keep, teach, reply or clarify) and a nonempty reply.” Send only the first array element as user text. The other elements are provisional action and guidance for reviewers. Replay Chat Completions, Gemini generateContent or Anthropic Messages. Structural validity and action agreement cannot judge the reply itself.
+
+For Azure detailed drill responses provide optional labels in reference order, each [zero-based returned word index or null, human judgement]. Use intelligible, meaning_change, unclear or omission. Two independent listeners must adjudicate first. Count explicit None versus Mispronunciation only on aligned intelligible or meaning-changing segments. Report judged denominators, excluded positions, omissions and insertions separately. Coverage measures fields present per returned word. Never infer error from missing data. Review speaker-level differences before aggregating.
+
+Blind human review uses pass / revise / fail with evidence and reviewer disagreement. Tutor axes: accurate minimal correction, Telugu meaning and register, clarity, context, natural follow-up, adherence and invented claims. Reject any fabricated learner fact or score. Listening: randomise anonymous clips, equalise playback level, compare normal and slower delivery. Record ratings for naturalness, intelligibility, pronunciation, warmth, speed and teaching suitability in ratings. Pass requires clear meaning and comfortable delivery, revise indicates a repairable issue, fail indicates misleading or unusable output. Never use the tutor as sole judge.
