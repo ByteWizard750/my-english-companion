@@ -1,0 +1,716 @@
+:root {
+  --ink: #241933;
+  --violet: #66349c;
+  --line: #e4dce7;
+  background: #f9f6f3;
+  color: var(--ink);
+}
+p,
+small {
+  color: #594f64;
+}
+h1,
+h2,
+.focusbox h1 {
+  font-family: Georgia, "Noto Sans Telugu", serif;
+  font-weight: 500;
+  letter-spacing: -0.04em;
+  text-wrap: balance;
+}
+h1,
+.focusbox h1 {
+  font-size: clamp(1.94rem, 4vw, 2.9rem);
+}
+header,
+nav {
+  background: #fffcfa;
+}
+.brand span,
+.primary,
+.mic,
+.courseLink.now > span {
+  background: #622b94;
+  color: white;
+}
+.primary,
+.academy .primary {
+  border-radius: 999px;
+  min-height: 54px;
+  box-shadow: 0 6px 16px #45235320;
+}
+.active,
+.language,
+.hint,
+[aria-pressed="true"],
+.slots button {
+  color: #51257b;
+  background: #efe5fc;
+  border-color: #8555ad;
+}
+.active svg {
+  fill: #dec5fa;
+}
+summary,
+.courseLink b,
+.quiet,
+.kicker {
+  color: #65358a;
+}
+button:focus-visible,
+a:focus-visible,
+summary:focus-visible {
+  outline: 3px solid #a75b18;
+  box-shadow: 0 0 0 3px #fff;
+}
+progress::-webkit-progress-value {
+  background: #8449ae;
+  transition: width 0.45s;
+}
+progress::-webkit-progress-bar {
+  background: #e8e0ee;
+}
+section,
+.row,
+.classgrid article {
+  box-shadow: none;
+  border: none;
+  background: transparent;
+  border-radius: 0;
+  border-bottom: 1px solid var(--line);
+  padding: 1.1rem 0;
+  margin: 0;
+}
+.row:hover {
+  background: #eee7f0;
+}
+section h2,
+.row strong {
+  letter-spacing: -0.025em;
+}
+form label {
+  font-size: 0.94rem;
+}
+form input,
+form select {
+  border: 1px solid #d2c6d8;
+  background: #fffdfa;
+  border-radius: 16px;
+}
+form .choices button {
+  border-radius: 18px;
+  min-height: 51px;
+}
+details {
+  border-color: var(--line);
+}
+.stage,
+.faculty,
+.academy,
+.story,
+.ribbon,
+.panorama {
+  background: #322047 url(/studio/view0.webp) center/cover;
+  overflow: hidden;
+  isolation: isolate;
+  position: relative;
+  border-radius: 26px;
+}
+.academy:before,
+.faculty:before,
+.stage:before,
+.syllabus section:before {
+  display: none;
+}
+.maya {
+  display: block;
+  position: relative;
+  aspect-ratio: 1;
+  align-self: end;
+  flex-shrink: 0;
+  transform-origin: bottom center;
+  animation: breathe 5s ease-in-out infinite;
+}
+.maya img {
+  object-fit: contain;
+  width: 100%;
+  height: 100%;
+  transform-origin: 50% 100%;
+  animation: arrive 0.42s ease-out;
+}
+.maya.thinking img,
+.maya.listening img {
+  animation: nod 3.2s ease infinite;
+}
+.maya.speaking img {
+  animation: talking 1s ease infinite;
+}
+.maya.paused,
+.maya.recovery {
+  animation: none;
+  filter: saturate(0.55);
+}
+.maya.celebrating img,
+.maya.encouraging img {
+  animation: cheer 0.65s;
+}
+.stage .maya {
+  width: auto;
+  max-width: 96%;
+  object-fit: contain;
+}
+.stage b {
+  background: #26183bee;
+  z-index: 1;
+}
+.stage {
+  border-radius: 30px 30px 8px 8px;
+}
+.gateway .stage {
+  height: clamp(165px, 29dvh, 290px);
+  margin: 0 auto 25px;
+}
+.gateway .maya {
+  height: 96%;
+  position: absolute;
+  right: 4%;
+  bottom: 0;
+}
+.salute {
+  position: absolute;
+  left: 6%;
+  top: 18%;
+  width: 35%;
+  color: white;
+  font: italic clamp(1.7rem, 6vw, 2.8rem)/1.04 Georgia;
+  z-index: 2;
+  text-shadow: 0 2px 9px #170e29;
+}
+.gateway .stage:after,
+.faculty:after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(90deg, #221637ee, transparent 95%);
+}
+.gateway > .quiet {
+  margin: 12px auto;
+}
+.gateway > small {
+  text-align: center;
+}
+.gateway h1 {
+  font-size: clamp(1.72rem, 6vw, 2.45rem);
+}
+.academy {
+  min-height: 345px;
+  background-size: cover;
+  background-position: center;
+  padding: 34px;
+  margin: 18px 0;
+  color: white;
+}
+.academy .maya {
+  width: min(42%, 340px);
+  right: 3%;
+  bottom: 0;
+}
+.teacherTag,
+.eyeline,
+.panorama small {
+  font-size: 0.78rem;
+  letter-spacing: 0.06em;
+  color: #ffe1b6;
+  text-transform: uppercase;
+  font-weight: 750;
+}
+.eyeline {
+  display: block;
+  margin-top: 15px;
+  color: white;
+}
+.academy .primary {
+  background: #ffda96;
+  color: #2e1737;
+  width: fit-content;
+  min-width: 220px;
+}
+.academy .lessoncopy {
+  width: 53%;
+}
+.academy h2 {
+  margin: 10px 0;
+}
+.academy small,
+.academy p,
+.faculty p,
+.faculty small,
+.panorama small,
+.story p,
+.story .quiet,
+.intro p {
+  color: white;
+}
+.academy p {
+  max-width: 34ch;
+}
+.academy + .between {
+  margin-top: 16px;
+}
+.faculty {
+  background-position: 65% center;
+  position: sticky;
+  top: 12px;
+}
+.faculty > div {
+  background: #2c1b42;
+  padding: 20px;
+}
+.faculty p {
+  font-family: Georgia, serif;
+  font-size: 1.21rem;
+  line-height: 1.32;
+  margin: 10px 0 0;
+}
+.faculty.intro {
+  background-position: 60% center;
+}
+.intro:after {
+  background: linear-gradient(90deg, transparent, #21142fe6 40%);
+}
+.intro > div {
+  background: none;
+}
+.classgrid {
+  gap: 0;
+  grid-template-columns: 35% 65%;
+  background: #fffdfa;
+  border-radius: 26px;
+  box-shadow: 0 22px 60px #3c194611;
+}
+.classgrid article {
+  padding: 24px;
+  border: 0;
+}
+.classgrid h1 {
+  font-size: 1.7rem;
+}
+.blackboard {
+  background: #251f40;
+  background-image: radial-gradient(#ffffff12 1px, transparent 1px);
+  background-size: 16px 16px;
+  border-radius: 22px;
+  box-shadow: inset 0 0 0 4px #44375b;
+}
+.blackboard .blocks > div {
+  border-radius: 12px;
+}
+.blackboard .blocks > div:nth-child(2) {
+  background: #ffda99;
+  color: #341f29;
+}
+.blackboard .blocks > div:nth-child(2) small {
+  color: #341f29;
+}
+.blackboard .blocks > div:nth-child(3) {
+  background: #d5bff4;
+  color: #291e39;
+}
+.blackboard .blocks > div:nth-child(3) small {
+  color: #291e39;
+}
+.rail {
+  position: relative;
+  background: #9486ad;
+  height: 2px;
+  margin: 19px 0;
+}
+.rail i {
+  position: absolute;
+  top: 50%;
+  width: 13px;
+  height: 13px;
+  background: #ffdb98;
+  box-shadow: 0 0 0 5px #ffda992d;
+  transform: translate(-50%, -50%);
+  transition: left 0.45s;
+  border-radius: 50%;
+}
+.example mark,
+.diff mark {
+  display: inline-block;
+  animation: arrive 0.45s;
+}
+.diff mark {
+  border-bottom: 2px dashed #91371b;
+  background: #ffdebb;
+  margin-right: 5px;
+}
+.bank button,
+.slots button {
+  min-height: 48px;
+  box-shadow: 0 3px 0 #e1d5eb;
+  border-radius: 12px;
+}
+.good,
+.again,
+.slots button,
+.pantry {
+  animation: arrive 0.32s;
+}
+[data-scene="Complete"] .faculty {
+  background-image: url(/studio/view3.webp);
+}
+[data-scene="Revision"] .faculty {
+  background-image: url(/studio/view2.webp);
+}
+[data-scene="Assessment"] .faculty {
+  background-image: url(/studio/view1.webp);
+}
+[data-kind="Arrange"],
+[data-kind="Translate"],
+[data-kind="Listen"] {
+  border-left: 4px solid #a677d2;
+  padding-left: 9px;
+}
+.atlas {
+  border-radius: 25px;
+  background: #f1e8f3;
+  margin: 16px 0;
+  overflow: hidden;
+}
+.panorama {
+  border-radius: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+  color: white;
+  min-height: 185px;
+  padding: 20px;
+}
+.panorama h2 {
+  margin: 6px 0 0;
+  font-size: 2rem;
+}
+.atlas .trail {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(2, 112px);
+  position: relative;
+  inset: auto;
+  transform: none;
+  width: 100%;
+  height: auto;
+  padding: 0;
+  max-width: 620px;
+  margin: auto;
+}
+.trail > svg {
+  position: absolute;
+  width: 100%;
+  height: 336px;
+  top: -4px;
+  pointer-events: none;
+}
+.trail > a {
+  position: relative;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 8px;
+  text-align: center;
+  padding-top: 24px;
+}
+.trail b {
+  display: grid;
+  place-items: center;
+  color: #45265a;
+  background: #fffcfa;
+  width: 50px;
+  height: 46px;
+  border-radius: 50%;
+  box-shadow: 0 5px #d0bdd8;
+}
+.trail .here b {
+  background: #692594;
+  color: white;
+  animation: beacon 2s infinite;
+}
+.trail .finished b {
+  background: #11655d;
+  color: white;
+}
+.trail small {
+  font-size: 0.77rem;
+  font-weight: 700;
+}
+.syllabus {
+  border: none;
+  margin: 0;
+  padding: 0;
+}
+.syllabus section {
+  scroll-margin-top: 100px;
+}
+.syllabus section:target {
+  background: #f3eaf8;
+  padding: 16px;
+  border-radius: 20px;
+}
+.story,
+.ribbon {
+  background-image:
+    linear-gradient(90deg, #221437ee, #24133999), url(/studio/view3.webp);
+  color: white;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 24px;
+  margin: 18px auto;
+  flex-wrap: wrap;
+}
+.story h2 {
+  margin: 0;
+}
+.story > div:last-child {
+  flex: 1;
+  min-width: 150px;
+}
+.story .quiet {
+  justify-content: start;
+}
+.orbit,
+.orbit b {
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  width: 104px;
+  height: 104px;
+  animation: arrive 0.55s;
+}
+.orbit b {
+  width: 90px;
+  height: 90px;
+  background: #291d44;
+  font-size: 1.66rem;
+}
+.ribbon b {
+  font: 2rem Georgia;
+}
+.focusbox.center .stage {
+  background-image: url(/studio/view3.webp);
+  border-radius: 120px 120px 22px 22px;
+}
+.focusbox.center section {
+  font: 1.35rem/1.32 Georgia;
+  margin: 0;
+}
+.focusbox.center section .quiet {
+  font: 700 1rem DM;
+}
+.mic {
+  box-shadow:
+    0 0 0 9px #e8dbf3,
+    0 12px 36px #7b44a343;
+}
+.bars i {
+  background: #793ea8;
+}
+.soundLab section {
+  background: #efe7f5;
+  border-radius: 30px;
+  padding: 20px 14px;
+  margin: 16px auto;
+}
+.soundLab .model {
+  border-radius: 20px;
+  color: white;
+  background: #2e2046;
+  padding: 22px 12px;
+}
+.model small {
+  color: #ffd7a1;
+}
+.model h2 {
+  font-size: 2rem;
+}
+.model .bars i {
+  background: #f5bb84;
+}
+@keyframes breathe {
+  50% {
+    transform: scale(1.012);
+  }
+}
+@keyframes talking {
+  45% {
+    transform: translateY(1%) rotate(0.7deg);
+  }
+}
+@keyframes nod {
+  50% {
+    transform: rotate(-1.4deg);
+  }
+}
+@keyframes cheer {
+  50% {
+    transform: translateY(-3%);
+  }
+}
+@keyframes arrive {
+  from {
+    opacity: 0.35;
+    transform: translateY(6px);
+  }
+}
+@keyframes beacon {
+  50% {
+    box-shadow: 0 0 0 10px #ad76d333;
+  }
+}
+@media (max-width: 740px) {
+  .academy {
+    padding: 20px 16px 16px;
+    min-height: 0;
+    border-radius: 22px;
+  }
+  .academy .maya {
+    bottom: 85px;
+    right: -4%;
+    width: 51%;
+    max-width: 218px;
+  }
+  .academy .lessoncopy {
+    width: 56%;
+    min-height: 189px;
+  }
+  .academy .primary {
+    width: 100%;
+    margin-top: 12px;
+  }
+  .academy h2 {
+    font-size: 1.8rem;
+  }
+  .academy p {
+    font-size: 0.94rem;
+  }
+  .eyeline {
+    font-size: 0.69rem;
+  }
+  .faculty {
+    top: 0;
+    position: relative;
+    align-items: end;
+    display: flex;
+    min-height: 128px;
+    border-radius: 22px 22px 0 0;
+  }
+  .faculty:after {
+    background: linear-gradient(90deg, transparent, #251331ef 44%);
+  }
+  .faculty > .maya {
+    width: 39%;
+    max-width: 174px;
+  }
+  .faculty > div {
+    background: transparent;
+    padding: 15px 12px;
+  }
+  .faculty p {
+    font-size: 1.01rem;
+  }
+  .classgrid {
+    display: block;
+  }
+  .classgrid article {
+    padding: 15px;
+  }
+  .story {
+    padding: 18px;
+    gap: 12px;
+  }
+  .orbit {
+    width: 82px;
+    height: 82px;
+  }
+  .orbit b {
+    width: 70px;
+    height: 70px;
+  }
+  .gateway .maya {
+    max-width: 58%;
+    right: 1%;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+.still *,
+.still *:before,
+.still *:after {
+  animation: none !important;
+  transition: none !important;
+}
+@media (max-width: 740px) {
+  .academy .maya {
+    bottom: 44px;
+    mask-image: linear-gradient(black 76%, transparent 100%);
+  }
+  .gateway .maya {
+    height: auto;
+    max-height: 100%;
+    width: 58%;
+    right: 0;
+  }
+  .gateway .maya img {
+    object-position: bottom;
+  }
+}
+.storyBeat {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 16px;
+  background: #f1e7fc;
+  border-radius: 16px;
+  animation: arrive 0.4s;
+}
+.storyBeat mark {
+  display: inline-block;
+  animation: arrive 0.4s;
+  border-radius: 6px;
+  padding: 2px 6px;
+}
+.storyBeat p {
+  font: 1.32rem Georgia;
+  color: #352143;
+}
+.morning > .quiet {
+  display: inline-flex;
+  margin-right: 14px;
+}
+.trail a {
+  scroll-margin: 100px;
+}
+a:hover,
+button:enabled:hover {
+  transform: none;
+}
+.primary:hover {
+  box-shadow: 0 5px 20px #51257b42;
+}
+.skip:not(:focus) {
+  clip-path: inset(100%);
+}
+.storyBeat {
+  margin: 12px 0;
+}
+.between > button,
+.between > a {
+  min-width: 44px;
+}

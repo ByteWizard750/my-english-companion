@@ -1,0 +1,3126 @@
+{
+  "version": 4,
+  "levels": [
+    "Foundations Check",
+    "Everyday Communication",
+    "Confident Communication"
+  ],
+  "units": [
+    {
+      "id": "1.1",
+      "title": "Me and My Family",
+      "goal": "introduce myself and my family and ask basic questions",
+      "prior": "—",
+      "grammar": "to be (+ − ?), subject pronouns, possessives, a/an, plural nouns",
+      "words": "family, jobs, languages, numbers 0–100, days/months; Nice to meet you, How do you spell…?",
+      "sound": "syllables intro, -s endings in names, 13/30",
+      "listen": "introductions; phone-number dictation",
+      "speak": "introduce yourself and family; meet a neighbour",
+      "sequence": [
+        {
+          "id": "1.1.1",
+          "title": "I am, you are",
+          "type": "G-F",
+          "detail": "Introduce yourself: I am / you are, I/you, name, job, country; examples first, rule card, tile building; say 4 sentences about yourself",
+          "check": "Q",
+          "minutes": "20"
+        },
+        {
+          "id": "1.1.2",
+          "title": "He, she, we, they",
+          "type": "G-F",
+          "detail": "is/are for others; negatives and yes/no questions with be; short answers; guided pair practice with pictures",
+          "check": "Q",
+          "minutes": "22"
+        },
+        {
+          "id": "1.1.3",
+          "title": "Family and jobs",
+          "type": "V",
+          "detail": "14 words and chunks on a family-tree scene; numbers 0–100; recall without Telugu; say-it-your-way sentences",
+          "check": "Q",
+          "minutes": "20"
+        },
+        {
+          "id": "1.1.4",
+          "title": "My, your, his, her; a/an; plurals",
+          "type": "G-F",
+          "detail": "Possessives, a/an by sound, regular plurals; sentence correction; describe three family members",
+          "check": "Q",
+          "minutes": "22"
+        },
+        {
+          "id": "1.1.5",
+          "title": "Meeting people",
+          "type": "L",
+          "detail": "Two introductions: gist then detail; dictate phone numbers; shadow two lines",
+          "check": "LC, D",
+          "minutes": "20"
+        },
+        {
+          "id": "1.1.6",
+          "title": "Introduce yourself and your family",
+          "type": "S+A",
+          "detail": "Plan–practise–perform; review of lessons 1–5; unit check",
+          "check": "S, U",
+          "minutes": "25"
+        }
+      ]
+    },
+    {
+      "id": "1.2",
+      "title": "Clear Speech: Sounds, Syllables and Stress",
+      "goal": "say and hear the sounds and stress patterns that most affect being understood, and give personal details clearly",
+      "prior": "—",
+      "grammar": "none new",
+      "words": "spelling alphabet, numbers, addresses; Could you repeat that?",
+      "sound": "vowel length, /θ ð/, /v w/, voicing, final consonants, clusters, word stress",
+      "listen": "minimal pairs; dictation of names and numbers",
+      "speak": "spell my name, give an address, repair a misunderstanding; confirm a booking by phone",
+      "sequence": [
+        {
+          "id": "1.2.1",
+          "title": "The sounds of English",
+          "type": "P",
+          "detail": "Which English sounds Telugu also has and which are new [G, to validate]; long/short vowels (ship/sheep, full/fool); listen and choose",
+          "check": "PD",
+          "minutes": "20"
+        },
+        {
+          "id": "1.2.2",
+          "title": "/θ ð/ and /v w/",
+          "type": "P",
+          "detail": "Mouth visuals; minimal pairs (think/sink, vine/wine); imitate; short sentences",
+          "check": "PD",
+          "minutes": "22"
+        },
+        {
+          "id": "1.2.3",
+          "title": "Ending your words",
+          "type": "P",
+          "detail": "Final consonants (cat, bed, desk) without an added vowel; voiced/voiceless endings (back/bag) heard first",
+          "check": "PD",
+          "minutes": "22"
+        },
+        {
+          "id": "1.2.4",
+          "title": "Two or three consonants together",
+          "type": "P",
+          "detail": "school, street, spoon; desks, asked; slow-down technique; record and compare",
+          "check": "PD",
+          "minutes": "22"
+        },
+        {
+          "id": "1.2.5",
+          "title": "Syllables and word stress",
+          "type": "P",
+          "detail": "Count syllables; mark the strong syllable; 2–3 syllable words; 13/30, 15/50",
+          "check": "PD",
+          "minutes": "22"
+        },
+        {
+          "id": "1.2.6",
+          "title": "Names, numbers, addresses",
+          "type": "V+L",
+          "detail": "Spelling alphabet; dictation of names and numbers; repair phrases (Could you repeat that?)",
+          "check": "D",
+          "minutes": "22"
+        },
+        {
+          "id": "1.2.7",
+          "title": "Give your details clearly",
+          "type": "S+A",
+          "detail": "Phone call to confirm a booking; unit check with perception items",
+          "check": "S, U",
+          "minutes": "25"
+        }
+      ]
+    },
+    {
+      "id": "1.3",
+      "title": "Daily Life",
+      "goal": "describe my day and ask about other people’s",
+      "prior": "1.1",
+      "grammar": "present simple (+ − ?), do/does, third-person -s, frequency adverbs, at/on/in for time",
+      "words": "daily verbs, time telling, household tasks; What time do you…? How often…?",
+      "sound": "-s/-es endings",
+      "listen": "someone’s routine",
+      "speak": "describe my day; schedules with a neighbour or clinic",
+      "sequence": [
+        {
+          "id": "1.3.1",
+          "title": "I get up at six",
+          "type": "G-F",
+          "detail": "Present simple affirmative; routine verbs; at + time",
+          "check": "Q",
+          "minutes": "22"
+        },
+        {
+          "id": "1.3.2",
+          "title": "He gets up at six",
+          "type": "G-F",
+          "detail": "Third-person -s/-es, spelling and sound",
+          "check": "Q",
+          "minutes": "22"
+        },
+        {
+          "id": "1.3.3",
+          "title": "I don’t / Do you?",
+          "type": "G-F",
+          "detail": "Negatives and questions; the do/does helper; short answers",
+          "check": "Q",
+          "minutes": "24"
+        },
+        {
+          "id": "1.3.4",
+          "title": "Times and routines",
+          "type": "V",
+          "detail": "Telling time, frequency adverbs, 14 routine chunks",
+          "check": "Q",
+          "minutes": "20"
+        },
+        {
+          "id": "1.3.5",
+          "title": "A day in someone’s life",
+          "type": "L",
+          "detail": "Gist and detail; order the day",
+          "check": "LC",
+          "minutes": "20"
+        },
+        {
+          "id": "1.3.6",
+          "title": "Ask and tell about your day",
+          "type": "G-U+S",
+          "detail": "Interview role-play, plan–practise–perform",
+          "check": "S",
+          "minutes": "24"
+        },
+        {
+          "id": "1.3.7",
+          "title": "Review and unit check",
+          "type": "R+A",
+          "detail": "Mixed retrieval, notes page, check",
+          "check": "RT, U",
+          "minutes": "25"
+        }
+      ]
+    },
+    {
+      "id": "1.4",
+      "title": "Home and Things Around Me",
+      "goal": "say what there is in my home and where things are",
+      "prior": "1.3",
+      "grammar": "there is/are, this/that/these/those, place prepositions, countable/uncountable with a/some/any, a vs the",
+      "words": "rooms, furniture, kitchen; next to, between",
+      "sound": "/ð/ in this/that, plural endings",
+      "listen": "describing a home",
+      "speak": "describe my kitchen; showing a repair person around",
+      "sequence": [
+        {
+          "id": "1.4.1",
+          "title": "There is, there are",
+          "type": "G-F",
+          "detail": "there is/are, a/an/some/any; negatives and questions",
+          "check": "Q",
+          "minutes": "22"
+        },
+        {
+          "id": "1.4.2",
+          "title": "This, that, here, there",
+          "type": "G-F",
+          "detail": "this/that/these/those; in, on, next to, between, behind",
+          "check": "Q",
+          "minutes": "22"
+        },
+        {
+          "id": "1.4.3",
+          "title": "Rooms and kitchen",
+          "type": "V",
+          "detail": "14 items on a hotspot scene; collocations (switch on, turn off)",
+          "check": "Q",
+          "minutes": "20"
+        },
+        {
+          "id": "1.4.4",
+          "title": "Where is it?",
+          "type": "G-U",
+          "detail": "a vs the when describing a room; guided description with prompts",
+          "check": "Q, S",
+          "minutes": "22"
+        },
+        {
+          "id": "1.4.5",
+          "title": "Describing a home",
+          "type": "L",
+          "detail": "Floor-plan listening: place the furniture",
+          "check": "LC",
+          "minutes": "20"
+        },
+        {
+          "id": "1.4.6",
+          "title": "Describe my home",
+          "type": "S+A",
+          "detail": "Plan–practise–perform; unit check",
+          "check": "S, U",
+          "minutes": "25"
+        }
+      ]
+    },
+    {
+      "id": "1.5",
+      "title": "Food, Shopping and Money",
+      "goal": "shop, ask prices and quantities and make polite requests",
+      "prior": "1.4",
+      "grammar": "much/many/a lot of/a few/a little, how much/many, can/could requests, would like",
+      "words": "food, quantities, money, clothes; How much is…? Can I have…?",
+      "sound": "numbers stress, /v/ in vegetables",
+      "listen": "market dialogue; prices",
+      "speak": "shopping role-play; ordering food",
+      "sequence": [
+        {
+          "id": "1.5.1",
+          "title": "How much, how many",
+          "type": "G-F",
+          "detail": "countable/uncountable; much/many/a lot of/a few/a little",
+          "check": "Q",
+          "minutes": "22"
+        },
+        {
+          "id": "1.5.2",
+          "title": "Can I have…? I’d like…",
+          "type": "G-F",
+          "detail": "can/could/would like for requests; polite shop language",
+          "check": "Q",
+          "minutes": "22"
+        },
+        {
+          "id": "1.5.3",
+          "title": "Food, quantities and money",
+          "type": "V",
+          "detail": "14 items; containers; prices; numbers to 1000",
+          "check": "Q",
+          "minutes": "20"
+        },
+        {
+          "id": "1.5.4",
+          "title": "Numbers and prices",
+          "type": "P+L",
+          "detail": "13/30, 15/50, stress and dictation",
+          "check": "D, PD",
+          "minutes": "20"
+        },
+        {
+          "id": "1.5.5",
+          "title": "At the market",
+          "type": "G-U",
+          "detail": "Both roles; prompts then free",
+          "check": "S",
+          "minutes": "22"
+        },
+        {
+          "id": "1.5.6",
+          "title": "Order and shop",
+          "type": "S+A",
+          "detail": "Plan–practise–perform; unit check",
+          "check": "S, U",
+          "minutes": "25"
+        }
+      ]
+    },
+    {
+      "id": "1.6",
+      "title": "Right Now and Plans",
+      "goal": "say what is happening and make simple plans and invitations",
+      "prior": "1.3",
+      "grammar": "present continuous, going to, will for offers (light)",
+      "words": "activities, weather, weekend; Shall we…?",
+      "sound": "-ing endings, weak to",
+      "listen": "phone chat about plans",
+      "speak": "invite, accept, decline; arrange a visit",
+      "sequence": [
+        {
+          "id": "1.6.1",
+          "title": "What are you doing?",
+          "type": "G-F",
+          "detail": "Present continuous (+ − ?); spelling of -ing",
+          "check": "Q",
+          "minutes": "22"
+        },
+        {
+          "id": "1.6.2",
+          "title": "I’m going to…",
+          "type": "G-F",
+          "detail": "going to for plans; will for offers and quick decisions",
+          "check": "Q",
+          "minutes": "22"
+        },
+        {
+          "id": "1.6.3",
+          "title": "Activities, weather, weekends",
+          "type": "V",
+          "detail": "14 chunks; Shall we…?",
+          "check": "Q",
+          "minutes": "20"
+        },
+        {
+          "id": "1.6.4",
+          "title": "A phone chat about plans",
+          "type": "L",
+          "detail": "Gist and detail; weak to",
+          "check": "LC",
+          "minutes": "20"
+        },
+        {
+          "id": "1.6.5",
+          "title": "Invitations",
+          "type": "G-U",
+          "detail": "Invite, accept, decline politely",
+          "check": "S",
+          "minutes": "22"
+        },
+        {
+          "id": "1.6.6",
+          "title": "Arrange a visit",
+          "type": "S+A",
+          "detail": "Plan–practise–perform; unit check",
+          "check": "S, U",
+          "minutes": "25"
+        }
+      ]
+    },
+    {
+      "id": "1.7",
+      "title": "Yesterday",
+      "goal": "say what happened in the past",
+      "prior": "1.3",
+      "grammar": "past simple: was/were, regular and about 30 irregular verbs, did + negative/question",
+      "words": "past time expressions; What did you do?",
+      "sound": "-ed endings /t d ɪd/",
+      "listen": "a weekend story",
+      "speak": "tell yesterday in 6 sentences; tell a doctor what happened",
+      "sequence": [
+        {
+          "id": "1.7.1",
+          "title": "Was and were",
+          "type": "G-F",
+          "detail": "Past of be; time expressions",
+          "check": "Q",
+          "minutes": "20"
+        },
+        {
+          "id": "1.7.2",
+          "title": "Worked, watched, visited",
+          "type": "G-F",
+          "detail": "Regular past; -ed sounds /t d ɪd/ with listening",
+          "check": "Q, PD",
+          "minutes": "22"
+        },
+        {
+          "id": "1.7.3",
+          "title": "Went, ate, saw",
+          "type": "G-F",
+          "detail": "15 irregular verbs, grouped by pattern",
+          "check": "Q",
+          "minutes": "22"
+        },
+        {
+          "id": "1.7.4",
+          "title": "Did you…? I didn’t…",
+          "type": "G-F",
+          "detail": "did for negatives and questions; verb returns to base form",
+          "check": "Q",
+          "minutes": "24"
+        },
+        {
+          "id": "1.7.5",
+          "title": "15 more verbs and time chunks",
+          "type": "V",
+          "detail": "Irregular set 2; last night, two days ago",
+          "check": "Q",
+          "minutes": "20"
+        },
+        {
+          "id": "1.7.6",
+          "title": "A weekend story",
+          "type": "L",
+          "detail": "Order the events; detail",
+          "check": "LC",
+          "minutes": "20"
+        },
+        {
+          "id": "1.7.7",
+          "title": "Tell yesterday",
+          "type": "S+A",
+          "detail": "6-sentence account; tell a doctor what happened; unit check",
+          "check": "S, U",
+          "minutes": "25"
+        }
+      ]
+    },
+    {
+      "id": "2.1",
+      "title": "Getting Information",
+      "goal": "ask for information politely in any tense",
+      "prior": "1.3, 1.6, 1.7",
+      "grammar": "question consolidation, subject/object questions, final prepositions, indirect questions",
+      "words": "enquiry language; Could you tell me…?",
+      "sound": "question intonation",
+      "listen": "station and reception enquiries",
+      "speak": "service role-play; hospital reception",
+      "sequence": [
+        {
+          "id": "2.1.1",
+          "title": "Questions in every tense",
+          "type": "G-F",
+          "detail": "One pattern: wh-word + helper + subject + verb, across do/did/is/have/will",
+          "check": "Q",
+          "minutes": "22"
+        },
+        {
+          "id": "2.1.2",
+          "title": "Who called? Who did you call?",
+          "type": "G-F",
+          "detail": "Subject vs object questions",
+          "check": "Q",
+          "minutes": "22"
+        },
+        {
+          "id": "2.1.3",
+          "title": "Who are you talking to?",
+          "type": "G-F",
+          "detail": "Final prepositions in questions",
+          "check": "Q",
+          "minutes": "20"
+        },
+        {
+          "id": "2.1.4",
+          "title": "Could you tell me where…?",
+          "type": "G-F",
+          "detail": "Polite indirect questions and word order",
+          "check": "Q",
+          "minutes": "24"
+        },
+        {
+          "id": "2.1.5",
+          "title": "Questions that sound polite",
+          "type": "P",
+          "detail": "Rising and falling intonation",
+          "check": "PD",
+          "minutes": "20"
+        },
+        {
+          "id": "2.1.6",
+          "title": "At the station, at reception",
+          "type": "L+V",
+          "detail": "Enquiry dialogues; service vocabulary",
+          "check": "LC",
+          "minutes": "22"
+        },
+        {
+          "id": "2.1.7",
+          "title": "Service role-play",
+          "type": "S+A",
+          "detail": "Ask 6 questions to get what you need; unit check",
+          "check": "S, U",
+          "minutes": "25"
+        }
+      ]
+    },
+    {
+      "id": "2.2",
+      "title": "Telling Stories",
+      "goal": "tell a short story in order",
+      "prior": "1.7",
+      "grammar": "past simple vs past continuous, when/while/as, sequencing linkers",
+      "words": "events, feelings; What happened next?",
+      "sound": "sentence stress in stories",
+      "listen": "an anecdote",
+      "speak": "1-minute story; telling family about an incident",
+      "sequence": [
+        {
+          "id": "2.2.1",
+          "title": "I was cooking when…",
+          "type": "G-F",
+          "detail": "Past continuous for background",
+          "check": "Q",
+          "minutes": "22"
+        },
+        {
+          "id": "2.2.2",
+          "title": "When and while",
+          "type": "G-F",
+          "detail": "Past simple vs past continuous in one story",
+          "check": "Q",
+          "minutes": "24"
+        },
+        {
+          "id": "2.2.3",
+          "title": "First, then, suddenly",
+          "type": "V",
+          "detail": "Sequencing words; feelings and accidents",
+          "check": "Q",
+          "minutes": "20"
+        },
+        {
+          "id": "2.2.4",
+          "title": "Stress in a story",
+          "type": "P",
+          "detail": "Sentence stress, emphasis, -ed review",
+          "check": "PD",
+          "minutes": "20"
+        },
+        {
+          "id": "2.2.5",
+          "title": "An anecdote",
+          "type": "L",
+          "detail": "Sequence the events; infer feelings",
+          "check": "LC",
+          "minutes": "20"
+        },
+        {
+          "id": "2.2.6",
+          "title": "Retell from pictures",
+          "type": "G-U",
+          "detail": "Picture sequence then retell with support",
+          "check": "S",
+          "minutes": "22"
+        },
+        {
+          "id": "2.2.7",
+          "title": "Tell a one-minute story",
+          "type": "S+A",
+          "detail": "Plan–practise–perform; unit check",
+          "check": "S, U",
+          "minutes": "25"
+        }
+      ]
+    },
+    {
+      "id": "2.3",
+      "title": "Experiences and Updates",
+      "goal": "talk about experiences and recent news without confusing past and present",
+      "prior": "1.7",
+      "grammar": "present perfect (experience, result, duration), ever/never/just/already/yet/for/since, vs past simple",
+      "words": "travel, life experiences, ~30 participles; Have you ever…?",
+      "sound": "contractions ’ve/’s, weak have",
+      "listen": "people sharing experiences",
+      "speak": "interview a friend; talking with relatives abroad",
+      "sequence": [
+        {
+          "id": "2.3.1",
+          "title": "I have visited…",
+          "type": "G-F",
+          "detail": "Present perfect form, regular participles, the idea of ‘connected to now’",
+          "check": "Q",
+          "minutes": "24"
+        },
+        {
+          "id": "2.3.2",
+          "title": "Done, seen, been",
+          "type": "G-F",
+          "detail": "30 irregular participles; negatives, questions, short answers",
+          "check": "Q",
+          "minutes": "24"
+        },
+        {
+          "id": "2.3.3",
+          "title": "Have you ever…?",
+          "type": "G-F",
+          "detail": "Experience: ever/never, been vs gone",
+          "check": "Q, S",
+          "minutes": "22"
+        },
+        {
+          "id": "2.3.4",
+          "title": "Just, already, yet",
+          "type": "G-F",
+          "detail": "Recent news and results",
+          "check": "Q",
+          "minutes": "22"
+        },
+        {
+          "id": "2.3.5",
+          "title": "Past simple or present perfect?",
+          "type": "G-F",
+          "detail": "Finished time vs connection to now; for/since",
+          "check": "Q",
+          "minutes": "25"
+        },
+        {
+          "id": "2.3.6",
+          "title": "I’ve been to…",
+          "type": "P+V",
+          "detail": "Contractions ’ve/’s, weak have; travel chunks",
+          "check": "PD, Q",
+          "minutes": "22"
+        },
+        {
+          "id": "2.3.7",
+          "title": "People share experiences",
+          "type": "L+G-U",
+          "detail": "Listen, then interview a friend (role-play)",
+          "check": "LC, S",
+          "minutes": "24"
+        },
+        {
+          "id": "2.3.8",
+          "title": "Talk about your experiences",
+          "type": "S+A",
+          "detail": "Plan–practise–perform; unit check",
+          "check": "S, U",
+          "minutes": "25"
+        }
+      ]
+    },
+    {
+      "id": "2.4",
+      "title": "Health and Services",
+      "goal": "explain a problem, ask for and give advice, follow instructions",
+      "prior": "1.5",
+      "grammar": "should, must, have to, need to, can/could/may, imperatives",
+      "words": "body, symptoms, pharmacy; I’ve got a pain in…",
+      "sound": "stress in medicine, appointment, weak to",
+      "listen": "doctor’s instructions; medicine label",
+      "speak": "doctor–patient role-play (both roles); pharmacy",
+      "sequence": [
+        {
+          "id": "2.4.1",
+          "title": "You should…",
+          "type": "G-F",
+          "detail": "should/shouldn’t for advice",
+          "check": "Q",
+          "minutes": "20"
+        },
+        {
+          "id": "2.4.2",
+          "title": "You must, you have to",
+          "type": "G-F",
+          "detail": "must/mustn’t/have to/don’t have to/need to",
+          "check": "Q",
+          "minutes": "24"
+        },
+        {
+          "id": "2.4.3",
+          "title": "Can I? Could you? May I?",
+          "type": "G-F",
+          "detail": "Ability, permission, requests",
+          "check": "Q",
+          "minutes": "22"
+        },
+        {
+          "id": "2.4.4",
+          "title": "Body, symptoms, pharmacy",
+          "type": "V",
+          "detail": "14 items; I’ve got a pain in…",
+          "check": "Q",
+          "minutes": "20"
+        },
+        {
+          "id": "2.4.5",
+          "title": "Doctor’s instructions",
+          "type": "L",
+          "detail": "Listening and a short medicine-label reading",
+          "check": "LC",
+          "minutes": "22"
+        },
+        {
+          "id": "2.4.6",
+          "title": "Doctor and patient",
+          "type": "G-U",
+          "detail": "Both roles; prompts then free",
+          "check": "S",
+          "minutes": "24"
+        },
+        {
+          "id": "2.4.7",
+          "title": "Describe a health problem",
+          "type": "S+A",
+          "detail": "Explain, ask, confirm; unit check",
+          "check": "S, U",
+          "minutes": "25"
+        }
+      ]
+    },
+    {
+      "id": "2.5",
+      "title": "Comparing and Choosing",
+      "goal": "compare things and say which I prefer",
+      "prior": "1.5",
+      "grammar": "comparatives, superlatives, as…as, too/enough, adverbs",
+      "words": "products, transport, places; I prefer…",
+      "sound": "weak than/as",
+      "listen": "product comparison",
+      "speak": "choose between two options; buying a phone",
+      "sequence": [
+        {
+          "id": "2.5.1",
+          "title": "Bigger, more expensive",
+          "type": "G-F",
+          "detail": "Adjectives and adverbs; comparatives",
+          "check": "Q",
+          "minutes": "22"
+        },
+        {
+          "id": "2.5.2",
+          "title": "The best, as good as",
+          "type": "G-F",
+          "detail": "Superlatives; as…as",
+          "check": "Q",
+          "minutes": "22"
+        },
+        {
+          "id": "2.5.3",
+          "title": "Too, enough",
+          "type": "G-F",
+          "detail": "too/enough with adjectives and nouns",
+          "check": "Q",
+          "minutes": "20"
+        },
+        {
+          "id": "2.5.4",
+          "title": "Describing products",
+          "type": "V+P",
+          "detail": "Collocations; weak than/as",
+          "check": "Q, PD",
+          "minutes": "22"
+        },
+        {
+          "id": "2.5.5",
+          "title": "Which one?",
+          "type": "G-U",
+          "detail": "Choose between two options in dialogue",
+          "check": "S",
+          "minutes": "22"
+        },
+        {
+          "id": "2.5.6",
+          "title": "Compare and choose",
+          "type": "S+A",
+          "detail": "Buying a phone or planning a journey; unit check",
+          "check": "S, U",
+          "minutes": "25"
+        }
+      ]
+    },
+    {
+      "id": "2.6",
+      "title": "Plans and Possibilities",
+      "goal": "talk about plans, predictions and conditions",
+      "prior": "1.6, 2.4",
+      "grammar": "will/going to/present continuous contrasts, might, first conditional, when/as soon as",
+      "words": "events, weather, careers; If it rains…",
+      "sound": "’ll contractions, list intonation",
+      "listen": "forecast; invitation",
+      "speak": "plan a trip; organise a family function",
+      "sequence": [
+        {
+          "id": "2.6.1",
+          "title": "Will, going to or now?",
+          "type": "G-F",
+          "detail": "Contrast three future forms by meaning",
+          "check": "Q",
+          "minutes": "24"
+        },
+        {
+          "id": "2.6.2",
+          "title": "It might rain",
+          "type": "G-F",
+          "detail": "might/may/probably for predictions",
+          "check": "Q",
+          "minutes": "20"
+        },
+        {
+          "id": "2.6.3",
+          "title": "If it rains…",
+          "type": "G-F",
+          "detail": "First conditional",
+          "check": "Q",
+          "minutes": "22"
+        },
+        {
+          "id": "2.6.4",
+          "title": "When, as soon as, unless",
+          "type": "G-F",
+          "detail": "Time and condition clauses",
+          "check": "Q",
+          "minutes": "22"
+        },
+        {
+          "id": "2.6.5",
+          "title": "Forecast and invitation",
+          "type": "L",
+          "detail": "Detail and inference",
+          "check": "LC",
+          "minutes": "20"
+        },
+        {
+          "id": "2.6.6",
+          "title": "Plan a trip together",
+          "type": "G-U",
+          "detail": "Negotiate and decide",
+          "check": "S",
+          "minutes": "24"
+        },
+        {
+          "id": "2.6.7",
+          "title": "Organise an event",
+          "type": "S+A",
+          "detail": "Plan–practise–perform; unit check",
+          "check": "S, U",
+          "minutes": "25"
+        }
+      ]
+    },
+    {
+      "id": "2.7",
+      "title": "People, Places and Descriptions",
+      "goal": "describe people and places and say which one I mean",
+      "prior": "2.5",
+      "grammar": "relative clauses (who/which/that/where), articles in depth, determiners",
+      "words": "appearance, character, places; She’s the one who…",
+      "sound": "chunking and pauses",
+      "listen": "identify a person from a description",
+      "speak": "describe a friend and a place; describe a lost item",
+      "sequence": [
+        {
+          "id": "2.7.1",
+          "title": "The man who…",
+          "type": "G-F",
+          "detail": "Relative clauses with who/which/that",
+          "check": "Q",
+          "minutes": "22"
+        },
+        {
+          "id": "2.7.2",
+          "title": "A place where…",
+          "type": "G-F",
+          "detail": "where/whose; clauses that define",
+          "check": "Q",
+          "minutes": "20"
+        },
+        {
+          "id": "2.7.3",
+          "title": "A, the, no article",
+          "type": "G-F",
+          "detail": "Articles in depth: specific vs general",
+          "check": "Q",
+          "minutes": "24"
+        },
+        {
+          "id": "2.7.4",
+          "title": "Every, each, some, any, no",
+          "type": "G-F",
+          "detail": "Determiners; possessive ’s",
+          "check": "Q",
+          "minutes": "20"
+        },
+        {
+          "id": "2.7.5",
+          "title": "Looks, character, places",
+          "type": "V",
+          "detail": "14 items; describing collocations",
+          "check": "Q",
+          "minutes": "20"
+        },
+        {
+          "id": "2.7.6",
+          "title": "Which person?",
+          "type": "L+G-U",
+          "detail": "Identify from a description, then describe",
+          "check": "LC, S",
+          "minutes": "22"
+        },
+        {
+          "id": "2.7.7",
+          "title": "Describe a friend and a place",
+          "type": "S+A",
+          "detail": "Plan–practise–perform; unit check",
+          "check": "S, U",
+          "minutes": "25"
+        }
+      ]
+    },
+    {
+      "id": "2.8",
+      "title": "Phone Calls, Messages and Polite English",
+      "goal": "handle calls, make polite requests and offers, write short messages",
+      "prior": "2.1, 2.4",
+      "grammar": "could/would/would you mind, shall I / I’ll, phrasal verbs as chunks",
+      "words": "phone language, appointments; Can I take a message?",
+      "sound": "politeness intonation",
+      "listen": "voicemail; automated messages",
+      "speak": "phone role-plays; booking; complaining politely",
+      "sequence": [
+        {
+          "id": "2.8.1",
+          "title": "Could you…? Would you mind…?",
+          "type": "G-F",
+          "detail": "Polite requests and replies",
+          "check": "Q",
+          "minutes": "22"
+        },
+        {
+          "id": "2.8.2",
+          "title": "Shall I…? I’ll…",
+          "type": "G-F",
+          "detail": "Offers and suggestions",
+          "check": "Q",
+          "minutes": "20"
+        },
+        {
+          "id": "2.8.3",
+          "title": "On the phone",
+          "type": "V",
+          "detail": "Phone and appointment chunks; phrasal verbs as chunks (hold on, call back)",
+          "check": "Q",
+          "minutes": "22"
+        },
+        {
+          "id": "2.8.4",
+          "title": "Clear on the phone",
+          "type": "P",
+          "detail": "Politeness intonation; spelling and numbers by phone",
+          "check": "PD",
+          "minutes": "20"
+        },
+        {
+          "id": "2.8.5",
+          "title": "Voicemail and automated messages",
+          "type": "L",
+          "detail": "Details and next action",
+          "check": "LC",
+          "minutes": "20"
+        },
+        {
+          "id": "2.8.6",
+          "title": "Phone role-plays; a short message",
+          "type": "G-U",
+          "detail": "Book an appointment, complain politely, write a 3-line message",
+          "check": "S",
+          "minutes": "24"
+        },
+        {
+          "id": "2.8.7",
+          "title": "A phone task",
+          "type": "S+A",
+          "detail": "Plan–practise–perform; unit check",
+          "check": "S, U",
+          "minutes": "25"
+        }
+      ]
+    },
+    {
+      "id": "2.9",
+      "title": "Clear Speech in Conversation",
+      "goal": "use stress, rhythm and intonation to make my meaning clear",
+      "prior": "1.2, 2.1",
+      "grammar": "none new",
+      "words": "markers Well, Actually, I mean",
+      "sound": "sentence stress, weak forms, linking, intonation, pace",
+      "listen": "connected-speech dictation",
+      "speak": "90-second planned talk; retell so a listener understands",
+      "sequence": [
+        {
+          "id": "2.9.1",
+          "title": "The important words",
+          "type": "P",
+          "detail": "Sentence stress: content vs function words",
+          "check": "PD",
+          "minutes": "22"
+        },
+        {
+          "id": "2.9.2",
+          "title": "Weak forms and rhythm",
+          "type": "P",
+          "detail": "to, of, and, can weak; the beat of English",
+          "check": "PD",
+          "minutes": "22"
+        },
+        {
+          "id": "2.9.3",
+          "title": "Words that join",
+          "type": "P",
+          "detail": "Linking and common reductions (recognition first)",
+          "check": "PD, D",
+          "minutes": "22"
+        },
+        {
+          "id": "2.9.4",
+          "title": "Up and down",
+          "type": "P",
+          "detail": "Intonation: questions, lists, surprise, politeness",
+          "check": "PD",
+          "minutes": "22"
+        },
+        {
+          "id": "2.9.5",
+          "title": "Chunks and pace",
+          "type": "P",
+          "detail": "Thought groups, pausing, comfortable pace",
+          "check": "S",
+          "minutes": "22"
+        },
+        {
+          "id": "2.9.6",
+          "title": "Connected speech",
+          "type": "L",
+          "detail": "Dictation of natural speech",
+          "check": "D",
+          "minutes": "20"
+        },
+        {
+          "id": "2.9.7",
+          "title": "A 90-second planned talk",
+          "type": "S+A",
+          "detail": "Apply stress, chunks, pace; unit check",
+          "check": "S, U",
+          "minutes": "25"
+        }
+      ]
+    },
+    {
+      "id": "3.1",
+      "title": "Habits and Changes",
+      "goal": "talk about past habits, change and what I have been doing",
+      "prior": "2.3",
+      "grammar": "used to/would, present perfect continuous, state vs action verbs",
+      "words": "lifestyle, change",
+      "sound": "used to /juːstə/",
+      "listen": "an elder describing changes",
+      "speak": "then-and-now; childhood stories with grandchildren",
+      "sequence": [
+        {
+          "id": "3.1.1",
+          "title": "I used to…",
+          "type": "G-F",
+          "detail": "used to for past habits and states; negatives and questions",
+          "check": "Q",
+          "minutes": "22"
+        },
+        {
+          "id": "3.1.2",
+          "title": "I would…",
+          "type": "G-F",
+          "detail": "would for repeated past actions vs used to",
+          "check": "Q",
+          "minutes": "20"
+        },
+        {
+          "id": "3.1.3",
+          "title": "I’ve been working",
+          "type": "G-F",
+          "detail": "Present perfect continuous: duration and recent activity",
+          "check": "Q",
+          "minutes": "24"
+        },
+        {
+          "id": "3.1.4",
+          "title": "Know or knowing?",
+          "type": "G-F",
+          "detail": "State vs action verbs",
+          "check": "Q",
+          "minutes": "20"
+        },
+        {
+          "id": "3.1.5",
+          "title": "Then and now",
+          "type": "L+V",
+          "detail": "An elder describes change; lifestyle vocabulary",
+          "check": "LC",
+          "minutes": "22"
+        },
+        {
+          "id": "3.1.6",
+          "title": "Then and now",
+          "type": "S+A",
+          "detail": "Compare past and present; unit check",
+          "check": "S, U",
+          "minutes": "25"
+        }
+      ]
+    },
+    {
+      "id": "3.2",
+      "title": "Work and Learning",
+      "goal": "talk about work, skills and goals and explain purposes",
+      "prior": "2.6",
+      "grammar": "gerund vs infinitive, purpose to/for/so that, able to/manage to",
+      "words": "jobs, skills, courses",
+      "sound": "compound-noun stress",
+      "listen": "course enquiry; interview",
+      "speak": "describe work; explain a goal",
+      "sequence": [
+        {
+          "id": "3.2.1",
+          "title": "Enjoy doing, want to do",
+          "type": "G-F",
+          "detail": "Verb + gerund or infinitive, set A (high-frequency verbs)",
+          "check": "Q",
+          "minutes": "22"
+        },
+        {
+          "id": "3.2.2",
+          "title": "Stop, remember, try",
+          "type": "G-F",
+          "detail": "Verbs that change meaning; set B",
+          "check": "Q",
+          "minutes": "22"
+        },
+        {
+          "id": "3.2.3",
+          "title": "To, for, so that",
+          "type": "G-F",
+          "detail": "Purpose clauses; able to / manage to",
+          "check": "Q",
+          "minutes": "20"
+        },
+        {
+          "id": "3.2.4",
+          "title": "Jobs, skills, courses",
+          "type": "V+P",
+          "detail": "14 items; compound-noun stress",
+          "check": "Q, PD",
+          "minutes": "22"
+        },
+        {
+          "id": "3.2.5",
+          "title": "An interview, a course enquiry",
+          "type": "L",
+          "detail": "Detail and inference",
+          "check": "LC",
+          "minutes": "22"
+        },
+        {
+          "id": "3.2.6",
+          "title": "Talk about work and goals",
+          "type": "S+A",
+          "detail": "Plan–practise–perform; unit check",
+          "check": "S, U",
+          "minutes": "25"
+        }
+      ]
+    },
+    {
+      "id": "3.3",
+      "title": "Opinions and Discussions",
+      "goal": "give opinions, agree and disagree politely and check understanding",
+      "prior": "2.8",
+      "grammar": "opinion phrases, because/so/although/however, question tags",
+      "words": "society and news topics",
+      "sound": "tag intonation, emphasis",
+      "listen": "three-person discussion",
+      "speak": "2-minute discussion; family or community talk",
+      "sequence": [
+        {
+          "id": "3.3.1",
+          "title": "I think, I agree, I’m not sure",
+          "type": "V+G-U",
+          "detail": "Opinion, agreement, polite disagreement chunks",
+          "check": "Q",
+          "minutes": "20"
+        },
+        {
+          "id": "3.3.2",
+          "title": "Because, so, although, however",
+          "type": "G-F",
+          "detail": "Connectors for reasons and contrast",
+          "check": "Q",
+          "minutes": "22"
+        },
+        {
+          "id": "3.3.3",
+          "title": "It’s hot, isn’t it?",
+          "type": "G-F",
+          "detail": "Question tags: form and meaning",
+          "check": "Q",
+          "minutes": "22"
+        },
+        {
+          "id": "3.3.4",
+          "title": "Tags that ask, tags that check",
+          "type": "P",
+          "detail": "Tag intonation, emphasis",
+          "check": "PD",
+          "minutes": "20"
+        },
+        {
+          "id": "3.3.5",
+          "title": "Three people discuss",
+          "type": "L",
+          "detail": "Who thinks what; infer attitude",
+          "check": "LC",
+          "minutes": "22"
+        },
+        {
+          "id": "3.3.6",
+          "title": "Take turns",
+          "type": "G-U",
+          "detail": "Discussion with turn-taking prompts",
+          "check": "S",
+          "minutes": "24"
+        },
+        {
+          "id": "3.3.7",
+          "title": "A two-minute discussion",
+          "type": "S+A",
+          "detail": "Plan–practise–perform; unit check",
+          "check": "S, U",
+          "minutes": "25"
+        }
+      ]
+    },
+    {
+      "id": "3.4",
+      "title": "Imagining and Advising",
+      "goal": "talk about unreal situations, advise and express regret",
+      "prior": "2.6",
+      "grammar": "second conditional, wish (light), should have",
+      "words": "decisions, advice",
+      "sound": "’d, weak have",
+      "listen": "an advice programme",
+      "speak": "advise a friend",
+      "sequence": [
+        {
+          "id": "3.4.1",
+          "title": "If I had…, I would…",
+          "type": "G-F",
+          "detail": "Second conditional",
+          "check": "Q",
+          "minutes": "24"
+        },
+        {
+          "id": "3.4.2",
+          "title": "If I were you",
+          "type": "G-F",
+          "detail": "Advice with if I were you; light wish",
+          "check": "Q",
+          "minutes": "20"
+        },
+        {
+          "id": "3.4.3",
+          "title": "I should have…",
+          "type": "G-F",
+          "detail": "should/shouldn’t have for regret and criticism",
+          "check": "Q",
+          "minutes": "22"
+        },
+        {
+          "id": "3.4.4",
+          "title": "Decisions and advice",
+          "type": "V+P",
+          "detail": "14 items; ’d and weak have",
+          "check": "Q, PD",
+          "minutes": "22"
+        },
+        {
+          "id": "3.4.5",
+          "title": "Advise a friend",
+          "type": "G-U",
+          "detail": "Guided advice conversation",
+          "check": "S",
+          "minutes": "22"
+        },
+        {
+          "id": "3.4.6",
+          "title": "What would you do?",
+          "type": "S+A",
+          "detail": "Plan–practise–perform; unit check",
+          "check": "S, U",
+          "minutes": "25"
+        }
+      ]
+    },
+    {
+      "id": "3.5",
+      "title": "How Things Are Done",
+      "goal": "describe processes without naming who does them",
+      "prior": "1.7, 2.3",
+      "grammar": "passive (present, past, light perfect), by",
+      "words": "processes, notices",
+      "sound": "stress in passives",
+      "listen": "announcements; instructions",
+      "speak": "explain a recipe or process",
+      "sequence": [
+        {
+          "id": "3.5.1",
+          "title": "It is made in…",
+          "type": "G-F",
+          "detail": "Passive, present simple",
+          "check": "Q",
+          "minutes": "22"
+        },
+        {
+          "id": "3.5.2",
+          "title": "It was built in…",
+          "type": "G-F",
+          "detail": "Passive, past simple; light present perfect passive",
+          "check": "Q",
+          "minutes": "22"
+        },
+        {
+          "id": "3.5.3",
+          "title": "By whom?",
+          "type": "G-F",
+          "detail": "by + agent, or no agent; when to use the passive",
+          "check": "Q",
+          "minutes": "20"
+        },
+        {
+          "id": "3.5.4",
+          "title": "Processes and notices",
+          "type": "V",
+          "detail": "14 items; reading short notices and instructions",
+          "check": "Q",
+          "minutes": "22"
+        },
+        {
+          "id": "3.5.5",
+          "title": "Announcements and instructions",
+          "type": "L",
+          "detail": "Detail and sequence",
+          "check": "LC",
+          "minutes": "20"
+        },
+        {
+          "id": "3.5.6",
+          "title": "Explain how to…",
+          "type": "S+A",
+          "detail": "Explain a recipe or process; unit check",
+          "check": "S, U",
+          "minutes": "25"
+        }
+      ]
+    },
+    {
+      "id": "3.6",
+      "title": "Reporting What People Said",
+      "goal": "report messages, questions and requests accurately",
+      "prior": "2.1, 2.8",
+      "grammar": "reported statements, questions, requests; backshift; say/tell/ask",
+      "words": "communication verbs",
+      "sound": "rhythm and linking",
+      "listen": "voicemail then report",
+      "speak": "relay a conversation",
+      "sequence": [
+        {
+          "id": "3.6.1",
+          "title": "She said she was…",
+          "type": "G-F",
+          "detail": "Reported statements; backshift; say/tell",
+          "check": "Q",
+          "minutes": "24"
+        },
+        {
+          "id": "3.6.2",
+          "title": "He asked where…",
+          "type": "G-F",
+          "detail": "Reported questions; word order",
+          "check": "Q",
+          "minutes": "24"
+        },
+        {
+          "id": "3.6.3",
+          "title": "She told me to…",
+          "type": "G-F",
+          "detail": "Reported requests and commands; ask/tell + to",
+          "check": "Q",
+          "minutes": "22"
+        },
+        {
+          "id": "3.6.4",
+          "title": "Voicemail, then report",
+          "type": "L",
+          "detail": "Listen, then relay accurately",
+          "check": "LC, S",
+          "minutes": "22"
+        },
+        {
+          "id": "3.6.5",
+          "title": "Relay a conversation",
+          "type": "G-U",
+          "detail": "Guided relay of a three-turn conversation",
+          "check": "S",
+          "minutes": "22"
+        },
+        {
+          "id": "3.6.6",
+          "title": "Pass on a message",
+          "type": "S+A",
+          "detail": "Plan–practise–perform; unit check",
+          "check": "S, U",
+          "minutes": "25"
+        }
+      ]
+    },
+    {
+      "id": "3.7",
+      "title": "Stories with Detail",
+      "goal": "tell longer stories with background, order and feelings",
+      "prior": "2.2, 2.3",
+      "grammar": "past perfect, narrative tenses, before/by the time",
+      "words": "narrative, feelings",
+      "sound": "pace, pausing, emphasis",
+      "listen": "a longer story",
+      "speak": "2-minute story; sharing a memory",
+      "sequence": [
+        {
+          "id": "3.7.1",
+          "title": "By then, I had…",
+          "type": "G-F",
+          "detail": "Past perfect for earlier events",
+          "check": "Q",
+          "minutes": "24"
+        },
+        {
+          "id": "3.7.2",
+          "title": "One story, four tenses",
+          "type": "G-F",
+          "detail": "Past simple, continuous, perfect and used to in one narrative",
+          "check": "Q",
+          "minutes": "24"
+        },
+        {
+          "id": "3.7.3",
+          "title": "Before, by the time, as soon as",
+          "type": "G-F",
+          "detail": "Time linkers for order",
+          "check": "Q",
+          "minutes": "20"
+        },
+        {
+          "id": "3.7.4",
+          "title": "Telling it well",
+          "type": "V+P",
+          "detail": "Feeling and narrative vocabulary; pace, pause, emphasis",
+          "check": "Q, S",
+          "minutes": "22"
+        },
+        {
+          "id": "3.7.5",
+          "title": "A longer story",
+          "type": "L",
+          "detail": "Sequence, feelings, inference",
+          "check": "LC",
+          "minutes": "22"
+        },
+        {
+          "id": "3.7.6",
+          "title": "A two-minute story",
+          "type": "S+A",
+          "detail": "Plan–practise–perform; unit check",
+          "check": "S, U",
+          "minutes": "25"
+        }
+      ]
+    },
+    {
+      "id": "3.8",
+      "title": "Speak with Confidence",
+      "goal": "hold a longer conversation and give a short talk on familiar topics",
+      "prior": "Level 3",
+      "grammar": "consolidation and her own error clinic",
+      "words": "personal word list",
+      "sound": "her focus sounds, pace",
+      "listen": "near-natural dialogues",
+      "speak": "3-minute talk + 5-minute conversation; level check",
+      "sequence": [
+        {
+          "id": "3.8.1",
+          "title": "Error clinic 1",
+          "type": "R",
+          "detail": "Her top three recurring grammar errors: explain, contrast, targeted drills (G-F style, items from her log)",
+          "check": "RT, S",
+          "minutes": "24"
+        },
+        {
+          "id": "3.8.2",
+          "title": "Error clinic 2: sounds",
+          "type": "R+P",
+          "detail": "Her confirmed focus sounds and stress patterns (v2 §8 rules)",
+          "check": "PD",
+          "minutes": "22"
+        },
+        {
+          "id": "3.8.3",
+          "title": "My words",
+          "type": "V",
+          "detail": "Consolidate her personal word list across 3 contexts",
+          "check": "Q",
+          "minutes": "20"
+        },
+        {
+          "id": "3.8.4",
+          "title": "A three-minute talk",
+          "type": "S",
+          "detail": "Choose topic, plan, rehearse, perform, repeat with one change",
+          "check": "S",
+          "minutes": "28"
+        },
+        {
+          "id": "3.8.5",
+          "title": "A five-minute conversation",
+          "type": "S",
+          "detail": "Unplanned follow-ups with the teacher",
+          "check": "S",
+          "minutes": "25"
+        },
+        {
+          "id": "3.8.6",
+          "title": "Level check",
+          "type": "A",
+          "detail": "Mixed items, listening, two spoken tasks, delayed retention of Level 1–2 skills",
+          "check": "U",
+          "minutes": "30"
+        }
+      ]
+    }
+  ],
+  "lessons": {
+    "1.1.1": {
+      "say": "When you meet someone, introduce yourself with I am. Change am to are when you talk about the other person.",
+      "model": "I'm Leela. I'm a nurse. You're my new neighbour.",
+      "forms": ["I am a nurse.", "I am not a nurse.", "Am I a nurse?"],
+      "rule": "I takes am. You takes are, even for one person. Use a before a singular job starting with a consonant sound. Short forms include I'm and you're.",
+      "error": "I is a nurse → I am a nurse. The verb follows the person, not the job.",
+      "te": "నేను అని చెప్పేటప్పుడు I am, మీరు అని చెప్పేటప్పుడు you are వాడండి.",
+      "task": "Introduce yourself to a neighbour. Give your name, job, home town and one interest.",
+      "items": [
+        {
+          "q": "I ___ Leela.",
+          "a": ["am"]
+        },
+        {
+          "q": "You ___ my neighbour.",
+          "a": ["are"]
+        },
+        {
+          "q": "I ___ from India.",
+          "a": ["am"]
+        },
+        {
+          "q": "You ___ a teacher.",
+          "a": ["are"]
+        },
+        {
+          "q": "Expand I'm: I ___.",
+          "a": ["am"]
+        },
+        {
+          "q": "Expand you're: you ___.",
+          "a": ["are"]
+        },
+        {
+          "q": "___ I early?",
+          "a": ["am"]
+        },
+        {
+          "q": "___ you ready?",
+          "a": ["are"]
+        },
+        {
+          "q": "I ___ at home now.",
+          "a": ["am"]
+        },
+        {
+          "q": "You ___ a good listener.",
+          "a": ["are"]
+        }
+      ],
+      "sounds": []
+    },
+    "1.1.2": {
+      "say": "Meet my family. Use is for one person, and are for we or they.",
+      "model": "She is my sister. We are neighbours. Are they at home?",
+      "forms": ["She is at home.", "She is not at home.", "Is she at home?"],
+      "rule": "Put not after be. To ask a yes or no question, bring be to the front. He isn't and they aren't are short forms. Answer with Yes, she is.",
+      "error": "Is they ready? → Are they ready? Use are with they, including singular they.",
+      "te": "ప్రశ్నలో is లేదా are ముందుకు వస్తుంది.",
+      "task": "Ask whether two friends are free. Answer for both of them.",
+      "items": [
+        {
+          "q": "He ___ my brother.",
+          "a": ["is"]
+        },
+        {
+          "q": "They ___ friends.",
+          "a": ["are"]
+        },
+        {
+          "q": "We ___ not late.",
+          "a": ["are"]
+        },
+        {
+          "q": "She ___ a doctor.",
+          "a": ["is"]
+        },
+        {
+          "q": "___ the children here?",
+          "a": ["are"]
+        },
+        {
+          "q": "___ your uncle well?",
+          "a": ["is"]
+        },
+        {
+          "q": "Yes, we ___.",
+          "a": ["are"]
+        },
+        {
+          "q": "No, he ___ (short form).",
+          "a": ["isn't"]
+        },
+        {
+          "q": "My parents ___ visitors.",
+          "a": ["are"]
+        },
+        {
+          "q": "___ your sister busy?",
+          "a": ["is"]
+        }
+      ],
+      "sounds": []
+    },
+    "1.1.3": {
+      "say": "Imagine a family photo. Name the relationship first, then tell me about the person's work.",
+      "model": "My uncle is a farmer. His daughter is a teacher. She teaches thirty children.",
+      "forms": [
+        "My aunt is a nurse.",
+        "My aunt is not a nurse.",
+        "Is my aunt a nurse?"
+      ],
+      "rule": "A relationship tells how two people are connected. A job tells what someone does. Use my before a relationship and a or an before one job. Stress the end of thirteen when counting carefully.",
+      "error": "She is teacher → She is a teacher. A family title after my needs no article.",
+      "te": "బంధుత్వానికి my, ఒక వృత్తికి a లేదా an వాడండి.",
+      "task": "Describe a family photo. Include two jobs and an age.",
+      "items": [
+        {
+          "q": "My mother's brother is my ___.",
+          "a": ["uncle"]
+        },
+        {
+          "q": "My brother's daughter is my ___.",
+          "a": ["niece"]
+        },
+        {
+          "q": "A person who teaches is a ___.",
+          "a": ["teacher"]
+        },
+        {
+          "q": "A person who grows crops is a ___.",
+          "a": ["farmer"]
+        },
+        {
+          "q": "My sister's son is my ___.",
+          "a": ["nephew"]
+        },
+        {
+          "q": "My father's sister is my ___.",
+          "a": ["aunt"]
+        },
+        {
+          "q": "Write 30 in words.",
+          "a": ["thirty"]
+        },
+        {
+          "q": "Write 13 in words.",
+          "a": ["thirteen"]
+        },
+        {
+          "q": "My aunt's child is my ___.",
+          "a": ["cousin"]
+        },
+        {
+          "q": "Write 40 in words.",
+          "a": ["forty"]
+        }
+      ],
+      "sounds": [],
+      "words": [
+        {
+          "term": "mother",
+          "te": "తల్లి",
+          "meaning": "a female parent",
+          "chunk": "my mother",
+          "examples": [
+            "My mother teaches maths.",
+            "Her mother lives abroad.",
+            "My mother likes tea."
+          ],
+          "kind": "noun"
+        },
+        {
+          "term": "father",
+          "te": "తండ్రి",
+          "meaning": "a male parent",
+          "chunk": "his father",
+          "examples": [
+            "His father fixes cars.",
+            "My father is retired.",
+            "I called my father."
+          ],
+          "kind": "noun"
+        },
+        {
+          "term": "sister",
+          "te": "సోదరి",
+          "meaning": "a sibling who is a girl or woman",
+          "chunk": "younger sister",
+          "examples": [
+            "My sister studies law.",
+            "Her younger sister sings.",
+            "Is your sister here?"
+          ],
+          "kind": "noun"
+        },
+        {
+          "term": "brother",
+          "te": "సోదరుడు",
+          "meaning": "a sibling who is a boy or man",
+          "chunk": "older brother",
+          "examples": [
+            "My brother lives nearby.",
+            "Her older brother cooks.",
+            "I met your brother."
+          ],
+          "kind": "noun"
+        },
+        {
+          "term": "daughter",
+          "te": "కుమార్తె",
+          "meaning": "a female child of a parent",
+          "chunk": "their daughter",
+          "examples": [
+            "Their daughter is a nurse.",
+            "My daughter swims.",
+            "She visited her daughter."
+          ],
+          "kind": "noun"
+        },
+        {
+          "term": "son",
+          "te": "కుమారుడు",
+          "meaning": "a male child of a parent",
+          "chunk": "youngest son",
+          "examples": [
+            "Their son is five.",
+            "Her youngest son works here.",
+            "I know his son."
+          ],
+          "kind": "noun"
+        },
+        {
+          "term": "uncle",
+          "te": "మామయ్య",
+          "meaning": "a brother of a parent or an aunt's husband",
+          "chunk": "my uncle",
+          "examples": [
+            "My uncle drives a bus.",
+            "Her uncle is kind.",
+            "We visited my uncle."
+          ],
+          "kind": "noun"
+        },
+        {
+          "term": "aunt",
+          "te": "అత్త",
+          "meaning": "a sister of a parent or an uncle's wife",
+          "chunk": "my aunt",
+          "examples": [
+            "My aunt is a doctor.",
+            "Her aunt lives here.",
+            "I rang my aunt."
+          ],
+          "kind": "noun"
+        },
+        {
+          "term": "cousin",
+          "te": "దగ్గరి బంధువు",
+          "meaning": "a child of an aunt or uncle",
+          "chunk": "first cousin",
+          "examples": [
+            "My cousin works in Delhi.",
+            "Raju is my first cousin.",
+            "I met her cousin."
+          ],
+          "kind": "noun"
+        },
+        {
+          "term": "niece",
+          "te": "మేనకోడలు",
+          "meaning": "a daughter of a sibling",
+          "chunk": "my niece",
+          "examples": [
+            "My niece turns ten today.",
+            "Her niece likes fruit.",
+            "I helped my niece."
+          ],
+          "kind": "noun"
+        },
+        {
+          "term": "nephew",
+          "te": "మేనల్లుడు",
+          "meaning": "a son of a sibling",
+          "chunk": "my nephew",
+          "examples": [
+            "My nephew plays chess.",
+            "Her nephew teaches yoga.",
+            "I invited my nephew."
+          ],
+          "kind": "noun"
+        },
+        {
+          "term": "teacher",
+          "te": "ఉపాధ్యాయుడు",
+          "meaning": "someone who helps people learn",
+          "chunk": "English teacher",
+          "examples": [
+            "My teacher explains clearly.",
+            "She is an English teacher.",
+            "Ask your teacher."
+          ],
+          "kind": "noun"
+        },
+        {
+          "term": "farmer",
+          "te": "రైతు",
+          "meaning": "someone who grows crops or raises animals",
+          "chunk": "rice farmer",
+          "examples": [
+            "My aunt is a farmer.",
+            "A rice farmer needs water.",
+            "I spoke to a farmer."
+          ],
+          "kind": "noun"
+        },
+        {
+          "term": "nurse",
+          "te": "నర్సు",
+          "meaning": "someone trained to care for patients",
+          "chunk": "school nurse",
+          "examples": [
+            "I am a nurse.",
+            "The school nurse is busy.",
+            "Talk to a nurse."
+          ],
+          "kind": "noun"
+        }
+      ]
+    },
+    "1.1.4": {
+      "say": "Listen to the first sound of the job. An engineer begins with a vowel sound, but a university teacher begins with a consonant sound.",
+      "model": "Her brother is an engineer. His sisters are teachers.",
+      "forms": [
+        "Her brother is an artist.",
+        "Her brother is not an artist.",
+        "Is her brother an artist?"
+      ],
+      "rule": "Use my, your, his or her before a noun. Choose the possessive from the owner. Choose an before a vowel sound, including an hour. Plurals often take s, but child becomes children.",
+      "error": "My a sister → My sister. A possessive replaces the article.",
+      "te": "అక్షరాన్ని కాకుండా మొదటి శబ్దాన్ని బట్టి a లేదా an ఎంచుకోండి.",
+      "task": "Describe three relatives. Contrast one job with two jobs.",
+      "items": [
+        {
+          "q": "Asha has a dog. ___ dog is small.",
+          "a": ["her"]
+        },
+        {
+          "q": "Ravi has a car. ___ car is red.",
+          "a": ["his"]
+        },
+        {
+          "q": "She is ___ artist.",
+          "a": ["an"]
+        },
+        {
+          "q": "He is ___ university teacher.",
+          "a": ["a"]
+        },
+        {
+          "q": "Wait ___ hour.",
+          "a": ["an"]
+        },
+        {
+          "q": "One child, two ___.",
+          "a": ["children"]
+        },
+        {
+          "q": "One bus, three ___.",
+          "a": ["buses"]
+        },
+        {
+          "q": "I have a pen. It is ___ pen.",
+          "a": ["my"]
+        },
+        {
+          "q": "We need ___ umbrella.",
+          "a": ["an"]
+        },
+        {
+          "q": "One family, two ___.",
+          "a": ["families"]
+        }
+      ],
+      "sounds": []
+    },
+    "1.1.5": {
+      "say": "Listen to two introductions. First decide why they are talking, then listen for names and numbers.",
+      "model": "Hello, I'm Meera, your new neighbour. I'm a teacher. Hi, I'm Ravi. I work at a bank. My extension is four one six.",
+      "forms": [
+        "I am your neighbour.",
+        "I am not your neighbour.",
+        "Am I your neighbour?"
+      ],
+      "rule": "Predict what a new neighbour might say. Listen once for the situation, then again for the job and digits. Repeat the last line in short groups. Confirm numbers one digit at a time.",
+      "error": "I am work at a bank → I work at a bank. Use be for a role, work for the action.",
+      "te": "మొదట సందర్భం, తర్వాత పేరు మరియు సంఖ్యలు వినండి.",
+      "task": "Greet a new neighbour, share a fictional extension and ask them to repeat it.",
+      "items": [
+        {
+          "q": "Are they meeting or shopping?",
+          "a": ["meeting"]
+        },
+        {
+          "q": "Who is new?",
+          "a": ["Meera"]
+        },
+        {
+          "q": "Who teaches?",
+          "a": ["Meera"]
+        },
+        {
+          "q": "Where does Ravi work? A ___.",
+          "a": ["bank"]
+        },
+        {
+          "q": "Type the extension in digits.",
+          "a": ["416"]
+        },
+        {
+          "q": "Which digit comes last?",
+          "a": ["6"]
+        },
+        {
+          "q": "Who gives a number?",
+          "a": ["Ravi"]
+        },
+        {
+          "q": "Meera is a new ___.",
+          "a": ["neighbour", "neighbor"]
+        },
+        {
+          "q": "What is Meera's job?",
+          "a": ["teacher", "a teacher"]
+        },
+        {
+          "q": "What is the middle digit?",
+          "a": ["1"]
+        }
+      ],
+      "sounds": []
+    },
+    "1.1.6": {
+      "say": "Let's put the introductions together. Say who you are, introduce a relative and ask a follow-up question.",
+      "model": "I'm Neha. My brother is a chef. We live in Pune. Are you new here?",
+      "forms": ["He is a chef.", "He is not a chef.", "Is he a chef?"],
+      "rule": "Plan three facts, rehearse once, then speak without the model. Check for a form of be, a possessive and an article. Ask a question and change one detail on the second attempt.",
+      "error": "My brother he is → My brother is. Use a single subject in a simple introduction.",
+      "te": "మీ పరిచయం తర్వాత ఒక ప్రశ్న అడగండి.",
+      "task": "Introduce yourself. Then introduce two family members to a new neighbour and ask about their work.",
+      "items": [
+        {
+          "q": "We ___ from Pune.",
+          "a": ["are"]
+        },
+        {
+          "q": "I ___ your new colleague.",
+          "a": ["am"]
+        },
+        {
+          "q": "Which city did you hear?",
+          "a": ["Pune"]
+        },
+        {
+          "q": "What is her brother's job?",
+          "a": ["chef", "a chef"]
+        },
+        {
+          "q": "She is ___ architect.",
+          "a": ["an"]
+        },
+        {
+          "q": "___ your parents here?",
+          "a": ["are"]
+        },
+        {
+          "q": "Neha has a brother. ___ brother is a chef.",
+          "a": ["her"]
+        },
+        {
+          "q": "Write 50 in words.",
+          "a": ["fifty"]
+        },
+        {
+          "q": "He ___ not my cousin.",
+          "a": ["is"]
+        },
+        {
+          "q": "One teacher, two ___.",
+          "a": ["teachers"]
+        }
+      ],
+      "sounds": []
+    },
+    "1.2.1": {
+      "say": "Listen for a change in vowel quality as well as length. Keep the first vowel relaxed in ship.",
+      "model": "The sheep stood near the ship. The cup is full.",
+      "forms": ["I see a ship.", "I do not see a ship.", "Do you see a ship?"],
+      "rule": "For ship relax the tongue slightly lower. For sheep raise the front of the tongue. In full and fool, notice how the tongue and lip position change. Compare two words before trying a sentence.",
+      "error": "Length alone can mislead. A fast sheep can still sound different from ship.",
+      "te": "శబ్దం పొడవుతో పాటు నాలుక స్థానం కూడా గమనించండి.",
+      "task": "Ask for a full cup. Describe a ship carrying sheep.",
+      "items": [
+        {
+          "q": "Which word did you hear?",
+          "a": ["ship"],
+          "options": ["sheep", "ship"]
+        },
+        {
+          "q": "Which word did you hear?",
+          "a": ["sheep"],
+          "options": ["sheep", "ship"]
+        },
+        {
+          "q": "Which word did you hear?",
+          "a": ["full"],
+          "options": ["fool", "full"]
+        },
+        {
+          "q": "Which word did you hear?",
+          "a": ["fool"],
+          "options": ["fool", "full"]
+        },
+        {
+          "q": "Which word did you hear?",
+          "a": ["sheep"],
+          "options": ["sheep", "ship"]
+        },
+        {
+          "q": "Which word did you hear?",
+          "a": ["ship"],
+          "options": ["sheep", "ship"]
+        },
+        {
+          "q": "Which word did you hear?",
+          "a": ["fool"],
+          "options": ["fool", "full"]
+        },
+        {
+          "q": "Which word did you hear?",
+          "a": ["full"],
+          "options": ["fool", "full"]
+        },
+        {
+          "q": "Which word did you hear?",
+          "a": ["sheep"],
+          "options": ["full", "sheep"]
+        },
+        {
+          "q": "Which word did you hear?",
+          "a": ["full"],
+          "options": ["full", "sheep"]
+        }
+      ],
+      "sounds": [
+        "ship",
+        "sheep",
+        "full",
+        "fool",
+        "sheep",
+        "ship",
+        "fool",
+        "full",
+        "sheep",
+        "full"
+      ]
+    },
+    "1.2.2": {
+      "say": "For vine, touch your lower lip lightly with your upper teeth. For wine, round both lips.",
+      "model": "Which vine is near the window? I think it is there.",
+      "forms": [
+        "The vine is green.",
+        "The vine is not green.",
+        "Is the vine green?"
+      ],
+      "rule": "For think let air pass the tongue tip near your front teeth. For then add voice. Compare sink and think. Touch your throat gently to notice vibration, without pressing.",
+      "error": "V and W can merge for some speakers. Compare the lip contact, not the spelling.",
+      "te": "వీ ధ్వనికి కింది పెదవిపై పై పళ్లు తాకాలి. డబ్ల్యూ కోసం పెదవులు గుండ్రంగా పెట్టండి.",
+      "task": "Ask which vine is near the window. Then say I think it is there.",
+      "items": [
+        {
+          "q": "Which word did you hear?",
+          "a": ["vine"],
+          "options": ["vine", "wine"]
+        },
+        {
+          "q": "Which word did you hear?",
+          "a": ["wine"],
+          "options": ["vine", "wine"]
+        },
+        {
+          "q": "Which word did you hear?",
+          "a": ["think"],
+          "options": ["sink", "think"]
+        },
+        {
+          "q": "Which word did you hear?",
+          "a": ["sink"],
+          "options": ["sink", "think"]
+        },
+        {
+          "q": "Which word did you hear?",
+          "a": ["wine"],
+          "options": ["vine", "wine"]
+        },
+        {
+          "q": "Which word did you hear?",
+          "a": ["vine"],
+          "options": ["vine", "wine"]
+        },
+        {
+          "q": "Which word did you hear?",
+          "a": ["sink"],
+          "options": ["sink", "think"]
+        },
+        {
+          "q": "Which word did you hear?",
+          "a": ["think"],
+          "options": ["sink", "think"]
+        },
+        {
+          "q": "Which word did you hear?",
+          "a": ["vine"],
+          "options": ["think", "vine"]
+        },
+        {
+          "q": "Which word did you hear?",
+          "a": ["think"],
+          "options": ["think", "vine"]
+        }
+      ],
+      "sounds": [
+        "vine",
+        "wine",
+        "think",
+        "sink",
+        "wine",
+        "vine",
+        "sink",
+        "think",
+        "vine",
+        "think"
+      ]
+    },
+    "1.2.3": {
+      "say": "Listen for how the word ends. A final consonant can be quiet without disappearing.",
+      "model": "Put the bag at the back. The cat is on the bed.",
+      "forms": ["The bag is here.", "The bag is not here.", "Is the bag here?"],
+      "rule": "Finish back with the tongue rising at the back of the mouth. Compare bag, where the preceding vowel may be longer. Try bed and bet, then add a following word.",
+      "error": "Avoid adding a new syllable after a final stop. A strong burst of air is unnecessary.",
+      "te": "చివరి హల్లు తర్వాత అదనపు అచ్చు చేర్చకుండా ప్రయత్నించండి.",
+      "task": "Tell someone to put a bag at the back of the room.",
+      "items": [
+        {
+          "q": "Which word did you hear?",
+          "a": ["back"],
+          "options": ["back", "bag"]
+        },
+        {
+          "q": "Which word did you hear?",
+          "a": ["bag"],
+          "options": ["back", "bag"]
+        },
+        {
+          "q": "Which word did you hear?",
+          "a": ["bet"],
+          "options": ["bed", "bet"]
+        },
+        {
+          "q": "Which word did you hear?",
+          "a": ["bed"],
+          "options": ["bed", "bet"]
+        },
+        {
+          "q": "Which word did you hear?",
+          "a": ["bed"],
+          "options": ["bed", "bet"]
+        },
+        {
+          "q": "Which word did you hear?",
+          "a": ["bet"],
+          "options": ["bed", "bet"]
+        },
+        {
+          "q": "Which word did you hear?",
+          "a": ["bag"],
+          "options": ["back", "bag"]
+        },
+        {
+          "q": "Which word did you hear?",
+          "a": ["back"],
+          "options": ["back", "bag"]
+        },
+        {
+          "q": "Which word did you hear?",
+          "a": ["bet"],
+          "options": ["bag", "bet"]
+        },
+        {
+          "q": "Which word did you hear?",
+          "a": ["bag"],
+          "options": ["bag", "bet"]
+        }
+      ],
+      "sounds": [
+        "back",
+        "bag",
+        "bet",
+        "bed",
+        "bed",
+        "bet",
+        "bag",
+        "back",
+        "bet",
+        "bag"
+      ]
+    },
+    "1.2.4": {
+      "say": "Keep the consonants together. In street, slide from the hiss straight into the next sounds.",
+      "model": "The school is on this street. We asked for two desks.",
+      "forms": [
+        "I asked for help.",
+        "I did not ask for help.",
+        "Did I ask for help?"
+      ],
+      "rule": "Build street backwards from eat to treat to street. In asked, make the final sound a quiet t after sk. In desks keep the last s audible.",
+      "error": "A cluster can contain several consonants in one syllable. Avoid inserting a vowel before school or between s and p in spoon.",
+      "te": "హల్లుల మధ్య అదనపు అచ్చు లేకుండా నెమ్మదిగా పలకండి.",
+      "task": "Ask for two desks at the school on your street.",
+      "items": [
+        {
+          "q": "Which word did you hear?",
+          "a": ["street"],
+          "options": ["street", "treat"]
+        },
+        {
+          "q": "Which word did you hear?",
+          "a": ["treat"],
+          "options": ["street", "treat"]
+        },
+        {
+          "q": "Which word did you hear?",
+          "a": ["school"],
+          "options": ["cool", "school"]
+        },
+        {
+          "q": "Which word did you hear?",
+          "a": ["cool"],
+          "options": ["cool", "school"]
+        },
+        {
+          "q": "Which word did you hear?",
+          "a": ["spoon"],
+          "options": ["soon", "spoon"]
+        },
+        {
+          "q": "Which word did you hear?",
+          "a": ["soon"],
+          "options": ["soon", "spoon"]
+        },
+        {
+          "q": "Which word did you hear?",
+          "a": ["desks"],
+          "options": ["desk", "desks"]
+        },
+        {
+          "q": "Which word did you hear?",
+          "a": ["desk"],
+          "options": ["desk", "desks"]
+        },
+        {
+          "q": "Which word did you hear?",
+          "a": ["street"],
+          "options": ["school", "street"]
+        },
+        {
+          "q": "Which word did you hear?",
+          "a": ["school"],
+          "options": ["school", "street"]
+        }
+      ],
+      "sounds": [
+        "street",
+        "treat",
+        "school",
+        "cool",
+        "spoon",
+        "soon",
+        "desks",
+        "desk",
+        "street",
+        "school"
+      ]
+    },
+    "1.2.5": {
+      "say": "Listen for the strongest beat. When counting carefully, thirteen usually ends strongly and thirty starts strongly.",
+      "model": "Room thirteen has thirty seats. Room fifteen has fifty seats.",
+      "forms": [
+        "We need thirty chairs.",
+        "We do not need thirty chairs.",
+        "Do we need thirty chairs?"
+      ],
+      "rule": "Stress can change pitch, vowel clarity and duration. Clap twice for THIR-ty and thir-TEEN. In connected speech the emphasis can shift. Confirm a booking by repeating the digits.",
+      "error": "Do not rely only on stress. Listen for the final n in teen.",
+      "te": "పదమూడుకి చివరి ఎన్ ధ్వని గమనించండి.",
+      "task": "Confirm whether the booking is for thirteen or thirty guests.",
+      "items": [
+        {
+          "q": "Which word did you hear?",
+          "a": ["thirteen"],
+          "options": ["thirteen", "thirty"]
+        },
+        {
+          "q": "Which word did you hear?",
+          "a": ["thirty"],
+          "options": ["thirteen", "thirty"]
+        },
+        {
+          "q": "Which word did you hear?",
+          "a": ["fifteen"],
+          "options": ["fifteen", "fifty"]
+        },
+        {
+          "q": "Which word did you hear?",
+          "a": ["fifty"],
+          "options": ["fifteen", "fifty"]
+        },
+        {
+          "q": "Which word did you hear?",
+          "a": ["thirty"],
+          "options": ["thirteen", "thirty"]
+        },
+        {
+          "q": "Which word did you hear?",
+          "a": ["thirteen"],
+          "options": ["thirteen", "thirty"]
+        },
+        {
+          "q": "Which word did you hear?",
+          "a": ["fifty"],
+          "options": ["fifteen", "fifty"]
+        },
+        {
+          "q": "Which word did you hear?",
+          "a": ["fifteen"],
+          "options": ["fifteen", "fifty"]
+        },
+        {
+          "q": "Which word did you hear?",
+          "a": ["thirteen"],
+          "options": ["fifty", "thirteen"]
+        },
+        {
+          "q": "Which word did you hear?",
+          "a": ["fifty"],
+          "options": ["fifty", "thirteen"]
+        }
+      ],
+      "sounds": [
+        "thirteen",
+        "thirty",
+        "fifteen",
+        "fifty",
+        "thirty",
+        "thirteen",
+        "fifty",
+        "fifteen",
+        "thirteen",
+        "fifty"
+      ]
+    },
+    "1.2.6": {
+      "say": "A short confirmation can prevent a delivery mistake. Listen for each separate part of the address.",
+      "model": "My name is Tara. That's T, A, R, A. Please deliver to sixteen Park Street, flat five. The area code is zero four.",
+      "forms": [
+        "My address is correct.",
+        "My address is not correct.",
+        "Is my address correct?"
+      ],
+      "rule": "Separate the building, street and flat. Spell one letter at a time. Could you repeat that is a polite repair phrase. Read back a leading zero rather than dropping it.",
+      "error": "Flat five and fifty can be confused. Confirm with digits.",
+      "te": "చిరునామాను భాగాలుగా విడదీసి మళ్లీ చెప్పండి.",
+      "task": "Spell an invented name and give a fictional address. Ask for repetition.",
+      "items": [
+        {
+          "q": "What is the name?",
+          "a": ["Tara"]
+        },
+        {
+          "q": "What is the street name before Street?",
+          "a": ["Park"]
+        },
+        {
+          "q": "Building number in digits?",
+          "a": ["16"]
+        },
+        {
+          "q": "Flat number in digits?",
+          "a": ["5"]
+        },
+        {
+          "q": "Area code including the zero?",
+          "a": ["04"]
+        },
+        {
+          "q": "What is the second letter of the name?",
+          "a": ["A"]
+        },
+        {
+          "q": "What is the third letter?",
+          "a": ["R"]
+        },
+        {
+          "q": "How many letters in the name?",
+          "a": ["4", "four"]
+        },
+        {
+          "q": "Is this about a delivery or a ticket?",
+          "a": ["delivery", "a delivery"]
+        },
+        {
+          "q": "What digit begins the area code?",
+          "a": ["0", "zero"]
+        }
+      ],
+      "sounds": []
+    },
+    "1.2.7": {
+      "say": "Confirm a reservation. Listen for numbers and repeat any detail that might be misunderstood.",
+      "model": "Your booking is for thirty people on Friday, at five. Your reference is B, one, six. Please use the back door.",
+      "forms": [
+        "The booking is for thirty.",
+        "The booking is not for thirty.",
+        "Is the booking for thirty?"
+      ],
+      "rule": "Repeat the day, time and number separately. Ask a clarification question before ending the call. Switch roles and give a different booking code.",
+      "error": "A confident guess can lose a booking. Ask Did you say thirteen or thirty?",
+      "te": "తేదీ, సమయం, సంఖ్యను విడిగా ధృవీకరించండి.",
+      "task": "Confirm the booking aloud. Now change the day and ask your partner to spell the code.",
+      "items": [
+        {
+          "q": "Is this a delivery or a booking?",
+          "a": ["booking", "a booking"]
+        },
+        {
+          "q": "Which weekday?",
+          "a": ["Friday"]
+        },
+        {
+          "q": "Number of people in digits?",
+          "a": ["30"]
+        },
+        {
+          "q": "Time in words?",
+          "a": ["five", "five o'clock"]
+        },
+        {
+          "q": "Reference without spaces?",
+          "a": ["B16"]
+        },
+        {
+          "q": "Which door?",
+          "a": ["back", "back door"]
+        },
+        {
+          "q": "First character of the reference?",
+          "a": ["B"]
+        },
+        {
+          "q": "Write 15 in words.",
+          "a": ["fifteen"]
+        },
+        {
+          "q": "Write 13 in words.",
+          "a": ["thirteen"]
+        },
+        {
+          "q": "Write 50 in words.",
+          "a": ["fifty"]
+        }
+      ],
+      "sounds": []
+    },
+    "1.3.1": {
+      "say": "Imagine a typical morning. A routine can be true even when you aren't doing it right now.",
+      "model": "I get up at six. I make tea and we eat breakfast at seven. Water boils at a hundred degrees Celsius at sea level.",
+      "forms": [
+        "I make tea every morning.",
+        "I do not make tea every morning.",
+        "Do I make tea every morning?"
+      ],
+      "rule": "For habits and general facts, start with a subject and a base verb with I, you, we and they. Put at before a clock time, on before a day and in before a month. Contrast I cook every day with I am cooking now.",
+      "error": "I am go → I go. Do not add am before a base verb to describe a routine.",
+      "te": "అలవాట్లకు సాధారణ వర్తమాన కాలం వాడండి. గడియార సమయానికి ముందు at వాడండి.",
+      "task": "Describe three habits and give the time of one. Add one general fact.",
+      "items": [
+        {
+          "q": "I ___ up at six. (get)",
+          "a": ["get"]
+        },
+        {
+          "q": "We leave ___ seven.",
+          "a": ["at"]
+        },
+        {
+          "q": "They ___ tea daily. (drink)",
+          "a": ["drink"]
+        },
+        {
+          "q": "You ___ lunch at noon. (eat)",
+          "a": ["eat"]
+        },
+        {
+          "q": "We meet ___ Tuesday.",
+          "a": ["on"]
+        },
+        {
+          "q": "They travel ___ June.",
+          "a": ["in"]
+        },
+        {
+          "q": "I ___ dinner every day. (cook)",
+          "a": ["cook"]
+        },
+        {
+          "q": "Habit or happening now? I am reading now.",
+          "a": ["now", "happening now"]
+        },
+        {
+          "q": "We ___ work at nine. (start)",
+          "a": ["start"]
+        },
+        {
+          "q": "I visit my sister ___ Fridays.",
+          "a": ["on"]
+        }
+      ],
+      "sounds": []
+    },
+    "1.3.2": {
+      "say": "Change I to she. Listen for the ending in she works, she reads and she watches.",
+      "model": "He gets up at six. She washes the cups. The bus goes past our house.",
+      "forms": [
+        "She studies English.",
+        "She does not study English.",
+        "Does she study English?"
+      ],
+      "rule": "Add s for he, she or it. Use es after ch, sh, ss and x. Change consonant plus y to ies, but keep the y in plays. Remember has and goes. Hear s in works, z in reads and an extra syllable in watches.",
+      "error": "She go → She goes. A single name such as Mira works like she.",
+      "te": "He, she, it తో క్రియకు సాధారణంగా s లేదా es కలుస్తుంది.",
+      "task": "Tell me about a friend. Use one regular ending and one spelling change.",
+      "items": [
+        {
+          "q": "She ___ early. (rise)",
+          "a": ["rises"]
+        },
+        {
+          "q": "Rani ___ dishes. (wash)",
+          "a": ["washes"]
+        },
+        {
+          "q": "He ___ the bus. (catch)",
+          "a": ["catches"]
+        },
+        {
+          "q": "Mira ___ at night. (study)",
+          "a": ["studies"]
+        },
+        {
+          "q": "My son ___ cricket. (play)",
+          "a": ["plays"]
+        },
+        {
+          "q": "It ___ a handle. (have)",
+          "a": ["has"]
+        },
+        {
+          "q": "The train ___ fast. (go)",
+          "a": ["goes"]
+        },
+        {
+          "q": "He ___ bikes. (fix)",
+          "a": ["fixes"]
+        },
+        {
+          "q": "She ___ the test. (pass)",
+          "a": ["passes"]
+        },
+        {
+          "q": "The baby ___ at night. (cry)",
+          "a": ["cries"]
+        }
+      ],
+      "sounds": []
+    },
+    "1.3.3": {
+      "say": "Does she cook? The helper does carries the ending, so cook stays in its base form.",
+      "model": "Do you work on Sundays? No, I don't. Does your sister work? Yes, she does.",
+      "forms": [
+        "She cooks at home.",
+        "She does not cook at home.",
+        "Does she cook at home?"
+      ],
+      "rule": "Use do with I, you, we and they. Use does with he, she and it. For negatives add not after the helper. For questions put the helper before the subject. Keep be separate: Is she ready? Short answers repeat the helper.",
+      "error": "Does she cooks? → Does she cook? Mark the person only once, on does.",
+      "te": "Does తర్వాత క్రియ మూలరూపంలో ఉంటుంది. ప్రశ్నలో సహాయక క్రియ ముందుకు వస్తుంది.",
+      "task": "Ask about a friend's workday. Give one positive and one negative short answer.",
+      "items": [
+        {
+          "q": "___ you work here?",
+          "a": ["do"]
+        },
+        {
+          "q": "___ she drive?",
+          "a": ["does"]
+        },
+        {
+          "q": "Does he ___ lunch? (make)",
+          "a": ["make"]
+        },
+        {
+          "q": "She ___ not walk.",
+          "a": ["does"]
+        },
+        {
+          "q": "We ___ not drive.",
+          "a": ["do"]
+        },
+        {
+          "q": "Do they sing? Yes, they ___.",
+          "a": ["do"]
+        },
+        {
+          "q": "Does Ravi work? No, he ___ (short form).",
+          "a": ["doesn't"]
+        },
+        {
+          "q": "She doesn't ___ late. (study)",
+          "a": ["study"]
+        },
+        {
+          "q": "___ he ready? (be)",
+          "a": ["is"]
+        },
+        {
+          "q": "They don't ___ coffee. (drink)",
+          "a": ["drink"]
+        }
+      ],
+      "sounds": []
+    },
+    "1.3.4": {
+      "say": "Place usually before an action, but after the verb be. Compare I usually walk with I am usually early.",
+      "model": "I usually have breakfast at half past seven. I sometimes walk to work. I'm never late.",
+      "forms": [
+        "I often walk to work.",
+        "I do not often walk to work.",
+        "Do I often walk to work?"
+      ],
+      "rule": "Move from always to usually, often, sometimes and never. Sometimes can start a sentence. Use every day for frequency and everyday before a noun. Half past seven is seven thirty. A quarter to eight is seven forty-five.",
+      "error": "I don't never → I never. Never already gives a negative meaning.",
+      "te": "ఎంత తరచుగా జరుగుతుందో చెప్పడానికి usually, often, sometimes వాడండి.",
+      "task": "Describe a normal weekday and something you never do on Sundays.",
+      "items": [
+        {
+          "q": "Half ___ seven means 7.30.",
+          "a": ["past"]
+        },
+        {
+          "q": "A quarter ___ eight means 7.45.",
+          "a": ["to"]
+        },
+        {
+          "q": "I ___ breakfast at seven. (have)",
+          "a": ["have"]
+        },
+        {
+          "q": "We go ___ work.",
+          "a": ["to"]
+        },
+        {
+          "q": "I get ___ at six. (return to my house)",
+          "a": ["home"]
+        },
+        {
+          "q": "I am ___ late. (zero times)",
+          "a": ["never"]
+        },
+        {
+          "q": "I cook every ___.",
+          "a": ["day"]
+        },
+        {
+          "q": "How ___ do you shop? (frequency)",
+          "a": ["often"]
+        },
+        {
+          "q": "We have lunch ___ noon.",
+          "a": ["at"]
+        },
+        {
+          "q": "I am ___ early. (most days, use usually)",
+          "a": ["usually"]
+        }
+      ],
+      "sounds": [],
+      "words": [
+        {
+          "term": "wake up",
+          "te": "నిద్ర లేవడం",
+          "meaning": "stop sleeping",
+          "chunk": "wake up early",
+          "examples": [
+            "I wake up at six.",
+            "We wake up early on Sundays.",
+            "Do you wake up easily?"
+          ],
+          "kind": "verb phrase"
+        },
+        {
+          "term": "get up",
+          "te": "లేవడం",
+          "meaning": "leave your bed",
+          "chunk": "usually get up",
+          "examples": [
+            "I get up slowly.",
+            "We usually get up at seven.",
+            "When do you get up?"
+          ],
+          "kind": "verb phrase"
+        },
+        {
+          "term": "make tea",
+          "te": "టీ తయారు చేయడం",
+          "meaning": "prepare tea",
+          "chunk": "make tea for two",
+          "examples": [
+            "I make tea at dawn.",
+            "We make tea for two.",
+            "Can you make tea?"
+          ],
+          "kind": "verb phrase"
+        },
+        {
+          "term": "have breakfast",
+          "te": "అల్పాహారం తినడం",
+          "meaning": "eat the first meal of the day",
+          "chunk": "have breakfast together",
+          "examples": [
+            "I have breakfast at home.",
+            "We have breakfast together.",
+            "Do you have breakfast before work?"
+          ],
+          "kind": "verb phrase"
+        },
+        {
+          "term": "go to work",
+          "te": "పనికి వెళ్లడం",
+          "meaning": "travel to your job",
+          "chunk": "go to work by bus",
+          "examples": [
+            "I go to work at nine.",
+            "They go to work by bus.",
+            "When do you go to work?"
+          ],
+          "kind": "verb phrase"
+        },
+        {
+          "term": "catch the bus",
+          "te": "బస్సు ఎక్కడం",
+          "meaning": "get on the bus in time",
+          "chunk": "catch the bus home",
+          "examples": [
+            "I catch the bus here.",
+            "We catch the bus home.",
+            "Did you catch the bus?"
+          ],
+          "kind": "verb phrase"
+        },
+        {
+          "term": "get home",
+          "te": "ఇంటికి చేరడం",
+          "meaning": "arrive at your home",
+          "chunk": "get home late",
+          "examples": [
+            "I get home at five.",
+            "We get home late on Fridays.",
+            "Call when you get home."
+          ],
+          "kind": "verb phrase"
+        },
+        {
+          "term": "cook dinner",
+          "te": "రాత్రి భోజనం వండడం",
+          "meaning": "prepare the evening meal",
+          "chunk": "cook dinner together",
+          "examples": [
+            "I cook dinner on Sundays.",
+            "They cook dinner together.",
+            "Will you cook dinner?"
+          ],
+          "kind": "verb phrase"
+        },
+        {
+          "term": "wash the dishes",
+          "te": "గిన్నెలు కడగడం",
+          "meaning": "clean plates and bowls",
+          "chunk": "wash the dishes after dinner",
+          "examples": [
+            "I wash the dishes at night.",
+            "We wash the dishes after dinner.",
+            "Please wash the dishes."
+          ],
+          "kind": "verb phrase"
+        },
+        {
+          "term": "take a walk",
+          "te": "నడకకు వెళ్లడం",
+          "meaning": "walk for pleasure or exercise",
+          "chunk": "take a walk outside",
+          "examples": [
+            "I take a walk daily.",
+            "We take a walk outside.",
+            "Shall we take a walk?"
+          ],
+          "kind": "verb phrase"
+        },
+        {
+          "term": "go to bed",
+          "te": "నిద్రపోవడానికి వెళ్లడం",
+          "meaning": "lie down to sleep",
+          "chunk": "go to bed early",
+          "examples": [
+            "I go to bed at ten.",
+            "They go to bed early.",
+            "When do you go to bed?"
+          ],
+          "kind": "verb phrase"
+        },
+        {
+          "term": "every day",
+          "te": "ప్రతి రోజు",
+          "meaning": "on all days",
+          "chunk": "practise every day",
+          "examples": [
+            "I read every day.",
+            "We practise every day.",
+            "Does it rain every day?"
+          ],
+          "kind": "time expression"
+        },
+        {
+          "term": "twice a week",
+          "te": "వారానికి రెండుసార్లు",
+          "meaning": "two times each week",
+          "chunk": "meet twice a week",
+          "examples": [
+            "I swim twice a week.",
+            "We meet twice a week.",
+            "The bus runs twice a week."
+          ],
+          "kind": "time expression"
+        },
+        {
+          "term": "half past",
+          "te": "అరగంట దాటి",
+          "meaning": "thirty minutes after the hour",
+          "chunk": "half past seven",
+          "examples": [
+            "It is half past five.",
+            "We finish at half past seven.",
+            "Can we meet at half past two?"
+          ],
+          "kind": "time expression"
+        }
+      ]
+    },
+    "1.3.5": {
+      "say": "Listen for the order of the morning. First catch the main activity, then listen for times.",
+      "model": "On Monday I wake up at six. First I make tea. Then I walk to the market at seven. I buy fruit and take a bus home at eight.",
+      "forms": [
+        "I walk to the market.",
+        "I do not walk to the market.",
+        "Do I walk to the market?"
+      ],
+      "rule": "Listen for first and then before trying to remember every word. Make a mental timeline with six, seven and eight. Shadow the line about the market with a pause after then.",
+      "error": "Walking there and taking a bus back are separate details. Listen for the direction word home.",
+      "te": "ముందు ఏం జరిగింది, తర్వాత ఏం జరిగిందో గమనించండి.",
+      "task": "Retell the morning in order. Change the destination and one time.",
+      "items": [
+        {
+          "q": "Is this about shopping or a holiday?",
+          "a": ["shopping"]
+        },
+        {
+          "q": "Which day?",
+          "a": ["Monday"]
+        },
+        {
+          "q": "Wake-up time in words?",
+          "a": ["six"]
+        },
+        {
+          "q": "What drink is made?",
+          "a": ["tea"]
+        },
+        {
+          "q": "Where does the speaker walk? The ___.",
+          "a": ["market"]
+        },
+        {
+          "q": "What does the speaker buy?",
+          "a": ["fruit"]
+        },
+        {
+          "q": "Transport home?",
+          "a": ["bus", "a bus"]
+        },
+        {
+          "q": "When does the speaker take a bus? Use a word.",
+          "a": ["eight"]
+        },
+        {
+          "q": "What time is the walk? Use a word.",
+          "a": ["seven"]
+        },
+        {
+          "q": "Which happens first, tea or shopping?",
+          "a": ["tea"]
+        }
+      ],
+      "sounds": []
+    },
+    "1.3.6": {
+      "say": "Ask a question that invites a detail. A follow-up shows that you're listening.",
+      "model": "What time do you leave home? At eight. How often do you take the bus? Twice a week. Does your sister come too?",
+      "forms": [
+        "You take the bus.",
+        "You do not take the bus.",
+        "Do you take the bus?"
+      ],
+      "rule": "Ask What time for a clock time and How often for frequency. Begin with the question phrase, then do or does, subject and action. Reverse roles and vary one detail. Finish by reporting your partner's routine.",
+      "error": "When you leave? → When do you leave? In a direct question the helper comes before you.",
+      "te": "సమయానికి What time, తరచుదనానికి How often అడగండి.",
+      "task": "Interview a neighbour about weekdays. Then describe the neighbour's routine without looking at your questions.",
+      "items": [
+        {
+          "q": "What ___ do you leave? (clock)",
+          "a": ["time"]
+        },
+        {
+          "q": "How ___ do you take a bus? (frequency)",
+          "a": ["often"]
+        },
+        {
+          "q": "When ___ your brother leave?",
+          "a": ["does"]
+        },
+        {
+          "q": "What do you ___ for breakfast? (eat)",
+          "a": ["eat"]
+        },
+        {
+          "q": "___ your friends walk?",
+          "a": ["do"]
+        },
+        {
+          "q": "How often does he ___? (swim)",
+          "a": ["swim"]
+        },
+        {
+          "q": "Two times a week = ___ a week.",
+          "a": ["twice"]
+        },
+        {
+          "q": "One time a month = ___ a month.",
+          "a": ["once"]
+        },
+        {
+          "q": "She ___ at eight. (leave)",
+          "a": ["leaves"]
+        },
+        {
+          "q": "Where ___ they work?",
+          "a": ["do"]
+        }
+      ],
+      "sounds": []
+    },
+    "1.3.7": {
+      "say": "Let's connect habits, times and questions. Listen to a clinic schedule, then explain it to a friend.",
+      "model": "The clinic opens at nine on Monday. Doctor Rao works in the morning. She doesn't work on Friday. Please call before you visit.",
+      "forms": [
+        "The clinic opens at nine.",
+        "The clinic does not open at nine.",
+        "Does the clinic open at nine?"
+      ],
+      "rule": "Plan a visit by confirming the day and time. Use does to check an opening time, a short answer to reply and a frequency phrase to describe your usual visit. Review the singular ending and the family introduction pattern.",
+      "error": "Does the clinic opens? → Does the clinic open? Check the helper before changing the verb.",
+      "te": "సమయం, రోజు విని మీ మాటల్లో చెప్పండి.",
+      "task": "Describe your week. Then call the clinic and ask when the doctor works. Repeat with another day.",
+      "items": [
+        {
+          "q": "She ___ a doctor.",
+          "a": ["is"]
+        },
+        {
+          "q": "We visit ___ Monday.",
+          "a": ["on"]
+        },
+        {
+          "q": "When does the clinic open? Give the hour in words.",
+          "a": ["nine"]
+        },
+        {
+          "q": "Which weekday is the doctor off?",
+          "a": ["Friday"]
+        },
+        {
+          "q": "He ___ his hands. (wash)",
+          "a": ["washes"]
+        },
+        {
+          "q": "___ the doctor work today?",
+          "a": ["does"]
+        },
+        {
+          "q": "She does not ___ here. (live)",
+          "a": ["live"]
+        },
+        {
+          "q": "I visit ___ a week. (two times)",
+          "a": ["twice"]
+        },
+        {
+          "q": "How often ___ you visit?",
+          "a": ["do"]
+        },
+        {
+          "q": "The clinic ___ early. (close)",
+          "a": ["closes"]
+        }
+      ],
+      "sounds": []
+    }
+  },
+  "days": [1, 2, 4, 7, 14, 30, 60]
+}

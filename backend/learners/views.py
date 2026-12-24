@@ -1,3 +1,6 @@
+from django.conf import settings
+from .maya.api import permitted
+from . import academy, sounds
 from datetime import timedelta
 from uuid import UUID
 from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
@@ -58,7 +61,12 @@ def snapshot(row: Learner) -> dict:
     runs = {p.lesson: p.state for p in row.progress_set.filter(curriculum_id=row.curriculum_id)}
     history = list(row.learningevent_set.filter(action__in=["classComplete", "reviewComplete"])
                    .order_by("-id").values("progress__lesson", "action", "independent", "created")[:8])
-    return dict(account=row.pk, history=history, profile={k: getattr(row, k) for k in PROFILE}, step=row.step, revision=row.revision,
+    maya = None
+    if permitted(row.user):
+        maya = {"tutor": settings.MAYA_TUTOR, "voice": settings.MAYA_SPEECH,
+                "recognizer": settings.MAYA_RECOGNIZER}
+    return dict(sounds=sounds.overview(row), maya=maya, academy=academy.overview(row), account=row.pk, history=history,
+                profile={k: getattr(row, k) for k in PROFILE}, step=row.step, revision=row.revision,
                 version=row.curriculum_id, current=row.current, runs=runs, day=day,
                 placement=row.placement, question=question(row.placement),
                 plan=recommendation(row, runs, day))
@@ -191,10 +199,14 @@ def mutate(request, area):
     row = Learner.objects.select_for_update().get(user=request.user)
     if row.learningevent_set.filter(request_id=key).exists():
         return Response(snapshot(row))
-    if type(body["revision"]) is not int or body["revision"] != row.revision or body["version"] != row.curriculum_id:
+    if type(body["revision"]) is not int or body["revision"] != row.revision or body["version"] != (4 if area == "academy" else row.curriculum_id):
         return problem(409)
     log = LearningEvent(learner=row, request_id=key, action=area, activity=area)
-    if area in ("profile", "onboarding"):
+    if area == "sounds":
+        sounds.act(row, data, log)
+    elif area == "academy":
+        academy.act(row, data, log)
+    elif area in ("profile", "onboarding"):
         save_profile(row, data, area == "onboarding")
     elif area == "placement" and row.step == 3:
         fields(data, ["id", "answer"])

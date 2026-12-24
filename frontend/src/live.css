@@ -1,0 +1,183 @@
+.launchMaya,
+.liveMaya button,
+.liveMaya select {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 44px;
+  padding: 9px 14px;
+  border: 1px solid #ddd2ee;
+  border-radius: 18px;
+  background: white;
+  color: #503078;
+  font-size: 0.94rem;
+  font-weight: 650;
+  max-width: 100%;
+}
+.launchMaya {
+  background: #eee6ff;
+  margin: 10px 0;
+  width: 100%;
+}
+.liveMaya {
+  background: #fffdf9;
+  border: 1px solid #dfd4e8;
+  box-shadow: 0 10px 32px #3114460c;
+  border-radius: 25px;
+  padding: clamp(12px, 3vw, 26px);
+  margin: 14px auto;
+  max-width: 680px;
+  overflow-wrap: anywhere;
+  scroll-margin-top: 85px;
+}
+.liveMaya .liveHead {
+  margin: 12px 0;
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  padding: 12px 16px;
+  background: radial-gradient(ellipse at 12% 10%, #775491, #29173d 80%);
+  border-radius: 20px;
+  color: #ffe3b1;
+}
+.liveMaya .liveHead h2 {
+  color: white;
+  margin: 3px 0;
+  font-size: 1.65rem;
+}
+.liveMaya .liveHead .maya {
+  width: clamp(82px, 27vw, 130px);
+  height: auto;
+  flex-shrink: 0;
+  margin: 0;
+  aspect-ratio: 1;
+}
+.liveMaya .disclosure {
+  font-size: 0.86rem;
+  color: #5c5265;
+}
+.liveMaya p {
+  line-height: 1.6;
+  margin: 10px 0;
+}
+.liveMaya .yourLine {
+  margin-left: 12%;
+  padding: 12px 18px;
+  border-radius: 18px 18px 2px 18px;
+  background: #f1e9ff;
+  color: #49266e;
+}
+.liveMaya .liveRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+  margin: 10px 0;
+}
+.liveMaya .liveRow > * {
+  flex: auto;
+  width: auto;
+}
+.liveMaya button.primary,
+.liveMaya button[aria-pressed="true"] {
+  background: #55338a;
+  color: white;
+}
+.liveMaya textarea {
+  display: block;
+  resize: vertical;
+  min-height: 78px;
+  padding: 12px;
+  border-radius: 14px;
+  border: 1px solid #8d7d9b;
+  width: 100%;
+  font-size: 1rem;
+  scroll-margin-bottom: 140px;
+}
+.liveMaya label,
+.liveMaya summary {
+  display: block;
+  min-height: 44px;
+  padding: 8px 0;
+  cursor: pointer;
+}
+.liveMaya summary {
+  color: #533283;
+  text-decoration: underline;
+}
+.liveMaya input[type="checkbox"] {
+  width: 19px;
+  height: 19px;
+  vertical-align: middle;
+}
+.liveMaya .liveBoard {
+  padding: 18px;
+  background: #163f40;
+  color: #fff9ea;
+  border-radius: 18px;
+  margin-top: 15px;
+}
+.liveMaya .liveBoard :is(p, h3, small) {
+  color: inherit;
+}
+.liveBoard mark {
+  background: #ffe1a5;
+  color: #183a33;
+  padding: 1px 3px;
+  border-radius: 4px;
+}
+.liveMaya [role="alert"] {
+  color: #922a14;
+}
+.liveMaya :focus-visible {
+  outline: 3px solid #a35d20;
+  outline-offset: 2px;
+}
+.course4:has(> .liveMaya) > :is(.room, progress),
+main:has(> .liveMaya) > :not(.liveMaya, h1) {
+  display: none;
+}
+.liveMaya .liveHead small {
+  color: #ffe7c7;
+  font-size: 0.85rem;
+}
+.liveMaya .caption {
+  background: #fff1d4;
+  border-left: 4px solid #b76717;
+  padding: 8px;
+}
+.liveMaya summary {
+  margin: 0;
+  display: list-item;
+}
+.liveMaya .liveBoard .liveRow button {
+  padding: 6px 10px;
+}
+.liveMaya .liveHead {
+  background:
+    linear-gradient(100deg, #674389dd, #241633e6),
+    url(/studio/view0.webp) center/cover;
+}
+.liveMaya .liveHead .maya {
+  width: clamp(98px, 32vw, 155px);
+}
+.liveMaya .liveHead .maya {
+  width: clamp(108px, 36vw, 184px);
+}
+.liveMaya [aria-pressed="true"] {
+  background: #53217a;
+  color: white;
+}
+.liveMaya form label:has(input) {
+  font-size: 0.9rem;
+}
+.liveMaya .liveHead {
+  margin: 5px 0 10px;
+}
+.liveMaya:has(.caption) .yourLine {
+  display: none;
+}
+.course4:has(> .liveMaya) > a.quiet {
+  display: none;
+}

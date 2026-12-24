@@ -1,0 +1,157 @@
+.lab4 {
+  max-width: 680px;
+  margin: auto;
+  padding: 0 6px 60px;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+.lab4 h1 {
+  margin: 15px 0;
+}
+.lab4 label,
+.lab4 summary {
+  font-weight: 650;
+  color: #503076;
+}
+.lab4 select,
+.lab4 button,
+.lab4 a,
+.lab4 summary,
+.soundReview a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 46px;
+  padding: 8px 13px;
+  color: #512976;
+  border-radius: 16px;
+  font-size: 1rem;
+  font-weight: 650;
+  max-width: 100%;
+}
+.lab4 summary {
+  display: list-item;
+  cursor: pointer;
+  padding: 10px 0;
+}
+.lab4 :is(button, select) {
+  background: #fffaf6;
+  border: 1px solid #dfd5e7;
+  margin: 3px 2px;
+}
+.lab4 label select {
+  width: 100%;
+  display: block;
+  margin: 4px 0 14px;
+}
+.lab4 .action4,
+.lab4 [aria-pressed="true"] {
+  color: white;
+  background: #60298a;
+}
+.lab4 button:disabled {
+  opacity: 0.58;
+}
+.lab4 :focus-visible {
+  outline: 3px solid #bc5b17;
+  outline-offset: 2px;
+}
+.lab4 .labHero {
+  display: flex;
+  align-items: center;
+  gap: 4%;
+  border-radius: 26px;
+  color: #ffe5b9;
+  background:
+    linear-gradient(110deg, #623989cc, #241335f5),
+    url(/studio/view0.webp) center/cover;
+  padding: 12px 5%;
+}
+.lab4 .labHero .maya {
+  width: 36%;
+  margin: 0;
+  flex-shrink: 0;
+  aspect-ratio: 1;
+  height: auto;
+}
+.lab4 .labHero h2 {
+  color: white;
+  margin: 5px 0;
+  line-height: 1.1;
+  font-size: clamp(1.55rem, 5vw, 2.3rem);
+  scroll-margin-top: 100px;
+}
+.labHero small {
+  color: #ffdfa5;
+  letter-spacing: 0.12em;
+}
+.labCard,
+.soundReview a {
+  background: white;
+  padding: clamp(14px, 4vw, 26px);
+  border-radius: 24px;
+  box-shadow: 0 10px 36px #3823490c;
+  margin: 12px 0;
+}
+.lab4 .practiceRow,
+.lab4 .voice {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex-wrap: wrap;
+  margin: 7px 0;
+}
+.lab4 .voice button:first-of-type {
+  flex: 1;
+}
+.lab4 p {
+  margin: 10px 0;
+}
+.lab4 .diagram {
+  background: #193e43;
+  padding: 12px;
+  border-radius: 20px;
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 10px;
+  align-items: center;
+  color: #ffdda1;
+}
+.lab4 .diagram p {
+  margin: 3px 0;
+  color: #fff;
+  font-size: 0.93rem;
+}
+.lab4 .diagram svg {
+  width: 100%;
+}
+.lab4 aside {
+  border-radius: 18px;
+  background: #e3f5ef;
+  color: #114342;
+  padding: 16px;
+  margin: 12px 0;
+}
+.lab4 .beats {
+  display: flex;
+  gap: 16px;
+  align-items: end;
+  justify-content: center;
+  padding: 14px;
+}
+.beats strong {
+  font-size: 1.5em;
+  background: #ffe0a4;
+  border-radius: 9px;
+  padding: 5px;
+}
+.soundReview a {
+  display: block;
+  margin: 10px auto;
+  max-width: 680px;
+}
+.soundReview small {
+  display: block;
+  margin-top: 5px;
+}

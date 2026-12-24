@@ -65,3 +65,21 @@ CSRF_FAILURE_VIEW = "learners.security.csrf_failure"
 AUTH_PASSWORD_VALIDATORS[1]["OPTIONS"] = {"min_length": 12}
 USE_TZ = True
 TIME_ZONE = "UTC"
+
+# Development only. Set to the operator-created, synthetic-only username.
+MAYA_TEST_USER = os.getenv("MAYA_TEST_USER", "")
+MAYA_TUTOR = os.getenv("MAYA_TUTOR", "gemini")
+MAYA_SPEECH = os.getenv("MAYA_SPEECH") == "sarvam"
+MAYA_RECOGNIZER = os.getenv("MAYA_RECOGNIZER", "sarvam")
+
+# Synthetic pilot only. Rolling request caps include failures and reservations.
+MAYA_DEV_MINUTE = int(os.getenv("MAYA_DEV_MINUTE", "15"))
+MAYA_DEV_DAY = int(os.getenv("MAYA_DEV_DAY", "40"))
+MAYA_DEV_MONTH = int(os.getenv("MAYA_DEV_MONTH", "1200"))
+MAYA_DEV_PROVIDER_MONTH = {
+    vendor: int(os.getenv(f"MAYA_DEV_{vendor.upper()}_MONTH", str(limit)))
+    for vendor, limit in (("gemini", 1200), ("sarvam", 800), ("openai", 0))
+}
+MAYA_PERSONAL_DAY = 0
+# List-price planning guard in paise. Does not grant permission to spend.
+MAYA_DEV_SARVAM_PAISE = int(os.getenv("MAYA_DEV_SARVAM_PAISE", "5000"))

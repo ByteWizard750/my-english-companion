@@ -19,6 +19,19 @@ try {
         .map((e) => [e.name, Math.round(e.startTime)]),
     ),
   );
+  console.log(
+    "Maya",
+    await p.locator(".maya img").evaluate(async (img) => {
+      await img.decode();
+      const request = performance.getEntriesByName(img.src)[0];
+      return {
+        width: img.naturalWidth,
+        loaded: img.complete,
+        resourceMs: request?.duration,
+        bytes: request?.encodedBodySize,
+      };
+    }),
+  );
   await p.getByText("Continue learning").click();
   await p.getByText("Begin class").click();
   console.log(

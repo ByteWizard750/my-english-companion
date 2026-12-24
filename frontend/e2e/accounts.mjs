@@ -19,7 +19,7 @@ const server = await preview({
 });
 const browser = await chromium.launch({ channel: "chrome" });
 const viewport = { width: 390, height: 844 };
-const dir = "../docs/phase2";
+const dir = process.env.MEC_CAPTURES ?? "../docs/studio";
 mkdirSync(dir, { recursive: true });
 const ctx = await browser.newContext({
   baseURL: "http://127.0.0.1:4191",
@@ -188,6 +188,7 @@ try {
   for (const a of l.check) await answer(a);
   await snap("completion");
   await link("See journey");
+  await snap("path");
   await link("Progress");
   await snap("progress");
   console.log("DUE");
@@ -207,6 +208,10 @@ try {
     await snap("home-" + width, false);
     await link("Profile");
     await snap("profile-" + width, false);
+    if (width === 360) {
+      await p.locator(".identity summary").first().click();
+      await snap("profile-edit");
+    }
   }
   assert(
     await p.evaluate(
@@ -225,7 +230,7 @@ try {
   assert.deepEqual(issues, []);
   const video = p.video();
   await p.close();
-  await video.saveAs("../docs/phase2-journey.webm");
+  await video.saveAs(dir + "/session.webm");
   await video.delete();
 } catch (e) {
   await p.screenshot({ path: tmpdir() + "/mec-browser-error.png" });

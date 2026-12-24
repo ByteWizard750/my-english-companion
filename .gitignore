@@ -27,3 +27,4 @@ media/
 recordings/
 private/
 .envrc
+!/frontend/public/voice/*.mp3

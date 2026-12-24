@@ -36,5 +36,8 @@ urlpatterns += [
     path("api/v1/logout", views.signout),
     path("api/v1/curriculum", views.curriculum),
     *[path("api/v1/" + area, views.mutate, {"area": area})
-      for area in ("profile", "onboarding", "placement", "start", "events")],
+      for area in ("profile", "onboarding", "placement", "start", "events", "academy", "sounds")],
 ]
+
+from learners.maya.api import turn
+urlpatterns.append(path("api/v1/maya", turn))

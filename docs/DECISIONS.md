@@ -34,3 +34,11 @@ Use versioned local content, objective checks and explicit rehearsal confirmatio
 ## Phase 2 private academy
 
 Use operator-created accounts, Django database sessions and same-origin CSRF protection. Keep preview data separate. PostgreSQL owns authenticated progress and revision dates. A versioned JSON curriculum snapshot and server-side Director validate each event under a learner lock. Preserve old catalogues for historical migrations. The TypeScript Director continues to support the offline demonstration. See [contracts, limits and evidence](PHASE_2_REPORT.md).
+
+## Local academy review
+
+Keep the v3 path intact. Add curriculum 4 and scoped bookmarks alongside existing records. Only authored lessons enter the player. The supplied blueprint ends at §8, so the four playable unit drafts and scheduling rules remain provisional. Keep perceived sound choices separate from self-confirmed speech. Use local audio and a browser-rendered portrait pending review of educational quality, voice rights and device behaviour. See the [academy report](ACADEMY_TRANSFORMATION_REPORT.md).
+
+## Phase 3 development boundary
+
+Use turn-based transcription with explicit transcript confirmation and short structured explanations. The director remains authoritative. No implicit provider fallback, real learner traffic, live scoring, or saved conversational memory. Limit external calls to one explicitly designated development account using synthetic material. The account allowlist is an operational guard. It cannot classify all personal information. Revalidate privacy terms, access, rate caps, billing and teaching quality before widening access. See [Phase 3 evidence](PHASE_3_REPORT.md).

@@ -1,3 +1,7 @@
+import SoundStudio from "./SoundStudio";
+import { useAccount } from "./account";
+import { LiveMaya } from "./LiveMaya";
+import { comparison, type SpeechPhase } from "./teacher";
 import { useContext, useEffect, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import {
@@ -32,6 +36,84 @@ function Wave({ live }: { live: boolean }) {
     </div>
   );
 }
+function Ear({ pair }: { pair: string[] }) {
+  const [index, pick] = useState(() => Math.floor(Math.random() * 2)),
+    [heard, hear] = useState(false),
+    [choice, select] = useState("");
+  return (
+    <details>
+      <summary>Listening challenge</summary>
+      <Listen
+        text={pair[index]}
+        label="Play mystery word"
+        onPlayed={() => hear(true)}
+      />
+      <div className="bank">
+        {pair.map((w) => (
+          <button key={w} disabled={!heard} onClick={() => select(w)}>
+            {w}
+          </button>
+        ))}
+      </div>
+      <p role="status">
+        {choice
+          ? choice === pair[index]
+            ? "Correct · " + choice
+            : "Listen again and compare the sounds."
+          : "Listen before choosing."}
+      </p>
+      <button
+        onClick={() => {
+          pick(Math.floor(Math.random() * 2));
+          hear(false);
+          select("");
+        }}
+      >
+        New round
+      </button>
+    </details>
+  );
+}
+function VoicePreview() {
+  const [phase, choose] = useState<SpeechPhase>("ready");
+  return (
+    <details>
+      <summary>Voice states · simulation</summary>
+      <div className="choices">
+        {(
+          [
+            "ready",
+            "recording",
+            "processing",
+            "denied",
+            "unavailable",
+            "offline",
+            "interrupted",
+          ] as const
+        ).map((v) => (
+          <button key={v} aria-pressed={phase === v} onClick={() => choose(v)}>
+            {v}
+          </button>
+        ))}
+      </div>
+      <Wave live={phase === "recording"} />
+      <p role="status">
+        {phase === "denied"
+          ? "Permission denied. You can still read aloud."
+          : phase === "unavailable"
+            ? "Microphone unavailable. Try the transcript."
+            : phase === "offline"
+              ? "Network unavailable. Try again when connected."
+              : phase === "interrupted"
+                ? "Playback interrupted. Replay the line."
+                : phase + " · simulated only"}
+      </p>
+      {phase !== "ready" && (
+        <button onClick={() => choose("ready")}>Reset simulation</button>
+      )}
+    </details>
+  );
+}
 function Studio() {
   const { drill, remember } = useContext(Settings);
   const { mode, index } = drill || { mode: "Word", index: 0 };
@@ -50,7 +132,7 @@ function Studio() {
           : "time?"
         : "·";
   return (
-    <div className="focusbox">
+    <div className="focusbox soundLab">
       <Back />
       <h1>Pronunciation Studio</h1>
       <Choices
@@ -63,8 +145,11 @@ function Studio() {
         }}
       />
       <section className="center" key={text}>
-        <small>MODEL · {index + 1} / 2</small>
-        <h2>{text}</h2>
+        <div className="model">
+          <small>MODEL · {index + 1} / 2</small>
+          <h2>{text}</h2>
+          <Wave live={live} />
+        </div>
         {mode === "Word" ? (
           <div
             className={"stress " + (index ? "middle" : "")}
@@ -120,7 +205,7 @@ function Studio() {
             ))}
           </div>
         ) : null}
-        <Wave live={live} />
+        {mode === "Sounds" && <Ear key={text} pair={text.split(" · ")} />}
         <Listen text={text} label="Play model" />
         <Speed />
         <Telugu>{te}</Telugu>
@@ -164,6 +249,16 @@ function Studio() {
         <small>
           Illustrative waveform · no recording, learner replay or scoring
         </small>
+        <details>
+          <summary>Comparison preview · sample</summary>Reference ·{" "}
+          {comparison.word}
+          <p>Learner replay and analysis unavailable.</p>
+          {comparison.segments.map((x) => (
+            <p key={x.sound}>
+              {x.sound} · {x.cue}
+            </p>
+          ))}
+        </details>
         {phase === "finished" && (
           <p>
             Listen again.{" "}
@@ -199,6 +294,7 @@ function Tutor() {
           <Maya state="greeting" />
         </div>
         <h1>Meet Maya</h1>
+        <LiveMaya conversation lesson="1.1.1" />
         <Link className="primary" to={"/lesson?id=" + l.id}>
           Attend class · {l.title}
         </Link>
@@ -322,7 +418,7 @@ function Talk({
       </div>
       <small>Scripted preview · no microphone access</small>
       <div className="stage">
-        <Maya state={paused ? "paused" : state} />
+        <Maya state={paused ? "paused" : state} animated />
         <b role="status">Maya · {paused ? "paused" : state}</b>
       </div>
       <section>
@@ -399,6 +495,7 @@ function Talk({
                 : "“What you like?” → “What do you like?” Use do before you in a simple present question.")}{" "}
             Sample correction only.
           </details>
+          <VoicePreview />
           <button
             className="quiet"
             disabled={busy}
@@ -414,6 +511,10 @@ function Talk({
   );
 }
 export default function Session({ page }: { page: string }) {
+  const { student } = useAccount();
+  const [params] = useSearchParams();
+  if (page === "studio" && student && !params.has("classic"))
+    return <SoundStudio />;
   return page === "studio" ? (
     <Studio />
   ) : page === "tutor" ? (

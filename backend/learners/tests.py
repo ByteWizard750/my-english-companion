@@ -109,7 +109,7 @@ class SecurityTests(TestCase):
     def test_progress_and_review(self):
         self.login()
         Learner.objects.update(step=4)
-        book = Curriculum.objects.get().document
+        book = Curriculum.objects.get(pk=3).document
         l = book["lessons"][0]
         def event(action, **extra):
             return self.change("events", dict(type=action, lesson=l["id"], **extra)).json()["runs"][l["id"]]
@@ -146,7 +146,7 @@ class SecurityTests(TestCase):
             self.assertEqual(local_day("Asia/Kolkata"),local_day("America/New_York")+1)
 
     def test_all_classes_and_intervals(self):
-        book=Curriculum.objects.get().document
+        book=Curriculum.objects.get(pk=3).document
         self.assertEqual(book,json.loads((Path(__file__).resolve().parents[2]/"frontend/src/catalog-v3.json").read_text()))
         for l in book["lessons"]:
             state=INITIAL.copy()
@@ -174,3 +174,115 @@ class SecurityTests(TestCase):
                     act("answer",day,value=a["accept"][0])
                     act("next",day)
             self.assertEqual(state["due"],0)
+
+    def test_academy_permissions_and_locks(self):
+        self.login()
+        def send(action, **extra):
+            return self.change("academy", {"type":action,"lesson":"1.1.1",**extra}, version=4)
+        self.assertEqual(send("begin").status_code,400)
+        Learner.objects.filter(user=self.user).update(step=4)
+        for payload in [dict(type="begin",lesson="1.1.6"),dict(type="begin",lesson="3.1.1"),
+                        dict(type="done", lesson="1.1.1"),dict(type="begin",lesson="1.1.1",score=6)]:
+            self.assertEqual(self.change("academy",payload,version=4).status_code,400)
+        self.assertFalse(Progress.objects.exists())
+        self.assertEqual(send("bookmark",target="1.2.1",saved=True).status_code,400)
+        mark=dict(type="bookmark",lesson="1.1.1",target="1.1.1",saved=True)
+        rid=str(uuid4())
+        for _ in range(2):
+            snapshot=self.change("academy",mark,version=4,revision=0,requestId=rid).json()
+            self.assertEqual(snapshot["academy"]["saved"],["1.1.1"])
+        self.assertEqual(snapshot["revision"],1)
+        self.assertEqual(self.change("academy",mark,version=4,revision=0).status_code,409)
+        self.assertEqual(send("begin").status_code,200)
+        self.assertEqual(send("practice").status_code,200)
+        self.assertEqual(send("answer",value="is").status_code,200)
+        self.assertEqual(send("answer",value="AM.").json()["academy"]["work"]["1.1.1"]["independent"],0)
+        self.assertEqual(send("answer",value="am").status_code,400)
+        other=get_user_model().objects.create_user("different",password=token_urlsafe())
+        client=Client()
+        client.force_login(other)
+        blank=client.get(BASE+"session").json()["learner"]["academy"]
+        self.assertEqual(blank["saved"],[])
+        self.assertEqual(blank["work"],{})
+        self.assertEqual(send("bookmark",target="1.1.1",saved=False).json()["academy"]["saved"],[])
+
+    def test_v4_content_and_media(self):
+        book=Curriculum.objects.get(pk=4).document
+        root=Path(__file__).resolve().parents[2]/"frontend"
+        source=json.loads((root/"src/v4.json").read_text())
+        source["lessons"].update(json.loads((root/"src/home-v4.json").read_text()))
+        self.assertEqual(book,source)
+        ids=set()
+        lessons=set()
+        media={"welcome"}
+        self.assertEqual(len(book["units"]),24)
+        for unit in book["units"]:
+            self.assertNotIn(unit["id"],ids)
+            ids.add(unit["id"])
+            if unit["prior"] not in ("—","Level 3"):
+                self.assertTrue(set(unit["prior"].split(", ")).issubset(ids-{unit["id"]}))
+            for i,item in enumerate(unit["sequence"],1):
+                self.assertEqual(item["id"],f"{unit['id']}.{i}")
+                self.assertNotIn(item["id"],lessons)
+                lessons.add(item["id"])
+                if unit["id"] in ("1.1","1.2","1.3","1.4"):
+                    self.assertIn(item["id"],book["lessons"])
+        self.assertEqual(len(lessons),157)
+        for k,t in book["lessons"].items():
+            self.assertIn(k,lessons)
+            self.assertTrue(all(t[f] for f in ("say","rule","model","forms","te","task","error")))
+            self.assertEqual(len(t["items"]),10)
+            if not t["sounds"]:
+                self.assertEqual(len({x["q"] for x in t["items"]}),10)
+            for x in t["items"]:
+                self.assertTrue(all(x["a"]))
+                if "options" in x:
+                    self.assertIn(x["a"][0],x["options"])
+                    self.assertEqual(len(set(x["options"])),2)
+            media.update([k,k+"-model"])
+            media.update(k+"-"+str(i) for i in range(len(t["sounds"])))
+            for i,w in enumerate(t.get("words",[])):
+                self.assertEqual(len(set(w["examples"])),3)
+                media.add(k+"-w"+str(i))
+        self.assertEqual(media,{x.stem for x in (root/"public/voice").glob("*.mp3") if x.stat().st_size>1000})
+
+    def test_academy_full_course_and_retention(self):
+        from .academy import act
+        self.login()
+        row=Learner.objects.get(user=self.user)
+        row.step=4
+        book=Curriculum.objects.get(pk=4).document
+        day=100
+        for unit in book["units"][:4]:
+            for entry in unit["sequence"]:
+                key=entry["id"]
+                def submit(action,**params):
+                    with patch("learners.academy.local_day",return_value=day):
+                        event=LearningEvent(learner=row,request_id=uuid4())
+                        act(row,dict(lesson=key,type=action,**params),event)
+                        event.save()
+                        return event.progress.state
+                submit("begin")
+                submit("practice")
+                for i,item in enumerate(book["lessons"][key]["items"][:8]):
+                    if i==2:
+                        submit("rehearsed")
+                        submit("hint")
+                    submit("answer",value=item["a"][0])
+                    state=submit("next")
+                self.assertEqual(state["score"],5)
+                self.assertTrue(state["completed"])
+                self.assertEqual(state["due"],101)
+        self.assertEqual(Progress.objects.filter(curriculum_id=4,completed__isnull=False).count(),26)
+        day=101
+        submit("review")
+        submit("hint")
+        submit("answer",value=book["lessons"][key]["items"][8]["a"][0])
+        state=submit("next")
+        self.assertEqual((state["retained"],state["due"]),(0,102))
+        for i in range(7):
+            day=state["due"]
+            state=submit("review")
+            submit("answer",value=book["lessons"][key]["items"][state["index"]]["a"][0])
+            state=submit("next")
+        self.assertEqual((state["retained"],state["due"]),(7,0))

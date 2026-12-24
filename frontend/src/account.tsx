@@ -23,6 +23,9 @@ type Profile = typeof defaults & {
   zone: string;
 };
 export type Student = {
+  sounds?: Record<string, import("./SoundStudio").Evidence>;
+  academy?: import("./Academy").Snapshot;
+  maya?: { tutor: string; voice: boolean; recognizer?: string } | null;
   account: number;
   history: {
     progress__lesson: string;
@@ -58,6 +61,7 @@ export type Student = {
 };
 type Session = { csrf: string; learner: Student | null };
 type Account = {
+  csrf?: string;
   student: Student | null;
   write: (area: string, data: object) => Promise<boolean>;
   exit: () => void;
@@ -216,7 +220,7 @@ export function Gate({ children }: { children: ReactNode }) {
       } else if (student) {
         const learner = await api<Student>(area, session.csrf, {
           revision: student.revision,
-          version,
+          version: area === "academy" ? 4 : version,
           requestId: crypto.randomUUID(),
           data,
         });
@@ -246,7 +250,7 @@ export function Gate({ children }: { children: ReactNode }) {
       location.replace("/");
     } else void write("logout", {});
   }
-  const account = { student, busy, write, exit };
+  const account = { csrf: session?.csrf, student, busy, write, exit };
   const alert = error && (
     <div className="noticebox" role="alert">
       {error}
@@ -301,8 +305,9 @@ export function Gate({ children }: { children: ReactNode }) {
             />
           </main>
         ) : (
-          <main className="focusbox">
+          <main className="focusbox gateway">
             <div className="stage">
+              <span className="salute">Hello, I’m Maya</span>
               <Maya state="greeting" />
             </div>
             <h1>My English Companion</h1>
@@ -432,66 +437,93 @@ function FormFields({
               onChange={(e) => set({ ...p, name: e.target.value })}
             />
           </label>
-          <label>
-            Native language
-            <input
-              required
-              maxLength={32}
-              value={p.native}
-              onChange={(e) => set({ ...p, native: e.target.value })}
-            />
-          </label>
-          <label>
-            Review timezone
-            <select
-              value={p.zone}
-              onChange={(e) => set({ ...p, zone: e.target.value })}
-            >
-              {[
-                ...new Set([
-                  p.zone,
-                  "Asia/Kolkata",
-                  "UTC",
-                  ...Intl.supportedValuesOf("timeZone"),
-                ]),
-              ].map((v) => (
-                <option key={v}>{v}</option>
-              ))}
-            </select>
-          </label>
+          <details open={step === 4}>
+            <summary>
+              {p.native} · {p.zone}
+            </summary>
+            <label>
+              Native language
+              <input
+                required
+                maxLength={32}
+                value={p.native}
+                onChange={(e) => set({ ...p, native: e.target.value })}
+              />
+            </label>
+            <label>
+              Review timezone
+              <select
+                value={p.zone}
+                onChange={(e) => set({ ...p, zone: e.target.value })}
+              >
+                {[
+                  ...new Set([
+                    p.zone,
+                    "Asia/Kolkata",
+                    "UTC",
+                    ...Intl.supportedValuesOf("timeZone"),
+                  ]),
+                ].map((v) => (
+                  <option key={v}>{v}</option>
+                ))}
+              </select>
+            </label>
+          </details>
         </>
       )}
       {(step === 1 || step === 4) && (
         <>
-          {option("experience", "English experience", [
-            "Starting",
-            "Intermediate",
-            "Experienced",
-          ])}
-          {option("confidence", "Speaking confidence", [
-            "Hesitant",
-            "Building",
-            "Comfortable",
-          ])}
           <strong>My goals · choose one or more</strong>
           {chips("goals", goals)}
+          <details open={step === 4}>
+            <summary>
+              Experience · {p.experience} · {p.confidence}
+            </summary>
+            {option("experience", "English experience", [
+              "Starting",
+              "Intermediate",
+              "Experienced",
+            ])}
+            {option("confidence", "Speaking confidence", [
+              "Hesitant",
+              "Building",
+              "Comfortable",
+            ])}
+          </details>
         </>
       )}
       {(step === 2 || step === 4) && (
         <>
-          {option("teaching", "Teaching language", [
-            "English and Telugu",
-            "English",
-          ])}
-          {step === 2 &&
-            option("mode", "Assistance", [
-              "Telugu-supported",
-              "Bilingual",
-              "English-focused",
-            ])}
-          {option("minutes", "Minutes each day", [5, 10, 15, 20, 30])}
           <strong>Topics · choose one or more</strong>
           {chips("topics", interests)}
+          <strong>Daily minutes</strong>
+          <div className="choices">
+            {[5, 10, 15, 20, 30].map((m) => (
+              <button
+                type="button"
+                key={m}
+                aria-pressed={p.minutes === m}
+                onClick={() => set({ ...p, minutes: m })}
+              >
+                {m}
+              </button>
+            ))}
+          </div>
+          <details open={step === 4}>
+            <summary>
+              {p.teaching} · {p.mode}
+            </summary>
+            {option("teaching", "Teaching language", [
+              "English and Telugu",
+              "English",
+            ])}
+            {step === 2 &&
+              option("mode", "Assistance", [
+                "Telugu-supported",
+                "Bilingual",
+                "English-focused",
+              ])}
+          </details>
           <label>
             Other interests (optional)
             <input
@@ -535,9 +567,9 @@ export function Setup({ learner }: { learner: Student }) {
               <p>
                 {
                   [
-                    "Let’s make this your classroom.",
+                    "What should I call you?",
                     "What would you like to improve?",
-                    "Let’s find your pace.",
+                    "What fits into your day?",
                     q
                       ? "Try a few short questions. Skip anything you’re unsure of."
                       : "Here’s where I’d start.",

@@ -17,6 +17,7 @@ for (const size of [192, 512]) {
   for (const offset of [16, 20]) assert.equal(data.readUInt32BE(offset), size);
   expected.push(filename);
 }
+for (const name of readdirSync("dist/studio")) expected.push("studio/" + name);
 const assets = readdirSync("dist/assets").filter((name) =>
   /\.(js|css|woff2|svg)$/.test(name),
 );

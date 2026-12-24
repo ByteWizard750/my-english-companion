@@ -6,13 +6,13 @@ import assert from "node:assert/strict";
 import { AxeBuilder } from "@axe-core/playwright";
 import { lessons, repairItems } from "../src/course.ts";
 const video = process.argv.includes("--record");
-const port = video ? 4183 : 4181;
+const port = video ? 4183 : Number(process.env.MEC_REVIEW_PORT || 4181);
 const server = await preview({
   preview: { host: "127.0.0.1", port, strictPort: true },
 });
 const browser = await chromium.launch({ channel: "chrome" });
 const viewport = { width: 390, height: 844 };
-const dir = process.env.MEC_CAPTURES ?? "../docs/academy";
+const dir = process.env.MEC_CAPTURES ?? "../docs/studio-preview";
 mkdirSync(dir, { recursive: true });
 try {
   const context = await browser.newContext({
@@ -142,6 +142,20 @@ try {
       await btn("Past", 1150);
       await snap("timeline");
       await btn("Present", 800);
+      await p.locator(".morning summary").click();
+      await btn("Breakfast", 950);
+      await btn("Switch to she", 1250);
+      await p.locator(".storyBeat").scrollIntoViewIfNeeded();
+      assert(
+        await p
+          .locator(".storyBeat p")
+          .evaluate(
+            (el) => el.clientWidth > 160 && el.textContent.includes("drinks"),
+          ),
+      );
+      await snap("story", true, true);
+      await btn("Commute", 950);
+      await p.locator(".morning summary").click();
       await btn("తెలుగు · Telugu", 1800);
       await snap("telugu", true, true);
       await btn("Hide Telugu");
@@ -198,7 +212,7 @@ try {
   if (video) {
     const recording = p.video();
     await p.close();
-    await recording.saveAs("../docs/academy-lesson.webm");
+    await recording.saveAs("../docs/studio-lesson.webm");
     await recording.delete();
   } else {
     await p.clock.setFixedTime(new Date(Date.now() + 86400000));

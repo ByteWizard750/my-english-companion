@@ -16,13 +16,22 @@ try {
   p.setDefaultTimeout(5000);
   const key = async (name) => {
     const el = p.getByRole("button", { name, exact: true });
+    await p.waitForFunction(
+      (label) =>
+        [...document.querySelectorAll("button")].some(
+          (b) =>
+            !b.disabled &&
+            (b.getAttribute("aria-label") || b.innerText).trim() === label,
+        ),
+      name,
+    );
     await el.focus();
     await p.keyboard.press("Enter");
   };
   const snap = async (name) =>
     p.screenshot({
       path:
-        (process.env.MEC_CAPTURES ?? "../docs/academy") +
+        (process.env.MEC_CAPTURES ?? "../docs/studio-preview") +
         "/" +
         name +
         "-390.png",

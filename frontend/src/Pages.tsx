@@ -1,3 +1,7 @@
+import { lazy } from "react";
+const Compass = lazy(() =>
+  import("./Academy").then((m) => ({ default: m.Compass })),
+);
 import { useAccount, Setup } from "./account";
 import { useContext, useState } from "react";
 import { Link } from "react-router-dom";
@@ -73,21 +77,59 @@ export function Home() {
           {student ? student.profile.minutes + " min today" : "Local preview"}
         </small>
       </div>
-      <div className="academy">
-        <div className="lessoncopy">
-          <b className="eyeline">
-            Unit {l.unit} / {levels[Number(l.unit[0]) - 1]}
-          </b>
-          <h2>{l.title}</h2>
-          <p>{l.objective}</p>
-          <small>{run(l).stage} · 10–15 min</small>
-        </div>
-        <Maya state="greeting" />
-        <Link className="primary" to={href(l)}>
-          {run(l).stage === "Complete" ? "Review class" : "Continue learning"}
-          <ArrowRight />
-        </Link>
-      </div>
+      {student ? (
+        <>
+          <Compass />
+          <details open>
+            <summary>Earlier practice · {l.title}</summary>
+            <p>{l.objective}</p>
+            <Link className="quiet" to={href(l)}>
+              {run(l).stage === "Complete"
+                ? "Review class"
+                : "Continue learning"}
+            </Link>
+          </details>
+        </>
+      ) : (
+        <>
+          {" "}
+          <div
+            className="academy"
+            style={{
+              backgroundImage:
+                "linear-gradient(90deg,#241738 0%,#291846db 42%,#331b4611 78%),url(/studio/view" +
+                (Number(l.unit[0]) - 1) +
+                ".webp)",
+            }}
+          >
+            {" "}
+            <div className="teacherTag">Maya · scripted guide</div>
+            <div className="lessoncopy">
+              <b className="eyeline">
+                Unit {l.unit} / {levels[Number(l.unit[0]) - 1]}
+              </b>
+              <h2>{l.title}</h2>
+              <p>{l.objective}</p>
+              <small>{run(l).stage} · 10–15 min</small>
+            </div>
+            <Maya state="greeting" />
+            <Link className="primary" to={href(l)}>
+              {run(l).stage === "Complete"
+                ? "Review class"
+                : "Continue learning"}
+              <ArrowRight />
+            </Link>
+          </div>
+          <div className="between">
+            <Link className="quiet" to="/course">
+              Course map
+            </Link>
+            <Link to="/notebook" className="quiet">
+              Notebook
+            </Link>
+          </div>
+        </>
+      )}{" "}
       <div className="between">
         <b>{completed} of 8 classes complete</b>
         <Link className="quiet" to="/journey">
@@ -119,6 +161,9 @@ export function Home() {
         </section>
       )}
       <h2>Revision</h2>
+      <Link className="quiet" to="/notebook">
+        Review notes
+      </Link>
       {due.length ? (
         due.map((x) => <Review key={x.id} l={x} r={run(x)} />)
       ) : (
@@ -164,6 +209,9 @@ export function Journey() {
     <>
       <div className="between">
         <h1>Journey</h1>
+        <Link className="quiet" to="/course">
+          Course map
+        </Link>
         <button className="quiet" onClick={() => set(!list)}>
           {list ? "Path view" : "List view"}
         </button>
@@ -193,12 +241,93 @@ export function Journey() {
           </button>
         ))}
       </div>
-      <h2>{levels[level - 1]}</h2>
+      {list ? (
+        <h2>{levels[level - 1]}</h2>
+      ) : (
+        <div className="atlas">
+          <div
+            className="panorama"
+            style={{
+              backgroundImage:
+                "linear-gradient(0deg,#211537e8,transparent 85%),url(/studio/view" +
+                (level - 1) +
+                ".webp)",
+            }}
+          >
+            <small>
+              CHAPTER 0{level} ·{" "}
+              {level > 2 ? (
+                "Planned curriculum"
+              ) : (
+                <>
+                  {" "}
+                  {
+                    lessons.filter(
+                      (l) => l.unit.startsWith(level + ".") && run(l).origin,
+                    ).length
+                  }{" "}
+                  /{" "}
+                  {lessons.filter((l) => l.unit.startsWith(level + ".")).length}{" "}
+                  playable classes completed
+                </>
+              )}
+            </small>
+            <h2>{levels[level - 1]}</h2>
+          </div>
+          <div className="trail">
+            <svg aria-hidden viewBox="0 0 300 264" preserveAspectRatio="none">
+              <path
+                d="M50 44 H250 Q295 44 295 88 T250 132 H50"
+                fill="none"
+                stroke="#b29ec1"
+                strokeWidth="3"
+                strokeDasharray="5 5"
+              />
+            </svg>
+            {units
+              .filter((u) => u.id.startsWith(level + "."))
+              .map((u, i) => {
+                const playable = lessons.filter((l) => l.unit === u.id),
+                  done =
+                    playable.length > 0 && playable.every((l) => run(l).origin),
+                  current = u.id === next.unit;
+                return (
+                  <a
+                    key={u.id}
+                    href={"#unit" + u.id}
+                    className={current ? "here" : done ? "finished" : ""}
+                    style={{
+                      gridColumn: i < 3 ? i + 1 : 6 - i,
+                      gridRow: i < 3 ? 1 : 2,
+                    }}
+                  >
+                    <b>{done ? <Check /> : u.id}</b>
+                    <small>
+                      {playable.some((l) => overdue(run(l), student?.day))
+                        ? "Review due"
+                        : current
+                          ? "Continue"
+                          : done
+                            ? "Complete"
+                            : playable.length
+                              ? "Explore"
+                              : i === 5
+                                ? "Capstone · planned"
+                                : "Planned"}
+                    </small>
+                    <span className="sr-only">{u.title}</span>
+                  </a>
+                );
+              })}
+          </div>
+        </div>
+      )}
+
       <div className={list ? "outlineList" : "syllabus"}>
         {units
           .filter((u) => u.id.startsWith(level + "."))
           .map((u) => (
-            <section key={u.id}>
+            <section key={u.id} tabIndex={-1} id={"unit" + u.id}>
               <b className="kicker">Unit {u.id}</b>
               <h2>{u.title}</h2>
               <small>
@@ -212,7 +341,7 @@ export function Journey() {
                     to={href(l)}
                     key={l.id}
                   >
-                    <span>{run(l).origin ? <Check /> : l.id}</span>
+                    <span>{run(l).origin ? <Check /> : <BookOpen />}</span>
                     <div>
                       <strong>{l.title}</strong>
                       <small>{l.objective}</small>
@@ -238,9 +367,7 @@ export function Journey() {
                 )
                 .map((t) => (
                   <details key={t.id}>
-                    <summary>
-                      {t.id} · {t.title} · Planned
-                    </summary>
+                    <summary>{t.title} · Planned</summary>
                     {t.objective}
                     <small>
                       Prerequisites · {t.requires.join(", ") || "None"}
@@ -273,27 +400,70 @@ export function Progress() {
   return (
     <>
       <h1>Learning evidence</h1>
+      {student && (
+        <>
+          <Compass summary />
+          <h2>Earlier practice</h2>
+        </>
+      )}
+      <div className="story">
+        <div
+          className="orbit"
+          style={{
+            background:
+              "conic-gradient(#ffd793 " + completed * 45 + "deg,#ffffff47 0)",
+          }}
+        >
+          <b>{completed}/8</b>
+        </div>
+        <div>
+          <h2>
+            {completed === 8
+              ? "All eight classes explored"
+              : completed
+                ? "Your story so far"
+                : "Your first chapter"}
+          </h2>
+          <p>
+            {sum("attempts")
+              ? sum("independent") +
+                " independent answers across " +
+                sum("attempts") +
+                " attempts. " +
+                (sum("review")
+                  ? sum("review") + " reviews completed."
+                  : "Come back for spaced recall.")
+              : "Complete a practice activity to see your evidence here."}
+          </p>
+          <Link className="quiet" to="/journey">
+            Explore your journey <ArrowRight />
+          </Link>
+        </div>
+      </div>
       <p>
         {student ? "Your progress" : "Local preview"} · {completed}/8 classes
         complete
       </p>
       <progress max={8} value={completed} aria-label="Classes complete" />
-      <div className="stats">
-        {Object.entries({
-          Attempts: sum("attempts"),
-          Correct: sum("correct"),
-          "Incorrect or partial": sum("attempts") - sum("correct"),
-          "Independent correct": sum("independent"),
-          Hints: sum("hints"),
-          "Telugu requests": sum("help"),
-          Reviews: sum("review"),
-        }).map(([name, n]) => (
-          <div key={name}>
-            <strong>{n}</strong>
-            <small>{name}</small>
-          </div>
-        ))}
-      </div>
+      <details>
+        <summary>Practice breakdown</summary>
+        <div className="stats">
+          {Object.entries({
+            Attempts: sum("attempts"),
+            Correct: sum("correct"),
+            "Incorrect or partial": sum("attempts") - sum("correct"),
+            "Independent correct": sum("independent"),
+            Hints: sum("hints"),
+            "Telugu requests": sum("help"),
+            Reviews: sum("review"),
+          }).map(([name, n]) => (
+            <div key={name}>
+              <strong>{n}</strong>
+              <small>{name}</small>
+            </div>
+          ))}
+        </div>
+      </details>
       <Recent limit={8} />
       <h2>Skills and reviews</h2>
       <p>
@@ -342,15 +512,25 @@ export function Profile() {
   return (
     <>
       <h1>Profile</h1>
+      <div className="ribbon">
+        <b>{student?.profile.name || "Local preview"}</b>
+        <span>
+          {student
+            ? student.profile.minutes +
+              " minutes a day · " +
+              student.profile.teaching
+            : "Preferences on this device"}
+        </span>
+      </div>
       {student ? (
         <>
           <button className="quiet" onClick={exit}>
             Sign out
           </button>
-          <section>
-            <h2>Learning profile</h2>
+          <details className="identity">
+            <summary>Learning profile · {student.profile.name}</summary>
             <Setup learner={student} />
-          </section>
+          </details>
         </>
       ) : (
         <>

@@ -72,3 +72,44 @@ class LoginWindow(models.Model):
     source = models.CharField(max_length=64, primary_key=True)
     started = models.DateTimeField()
     failures = models.PositiveIntegerField(default=0)
+
+
+class Bookmark(models.Model):
+    learner = models.ForeignKey(Learner, on_delete=models.CASCADE)
+    curriculum = models.ForeignKey(Curriculum, on_delete=models.PROTECT)
+    target = models.CharField(max_length=32)
+
+    class Meta:
+        constraints = [
+            models.UniqueConstraint(fields=["learner", "curriculum", "target"], name="one_saved_note")
+        ]
+
+
+class MayaUsage(models.Model):
+    provider = models.CharField(max_length=16, default="unknown")
+    learner = models.ForeignKey(Learner, on_delete=models.CASCADE)
+    reference = models.UUIDField()
+    created = models.DateTimeField(auto_now_add=True, db_index=True)
+    operation = models.CharField(max_length=16)
+    model = models.CharField(max_length=80)
+    input_units = models.PositiveIntegerField(default=0)
+    output_units = models.PositiveIntegerField(default=0)
+    milliseconds = models.PositiveIntegerField(default=0)
+    status = models.PositiveSmallIntegerField(default=0)
+
+    class Meta:
+        constraints = [
+            models.UniqueConstraint(fields=["learner", "reference"], name="unique_maya_turn")
+        ]
+
+    def estimated_cost(self):
+        """Return an indicative list price for successful measured units only."""
+        if self.status != 200:
+            return None
+        if self.operation == "hear" and self.model == "saaras:v4":
+            return ("INR", self.input_units * 0.49 / 60_000)
+        if self.operation == "speak" and self.model == "bulbul:v3":
+            return ("INR", self.input_units * 3 / 1000)
+        if self.operation == "ask" and self.model == "gemini-3.1-flash-lite":
+            return ("USD", (0.25 * self.input_units + 1.50 * self.output_units) / 1_000_000)
+        return None

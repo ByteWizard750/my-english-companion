@@ -14,6 +14,7 @@ import {
 import { Settings, defaults, Dialog, Assistance } from "./ui";
 import { Home, Journey, Progress, Profile } from "./Pages";
 import { Welcome } from "./Welcome";
+const Academy = lazy(() => import("./Academy"));
 const Session = lazy(() => import("./Session"));
 const tabs = [
   ["/", "Home", House],
@@ -81,7 +82,9 @@ export function App() {
         Skip to content
       </a>
       <Preview>
-        {!["/lesson", "/studio", "/activity"].includes(loc.pathname) &&
+        {!["/lesson", "/studio", "/activity", "/class"].includes(
+          loc.pathname,
+        ) &&
           !(loc.pathname === "/tutor" && loc.search) && (
             <header>
               <Link to="/welcome" className="brand">
@@ -115,7 +118,13 @@ export function App() {
               <Route path="/" element={<Home />} />
               <Route path="/welcome" element={<Welcome />} />
               <Route path="/practise" element={<Journey />} />{" "}
-              <Route path="/journey" element={<Journey />} />
+              <Route
+                path="/journey"
+                element={student && !loc.search ? <Academy /> : <Journey />}
+              />
+              {["course", "class", "unit", "notebook"].map((page) => (
+                <Route key={page} path={"/" + page} element={<Academy />} />
+              ))}
               <Route path="/progress" element={<Progress />} />
               <Route path="/profile" element={<Profile />} />
               {["lesson", "studio", "activity", "tutor"].map((path) => (

@@ -1,3 +1,4 @@
+import { direct } from "./teacher";
 import {
   useEffect,
   useState,
@@ -177,6 +178,7 @@ export function Listen({
     () => () => {
       if (active.current) {
         active.current = null;
+        direct({ kind: "playback", playing: false });
         window.speechSynthesis?.cancel();
       }
     },
@@ -186,6 +188,7 @@ export function Listen({
     const synth = window.speechSynthesis;
     if (active.current) {
       active.current = null;
+      direct({ kind: "playback", playing: false });
       synth.cancel();
       set("");
       return;
@@ -205,9 +208,13 @@ export function Listen({
     u.lang = voice.lang;
     u.rate = Number(prefs.speed);
     active.current = u;
+    u.onstart = () => {
+      if (active.current === u) direct({ kind: "playback", playing: true });
+    };
     u.onend = u.onerror = (e: SpeechSynthesisEvent) => {
       if (active.current === u) {
         active.current = null;
+        direct({ kind: "playback", playing: false });
         if (e.type === "end") onPlayed?.();
         set(e.type === "error" ? "Playback failed. Try again." : "");
       }

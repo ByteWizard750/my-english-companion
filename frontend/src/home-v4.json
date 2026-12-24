@@ -1,0 +1,504 @@
+{
+  "1.4.1": {
+    "say": "Open the kitchen door. Use there is for one thing or an amount, and there are for several things.",
+    "model": "There is a table. There are two chairs. There is some water in the jug.",
+    "forms": ["There is a lamp.", "There is not a lamp.", "Is there a lamp?"],
+    "rule": "Start with there to introduce something new. Use a or an with a singular countable noun, some with plurals or an amount, and any in most negative sentences and questions. Use is with water, even when there is a lot.",
+    "error": "There are some rice → There is some rice. Rice is usually uncountable in this context.",
+    "te": "ఒక్క వస్తువుకు there is, ఒకటి కంటే ఎక్కువ వస్తువులకు there are వాడండి.",
+    "task": "Describe three things you see and one thing missing. Ask whether there is any milk.",
+    "items": [
+      {
+        "q": "There ___ a table.",
+        "a": ["is"]
+      },
+      {
+        "q": "There ___ two chairs.",
+        "a": ["are"]
+      },
+      {
+        "q": "There ___ some milk.",
+        "a": ["is"]
+      },
+      {
+        "q": "___ there any cups?",
+        "a": ["are"]
+      },
+      {
+        "q": "There is ___ orange.",
+        "a": ["an"]
+      },
+      {
+        "q": "There is ___ spoon.",
+        "a": ["a"]
+      },
+      {
+        "q": "There aren't ___ plates. (some or any)",
+        "a": ["any"]
+      },
+      {
+        "q": "___ there a lamp?",
+        "a": ["is"]
+      },
+      {
+        "q": "There ___ some rice.",
+        "a": ["is"]
+      },
+      {
+        "q": "There ___ three windows.",
+        "a": ["are"]
+      }
+    ],
+    "sounds": []
+  },
+  "1.4.2": {
+    "say": "Point to a cup near you, then to two cups across the room. The distance and the number both matter.",
+    "model": "This cup is here. Those cups are over there. The lamp is next to the sofa.",
+    "forms": [
+      "These cups are clean.",
+      "These cups are not clean.",
+      "Are these cups clean?"
+    ],
+    "rule": "Use this or these for things near you. Use that or those farther away. In means inside, on means touching a surface, between names two sides and behind puts something at the back.",
+    "error": "This chairs → These chairs. Match both the pointing word and the verb to the number.",
+    "te": "దగ్గర ఉన్న వాటికి this లేదా these, దూరంగా ఉన్న వాటికి that లేదా those వాడండి.",
+    "task": "Point to a nearby object and describe two things across the room. Give their positions.",
+    "items": [
+      {
+        "q": "Near me, one cup: ___ cup.",
+        "a": ["this"]
+      },
+      {
+        "q": "Far away, two chairs: ___ chairs.",
+        "a": ["those"]
+      },
+      {
+        "q": "Near me, two cups: ___ cups.",
+        "a": ["these"]
+      },
+      {
+        "q": "Far away, one table: ___ table.",
+        "a": ["that"]
+      },
+      {
+        "q": "Inside a drawer = ___ a drawer.",
+        "a": ["in"]
+      },
+      {
+        "q": "The cup rests ___ the table.",
+        "a": ["on"]
+      },
+      {
+        "q": "The sofa is ___ the lamp and the plant.",
+        "a": ["between"]
+      },
+      {
+        "q": "The chair is next ___ the table.",
+        "a": ["to"]
+      },
+      {
+        "q": "These lamps ___ bright.",
+        "a": ["are"]
+      },
+      {
+        "q": "That window ___ open.",
+        "a": ["is"]
+      }
+    ],
+    "sounds": []
+  },
+  "1.4.3": {
+    "say": "Imagine showing a friend around your kitchen. Name an object, then connect it to an action.",
+    "model": "I turn on the tap. I wash a cup in the sink. Then I put it on the shelf.",
+    "forms": [
+      "The fridge is cold.",
+      "The fridge is not cold.",
+      "Is the fridge cold?"
+    ],
+    "rule": "Learn the action with its object. Open a cupboard, pull out a drawer and turn off a tap. Switch on and turn on often describe the same action for an electrical appliance. With it, say switch it on.",
+    "error": "Switch on it → Switch it on. Put a pronoun between switch and on.",
+    "te": "వస్తువు పేరుతో పాటు దానితో చేసే పనిని కూడా నేర్చుకోండి.",
+    "task": "Explain how you make tea. Name the places where you keep three things.",
+    "items": [
+      {
+        "q": "Where do you keep food cold? A ___.",
+        "a": ["fridge", "refrigerator"]
+      },
+      {
+        "q": "Water comes from a ___.",
+        "a": ["tap", "faucet"]
+      },
+      {
+        "q": "Wash dishes in a ___.",
+        "a": ["sink"]
+      },
+      {
+        "q": "Pull out a ___ to find a spoon.",
+        "a": ["drawer"]
+      },
+      {
+        "q": "Switch the lamp ___. (start it)",
+        "a": ["on"]
+      },
+      {
+        "q": "Turn the tap ___. (stop it)",
+        "a": ["off"]
+      },
+      {
+        "q": "A long seat for several people is a ___.",
+        "a": ["sofa", "couch"]
+      },
+      {
+        "q": "A light by the sofa is a ___.",
+        "a": ["lamp"]
+      },
+      {
+        "q": "Switch ___ on. (pronoun for the light)",
+        "a": ["it"]
+      },
+      {
+        "q": "A flat board for books on a wall is a ___.",
+        "a": ["shelf"]
+      }
+    ],
+    "sounds": [],
+    "words": [
+      {
+        "term": "sofa",
+        "te": "సోఫా",
+        "meaning": "a soft seat for several people",
+        "chunk": "sit on the sofa",
+        "examples": [
+          "Our sofa is blue.",
+          "Please sit on the sofa.",
+          "Can we move the sofa?"
+        ],
+        "kind": "noun"
+      },
+      {
+        "term": "lamp",
+        "te": "దీపం",
+        "meaning": "a device that gives light",
+        "chunk": "bedside lamp",
+        "examples": [
+          "The lamp is bright.",
+          "My bedside lamp is small.",
+          "Switch off the lamp."
+        ],
+        "kind": "noun"
+      },
+      {
+        "term": "clock",
+        "te": "గడియారం",
+        "meaning": "a device that shows the time",
+        "chunk": "wall clock",
+        "examples": [
+          "The clock is slow.",
+          "I bought a wall clock.",
+          "Check the clock."
+        ],
+        "kind": "noun"
+      },
+      {
+        "term": "plant",
+        "te": "మొక్క",
+        "meaning": "a living thing that grows in soil or water",
+        "chunk": "water the plant",
+        "examples": [
+          "The plant needs light.",
+          "Please water the plant.",
+          "Is this plant real?"
+        ],
+        "kind": "noun"
+      },
+      {
+        "term": "table",
+        "te": "బల్ల",
+        "meaning": "furniture with a flat top",
+        "chunk": "set the table",
+        "examples": [
+          "The table is round.",
+          "I set the table.",
+          "Leave it on the table."
+        ],
+        "kind": "noun"
+      },
+      {
+        "term": "chair",
+        "te": "కుర్చీ",
+        "meaning": "a seat for one person",
+        "chunk": "pull up a chair",
+        "examples": [
+          "My chair is comfortable.",
+          "Pull up a chair.",
+          "I need a chair."
+        ],
+        "kind": "noun"
+      },
+      {
+        "term": "fridge",
+        "te": "ఫ్రిజ్",
+        "meaning": "an appliance that keeps food cold",
+        "chunk": "open the fridge",
+        "examples": [
+          "The milk is in the fridge.",
+          "Open the fridge.",
+          "We need a new fridge."
+        ],
+        "kind": "noun"
+      },
+      {
+        "term": "sink",
+        "te": "సింక్",
+        "meaning": "a basin with a drain",
+        "chunk": "kitchen sink",
+        "examples": [
+          "The sink is full.",
+          "Clean the kitchen sink.",
+          "Is the sink leaking?"
+        ],
+        "kind": "noun"
+      },
+      {
+        "term": "tap",
+        "te": "కుళాయి",
+        "meaning": "a control for water flow",
+        "chunk": "turn off the tap",
+        "examples": [
+          "The tap is dripping.",
+          "Turn off the tap.",
+          "We replaced the tap."
+        ],
+        "kind": "noun"
+      },
+      {
+        "term": "cupboard",
+        "te": "అలమర",
+        "meaning": "a storage space with doors",
+        "chunk": "open the cupboard",
+        "examples": [
+          "The cupboard is empty.",
+          "Open the cupboard.",
+          "I put it in the cupboard."
+        ],
+        "kind": "noun"
+      },
+      {
+        "term": "drawer",
+        "te": "సొరుగు",
+        "meaning": "a sliding storage box",
+        "chunk": "top drawer",
+        "examples": [
+          "The drawer is stuck.",
+          "Look in the top drawer.",
+          "Can you close the drawer?"
+        ],
+        "kind": "noun"
+      },
+      {
+        "term": "shelf",
+        "te": "అర",
+        "meaning": "a flat support for objects",
+        "chunk": "top shelf",
+        "examples": [
+          "The shelf is high.",
+          "The cups are on the top shelf.",
+          "We need a shelf."
+        ],
+        "kind": "noun"
+      },
+      {
+        "term": "switch on",
+        "te": "ఆన్ చేయడం",
+        "meaning": "start an electrical device",
+        "chunk": "switch on the light",
+        "examples": [
+          "Switch on the fan.",
+          "Please switch on the light.",
+          "Can I switch on the radio?"
+        ],
+        "kind": "phrasal verb"
+      },
+      {
+        "term": "turn off",
+        "te": "ఆపడం",
+        "meaning": "stop a device or flow",
+        "chunk": "turn off the tap",
+        "examples": [
+          "Turn off the stove.",
+          "Please turn off the tap.",
+          "Can you turn off the television?"
+        ],
+        "kind": "phrasal verb"
+      }
+    ]
+  },
+  "1.4.4": {
+    "say": "A guest is looking for a key. Introduce it with a, then use the once you both know which key you mean.",
+    "model": "There is a key on the table. The key opens the kitchen door. Can you see it?",
+    "forms": [
+      "The key is on the table.",
+      "The key is not on the table.",
+      "Is the key on the table?"
+    ],
+    "rule": "Use a or an when introducing one unidentified thing. Use the for something your listener can identify, even on first mention if it is clear. Ask Where is it? for one object and Where are they? for several.",
+    "error": "I found key → I found a key. Use the key when you both know which one.",
+    "te": "మొదట ఒక వస్తువును పరిచయం చేసినప్పుడు a లేదా an, ఏదో తెలిసినప్పుడు the వాడండి.",
+    "task": "Guide a visitor to a lost bag. Change the bag to two keys and ask where they are.",
+    "items": [
+      {
+        "q": "I found ___ key. (first mention)",
+        "a": ["a"]
+      },
+      {
+        "q": "___ key I just mentioned is small.",
+        "a": ["the"]
+      },
+      {
+        "q": "We bought ___ armchair. (first mention)",
+        "a": ["an"]
+      },
+      {
+        "q": "Where ___ the keys?",
+        "a": ["are"]
+      },
+      {
+        "q": "Where ___ my bag?",
+        "a": ["is"]
+      },
+      {
+        "q": "We saw a lamp. ___ lamp was old.",
+        "a": ["the"]
+      },
+      {
+        "q": "I need ___ umbrella. (any one)",
+        "a": ["an"]
+      },
+      {
+        "q": "She wants ___ new desk. (any one)",
+        "a": ["a"]
+      },
+      {
+        "q": "Where ___ they?",
+        "a": ["are"]
+      },
+      {
+        "q": "Where ___ it?",
+        "a": ["is"]
+      }
+    ],
+    "sounds": []
+  },
+  "1.4.5": {
+    "say": "Picture an empty room. Listen for a large object first and use it as your anchor for the smaller ones.",
+    "model": "There is a sofa in the middle. A lamp is on its left. A plant is on its right. A clock hangs above the sofa.",
+    "forms": [
+      "The clock is above the sofa.",
+      "The clock is not above the sofa.",
+      "Is the clock above the sofa?"
+    ],
+    "rule": "Imagine you are facing the room. Start in the middle. Add left and right. Above means higher, with no contact needed. Say the layout once without reading the script.",
+    "error": "On and above are different. A clock on the wall can also be above the sofa.",
+    "te": "మధ్యలో ఉన్న వస్తువును గుర్తించి, ఎడమ కుడి వైపుల మాటలు వినండి.",
+    "task": "Describe the room from memory. Then exchange the places of the lamp and plant.",
+    "items": [
+      {
+        "q": "Which room fits better, bathroom or living room?",
+        "a": ["living room"]
+      },
+      {
+        "q": "What is in the middle?",
+        "a": ["sofa", "a sofa", "the sofa"]
+      },
+      {
+        "q": "What is on the left?",
+        "a": ["lamp", "a lamp", "the lamp"]
+      },
+      {
+        "q": "What is on the right?",
+        "a": ["plant", "a plant", "the plant"]
+      },
+      {
+        "q": "What hangs above the sofa?",
+        "a": ["clock", "a clock", "the clock"]
+      },
+      {
+        "q": "Which side is the plant on?",
+        "a": ["right", "the right"]
+      },
+      {
+        "q": "Which side is the lamp on?",
+        "a": ["left", "the left"]
+      },
+      {
+        "q": "What is below the clock?",
+        "a": ["sofa", "the sofa", "a sofa"]
+      },
+      {
+        "q": "Name the object that tells time.",
+        "a": ["clock", "a clock", "the clock"]
+      },
+      {
+        "q": "What is between the lamp and plant?",
+        "a": ["sofa", "the sofa", "a sofa"]
+      }
+    ],
+    "sounds": []
+  },
+  "1.4.6": {
+    "say": "Welcome a repair person. Describe the problem, explain the location and confirm which appliance needs attention.",
+    "model": "Please come into the kitchen. There is a leak under the sink. The tap is next to the window. Please turn off the water.",
+    "forms": [
+      "The tap is beside the window.",
+      "The tap is not beside the window.",
+      "Is the tap beside the window?"
+    ],
+    "rule": "Start with the room, give a reference point and then name the problem. For clarity, repeat the object instead of saying it when two things are possible. Ask the visitor to confirm the location.",
+    "error": "Next the window → Next to the window. Keep the whole phrase together.",
+    "te": "ముందు గది పేరు, తర్వాత సమస్య ఉన్న స్థానం చెప్పండి.",
+    "task": "Describe two rooms. Then explain a leak and ask a repair person to confirm the location.",
+    "items": [
+      {
+        "q": "What room did the visitor enter?",
+        "a": ["kitchen", "the kitchen"]
+      },
+      {
+        "q": "What should be turned off?",
+        "a": ["water", "the water"]
+      },
+      {
+        "q": "Where is the leak? Under the ___.",
+        "a": ["sink"]
+      },
+      {
+        "q": "The tap is next ___ the window.",
+        "a": ["to"]
+      },
+      {
+        "q": "There ___ two windows.",
+        "a": ["are"]
+      },
+      {
+        "q": "She ___ the tap every day. (check)",
+        "a": ["checks"]
+      },
+      {
+        "q": "Near me, two tools: ___ tools.",
+        "a": ["these"]
+      },
+      {
+        "q": "I see ___ leak. (first mention)",
+        "a": ["a"]
+      },
+      {
+        "q": "Is there ___ water left? (some or any, neutral question)",
+        "a": ["any"]
+      },
+      {
+        "q": "Where ___ the tools?",
+        "a": ["are"]
+      }
+    ],
+    "sounds": []
+  }
+}

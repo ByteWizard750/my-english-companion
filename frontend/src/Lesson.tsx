@@ -99,7 +99,9 @@ function Drill({ l, r, send, a }: Props & { a: Exercise }) {
   return (
     <>
       <div className="between">
-        <b className="kicker">{r.repair ? "Targeted practice" : a.kind}</b>
+        <b className="kicker" data-kind={a.kind}>
+          {r.repair ? "Targeted practice" : a.kind}
+        </b>
         <small>
           {r.stage === "Build"
             ? r.index < 2
@@ -254,6 +256,23 @@ function Drill({ l, r, send, a }: Props & { a: Exercise }) {
             </p>
           ) : (
             <>
+              {answer.trim() && (
+                <div className="diff">
+                  Your answer ·{" "}
+                  {answer
+                    .split(/\s+/)
+                    .map((w, i) =>
+                      a.accept.some(
+                        (t) =>
+                          t.toLowerCase().split(/\s+/)[i] === w.toLowerCase(),
+                      ) ? (
+                        <span key={i}>{w} </span>
+                      ) : (
+                        <mark key={i}>{w} </mark>
+                      ),
+                    )}
+                </div>
+              )}
               <p>
                 {value.toLowerCase() === "visitted"
                   ? "Spelling tip • use a single t before -ed."
@@ -459,14 +478,12 @@ export function LessonView({ solo }: { solo: boolean }) {
             ? l.questions.length
             : 1;
   return (
-    <div className="classroom">
+    <div className="classroom" data-scene={r.paused ? "Paused" : s}>
       <div className="between">
         <Link className="quiet" to="/journey">
           ← Journey
         </Link>
-        <b>
-          {l.id} · {l.title}
-        </b>
+        <b>{l.title}</b>
         {!r.paused && s !== "Complete" && (
           <button
             className="quiet"
@@ -484,10 +501,31 @@ export function LessonView({ solo }: { solo: boolean }) {
       />
       <div className={"classgrid " + (speaking ? "oral" : "")}>
         <aside className="faculty">
-          <Maya state={mood} />
+          <Maya state={mood} animated />
           <div>
             <b>Maya</b>
             <small>Scripted teacher</small>
+            <p>
+              {r.paused
+                ? "Take your time."
+                : s === "Complete"
+                  ? "Let’s revisit this in your next review."
+                  : s === "Understand"
+                    ? "Watch the pattern, then try it aloud."
+                    : speaking
+                      ? "Say it in your own voice."
+                      : r.feedback && !reached(r)
+                        ? "Let’s try a different approach."
+                        : s === "Assessment"
+                          ? "Try this one independently."
+                          : s === "Revision"
+                            ? "What do you remember?"
+                            : s === "Introduction"
+                              ? "Ready? Let’s work through this together."
+                              : r.feedback
+                                ? "That’s it. Say the sentence aloud."
+                                : l.objective}
+            </p>
           </div>
         </aside>
         <article key={[s, r.index, r.repair, r.paused].join("-")}>
@@ -587,6 +625,9 @@ export function LessonView({ solo }: { solo: boolean }) {
           )}
           <Link className="quiet" to="/studio">
             <AudioLines /> Pronunciation Studio
+          </Link>
+          <Link to="/notebook" className="quiet">
+            My English Notebook
           </Link>
         </article>
       </div>

@@ -29,9 +29,10 @@ export default defineConfig({
       },
       workbox: {
         navigateFallbackAllowlist: [
-          /^\/(?:welcome|tutor|journey|lesson|practise|studio|activity|progress|profile)?(?:\?.*)?$/,
+          /^\/(?:class|course|notebook|unit|welcome|tutor|journey|lesson|practise|studio|activity|progress|profile)?(?:\?.*)?$/,
         ],
         globPatterns: [
+          "studio/*.webp",
           "assets/*.{js,css,woff2,svg}",
           "index.html",
           "registerSW.js",

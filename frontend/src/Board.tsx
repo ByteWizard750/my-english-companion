@@ -1,5 +1,8 @@
 import { useState } from "react";
 import {
+  Sunrise,
+  Coffee,
+  Bus,
   CookingPot,
   Refrigerator,
   Utensils,
@@ -94,6 +97,56 @@ export function Blocks({ l }: { l: Lesson }) {
     </div>
   );
 }
+export function Morning({ past }: { past: boolean }) {
+  const [step, choose] = useState(0),
+    [swap, toggle] = useState(false);
+  const scenes = [
+    { icon: Sunrise, action: ["wake", "wakes", "woke"], end: "up at six" },
+    { icon: Coffee, action: ["drink", "drinks", "drank"], end: "tea" },
+    { icon: Bus, action: ["take", "takes", "took"], end: "the bus to work" },
+  ];
+  const { icon: Icon, action, end } = scenes[step];
+  const subject = past ? "She" : swap ? "She" : "I";
+  const word = action[past ? (swap ? 1 : 2) : Number(swap)];
+  const when = past && !swap ? "Yesterday" : "Every morning";
+  return (
+    <details className="morning">
+      <summary>Mini story · A morning in three scenes</summary>
+      <div className="bank">
+        {scenes.map(({ icon: Symbol }, i) => (
+          <button
+            key={i}
+            aria-label={["Wake up", "Breakfast", "Commute"][i]}
+            aria-pressed={step === i}
+            onClick={() => choose(i)}
+          >
+            <Symbol /> {["Wake up", "Breakfast", "Commute"][i]}
+          </button>
+        ))}
+      </div>
+      <div key={step} className="storyBeat">
+        <Icon size={40} />
+        <p aria-live="polite">
+          {when}, {subject === "She" ? "she" : subject}{" "}
+          <mark key={word}>{word}</mark> {end}.
+        </p>
+      </div>
+      <button className="quiet" onClick={() => toggle(!swap)}>
+        {past
+          ? swap
+            ? "Move to yesterday"
+            : "Make it a habit"
+          : swap
+            ? "Switch to I"
+            : "Switch to she"}
+      </button>
+      <Listen
+        text={when + ", " + subject + " " + word + " " + end + "."}
+        label="Hear the scene"
+      />
+    </details>
+  );
+}
 export function Board({ l }: { l: Lesson }) {
   const [time, set] = useState(l.id === "G10" ? 0 : 1),
     [count, replay] = useState(0),
@@ -129,6 +182,9 @@ export function Board({ l }: { l: Lesson }) {
                   {label}
                 </button>
               ))}
+            </div>
+            <div className="rail" aria-hidden>
+              <i style={{ left: time * 33.33 + 16.66 + "%" }} />
             </div>
             <div className="example" key={time}>
               <span aria-live="polite">
@@ -176,6 +232,7 @@ export function Board({ l }: { l: Lesson }) {
       </div>
       {l.id === "K1" && <Pantry />}
       <p>{l.rule}</p>
+      {tense && <Morning past={l.id === "G10"} />}
       <div className="bank">
         <Listen
           text={l.blocks.join(" ") + ". " + l.rule}
