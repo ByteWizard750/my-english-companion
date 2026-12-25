@@ -14,6 +14,8 @@ import {
 import { Settings, defaults, Dialog, Assistance } from "./ui";
 import { Home, Journey, Progress, Profile } from "./Pages";
 import { Welcome } from "./Welcome";
+import { DailyQuiz } from "./DailyQuiz";
+import { MayaClassroom } from "./MayaClassroom";
 const Academy = lazy(() => import("./Academy"));
 const Session = lazy(() => import("./Session"));
 const tabs = [
@@ -127,6 +129,8 @@ export function App() {
               ))}
               <Route path="/progress" element={<Progress />} />
               <Route path="/profile" element={<Profile />} />
+              <Route path="/quiz" element={<DailyQuiz />} />
+              <Route path="/maya" element={<MayaClassroom />} />
               {["lesson", "studio", "activity", "tutor"].map((path) => (
                 <Route
                   key={path}

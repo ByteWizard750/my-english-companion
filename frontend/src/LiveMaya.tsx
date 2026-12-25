@@ -96,9 +96,11 @@ function Board({ reply: r }: { reply: Reply }) {
 export function LiveMaya({
   lesson,
   conversation = false,
+  voiceFirst = false,
 }: {
   lesson: string;
   conversation?: boolean;
+  voiceFirst?: boolean;
 }) {
   const { student, csrf } = useAccount();
   const [open, toggle] = useState(false),
@@ -111,7 +113,11 @@ export function LiveMaya({
   const [history, remember] = useState<{ user: string; maya: string }[]>([]),
     [later, defer] = useState(true),
     [mixed, mix] = useState(false);
-  const [voiceMode, enable] = useState(conversation),
+  const callDefault = conversation || voiceFirst;
+  const [voiceMode, enable] = useState(Boolean(student?.maya?.voice)),
+    [autoListen, setAutoListen] = useState(callDefault),
+    [handsFree, setHandsFree] = useState(callDefault),
+    [showType, setShowType] = useState(!callDefault),
     [consent, agree] = useState(false);
   const [playback, replay] = useState(0);
   const [clips, save] = useState<Record<string, string>>({}),
@@ -120,11 +126,19 @@ export function LiveMaya({
   const controller = useRef<AbortController | null>(null),
     rec = useRef<MediaRecorder | null>(null),
     timer = useRef(0),
+    vadTimer = useRef(0),
+    vadCtx = useRef<AudioContext | null>(null),
     root = useRef<HTMLElement>(null);
   function cancel() {
     controller.current?.abort();
     controller.current = null;
     clearTimeout(timer.current);
+    clearInterval(vadTimer.current);
+    vadTimer.current = 0;
+    if (vadCtx.current) {
+      void vadCtx.current.close().catch(() => {});
+      vadCtx.current = null;
+    }
     const r = rec.current;
     rec.current = null;
     if (r) {
@@ -208,10 +222,11 @@ export function LiveMaya({
             : "Connection interrupted or audio unsupported. Type instead.",
       );
   }
-  async function ask(review = false) {
-    if (busy || (!review && !question.trim())) return;
+  async function ask(review = false, overrideText?: string) {
+    const rawText = (overrideText ?? question).trim();
+    if (busy || (!review && !rawText)) return;
     const c = begin("Thinking"),
-      message = review ? "Review our recent practice" : question.trim();
+      message = review ? "Review our recent practice" : rawText;
     try {
       const { result: r } = await request(c, "ask", {
         lesson,
@@ -236,7 +251,10 @@ export function LiveMaya({
       save({});
       select("");
       finish(c);
-      if (voiceMode && student?.maya?.voice) void speak("en-IN", r.say, true);
+      if (voiceMode && student?.maya?.voice) {
+        const full = r.followUp ? `${r.say} ${r.followUp}` : r.say;
+        void speak("en-IN", full.length <= 360 ? full : r.say, true);
+      }
       root.current
         ?.querySelector(".liveHead")
         ?.scrollIntoView({ block: "start" });
@@ -295,6 +313,14 @@ export function LiveMaya({
               consent,
               mode: mixed ? "codemix" : "verbatim",
             });
+            const heardText = result.transcript.trim();
+            if (handsFree && voiceMode && heardText) {
+              finish(c);
+              edit("");
+              confirm(false);
+              void ask(false, heardText);
+              return;
+            }
             root.current?.querySelector("details")?.removeAttribute("open");
             requestAnimationFrame(() =>
               root.current?.querySelector("textarea")?.focus(),
@@ -308,6 +334,40 @@ export function LiveMaya({
         };
         r.start();
         status("Listening");
+        // Gentle client-side silence stop (2.0 s after speech begins) when AudioContext is available.
+        try {
+          const ac = new AudioContext();
+          vadCtx.current = ac;
+          const src = ac.createMediaStreamSource(stream);
+          const meter = ac.createAnalyser();
+          meter.fftSize = 512;
+          src.connect(meter);
+          const buf = new Float32Array(512);
+          let spokeAt = 0;
+          let lastVoice = 0;
+          vadTimer.current = window.setInterval(() => {
+            if (r.state !== "recording") {
+              clearInterval(vadTimer.current);
+              vadTimer.current = 0;
+              return;
+            }
+            meter.getFloatTimeDomainData(buf);
+            let sum = 0;
+            for (let i = 0; i < buf.length; i++) sum += buf[i] * buf[i];
+            const rms = Math.sqrt(sum / buf.length);
+            const now = Date.now();
+            if (rms > 0.025) {
+              if (!spokeAt) spokeAt = now;
+              lastVoice = now;
+            } else if (spokeAt && now - lastVoice > 1800 && autoListen) {
+              clearInterval(vadTimer.current);
+              vadTimer.current = 0;
+              r.stop();
+            }
+          }, 120);
+        } catch {
+          // Manual stop remains available if AudioContext is unsupported.
+        }
         timer.current = window.setTimeout(() => {
           if (r.state === "recording") r.stop();
         }, 19000);
@@ -350,6 +410,13 @@ export function LiveMaya({
         className="launchMaya"
         onClick={() => {
           stopVoice();
+          if (callDefault && student?.maya?.voice) {
+            agree(true);
+            enable(true);
+            setAutoListen(true);
+            setHandsFree(true);
+            setShowType(false);
+          }
           toggle(true);
         }}
       >
@@ -371,34 +438,96 @@ export function LiveMaya({
         {conversation ? "End practice" : "Return to lesson"}
       </button>
       <div className="liveHead">
-        <Maya
-          animated
-          state={
-            phase === "Listening"
-              ? "listening"
-              : busy
-                ? "thinking"
-                : reply?.quote
-                  ? "correcting"
-                  : reply
-                    ? "asking"
-                    : "greeting"
+        <button
+          type="button"
+          className="mayaTap"
+          aria-label={
+            phase === "Speaking" ? "Interrupt Maya and speak" : "Maya portrait"
           }
-        />
+          onClick={() => {
+            if (phase === "Speaking") {
+              stopVoice();
+              status("Ready");
+              if (consent && !question.trim()) void hear();
+            }
+          }}
+        >
+          <Maya
+            animated
+            state={
+              phase === "Listening"
+                ? "listening"
+                : busy
+                  ? "thinking"
+                  : reply?.quote
+                    ? "correcting"
+                    : reply
+                      ? "asking"
+                      : "greeting"
+            }
+          />
+        </button>
         <div>
           <small>AI · Synthetic practice</small>
           <h2>Maya</h2>
-          <strong role="status">{phase}</strong>
+          <div className="orbRow">
+            <span
+              aria-hidden
+              className={
+                "voiceOrb " +
+                (phase === "Listening"
+                  ? "listening"
+                  : phase === "Speaking"
+                    ? "speaking"
+                    : busy
+                      ? "thinking"
+                      : "resting")
+              }
+            />
+            <strong role="status">
+              {phase}
+              {busy ? "…" : ""}
+            </strong>
+          </div>
+          {phase === "Speaking" && <small>Tap Maya to interrupt</small>}
         </div>
       </div>
       {student.maya.voice && (
-        <button
-          aria-pressed={voiceMode}
-          disabled={busy}
-          onClick={() => enable(!voiceMode)}
-        >
-          Voice mode · {voiceMode ? "On" : "Off"}
-        </button>
+        <div className="liveRow">
+          <button
+            aria-pressed={handsFree}
+            disabled={busy}
+            onClick={() => {
+              const next = !handsFree;
+              setHandsFree(next);
+              setAutoListen(next);
+              if (next) {
+                enable(true);
+                setShowType(false);
+              } else {
+                setShowType(true);
+              }
+            }}
+          >
+            {handsFree ? "Hands-free call · On" : "Hands-free call · Off"}
+          </button>
+          <button
+            aria-pressed={showType}
+            disabled={busy}
+            onClick={() => setShowType(!showType)}
+          >
+            {showType ? "Hide typing" : "Type instead"}
+          </button>
+          {!handsFree && (
+            <button
+              aria-pressed={voiceMode}
+              disabled={busy}
+              onClick={() => enable(!voiceMode)}
+            >
+              Voice · {voiceMode ? "On" : "Off"}
+            </button>
+          )}
+        </div>
       )}
       <details key={reply ? "reply" : "start"} open={!reply}>
         <summary>Practice settings · {scene}</summary>
@@ -488,11 +617,23 @@ export function LiveMaya({
                   clip={clips[playing]}
                   auto
                   label="Replay"
-                  onPhase={(v) =>
+                  onPhase={(v) => {
                     status((p) =>
                       v ? "Speaking" : p === "Speaking" ? "Ready" : p,
-                    )
-                  }
+                    );
+                    if (
+                      !v &&
+                      voiceMode &&
+                      autoListen &&
+                      consent &&
+                      !transcribed &&
+                      !question.trim()
+                    ) {
+                      window.setTimeout(() => {
+                        if (!controller.current && !rec.current) void hear();
+                      }, 450);
+                    }
+                  }}
                 />
               )}
             </>
@@ -516,19 +657,21 @@ export function LiveMaya({
           void ask();
         }}
       >
-        <label>
-          {transcribed
-            ? "Check the transcript. Keep your original words, including mistakes."
-            : "Your turn"}
-          <textarea
-            rows={2}
-            maxLength={480}
-            disabled={busy}
-            value={question}
-            onChange={(e) => edit(e.target.value)}
-          />
-        </label>
-        {student.maya.voice && !transcribed && (
+        {showType && (
+          <label>
+            {transcribed
+              ? "Check the transcript. Keep your original words, including mistakes."
+              : "Your turn"}
+            <textarea
+              rows={2}
+              maxLength={480}
+              disabled={busy}
+              value={question}
+              onChange={(e) => edit(e.target.value)}
+            />
+          </label>
+        )}
+        {student.maya.voice && !transcribed && !handsFree && (
           <>
             <label>
               <input
@@ -556,11 +699,12 @@ export function LiveMaya({
           {phase === "Listening" ? (
             <button
               type="button"
+              className="callMic listening"
               onClick={() => {
                 if (rec.current?.state === "recording") rec.current.stop();
               }}
             >
-              <Square size={16} /> Stop recording
+              <Square size={18} /> Stop &amp; send
             </button>
           ) : (
             !busy &&
@@ -568,10 +712,12 @@ export function LiveMaya({
             student.maya.voice && (
               <button
                 type="button"
+                className={handsFree ? "callMic" : ""}
                 disabled={!!question || !consent}
                 onClick={hear}
               >
-                <Mic size={18} /> Speak · 19s
+                <Mic size={20} />{" "}
+                {phase === "Speaking" ? "Interrupt & speak" : "Speak · 19s"}
               </button>
             )
           )}
@@ -597,14 +743,16 @@ export function LiveMaya({
               Cancel
             </button>
           ) : (
-            <button
-              type="submit"
-              className="primary"
-              disabled={!question.trim()}
-            >
-              <Send size={16} />
-              {transcribed ? "Confirm and send" : "Ask Maya"}
-            </button>
+            (showType || transcribed) && (
+              <button
+                type="submit"
+                className="primary"
+                disabled={!question.trim()}
+              >
+                <Send size={16} />
+                {transcribed ? "Confirm and send" : "Ask Maya"}
+              </button>
+            )
           )}
         </div>
       </form>

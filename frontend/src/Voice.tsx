@@ -61,7 +61,7 @@ export function Voice({
       meter: AnalyserNode;
     } | null>(null);
   const [phase, set] = useState("ready"),
-    [rate, speed] = useState(0.85);
+    [rate, speed] = useState(1);
   const active = phase === "playing";
   useEffect(() => {
     const audio = ref.current!;

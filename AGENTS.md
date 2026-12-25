@@ -15,3 +15,9 @@ Work locally by phase. Run checks, report, await independent review, resolve cor
 ## Consolidated delivery
 Use one comprehensive implementation prompt per major phase and sequence internal work autonomously. Finish feasible work and report concisely. Reserve requests for consequential decisions. No intermediate subphase approvals. Commit and push only after independent approval and explicit authorisation.
 Follow docs/ROADMAP.md: 0 foundation → 0.5 research, evaluation and selection → 1 premium mobile UI/UX → 2 auth and onboarding → 3 tutor and voice → 4 pronunciation → 5 Telugu bridge and interactive lessons → 6 adaptive learning and memory → 7 gamification and analytics → 8 testing, optimisation and deployment → 9 feedback and improvements. Unvalidated providers do not block independent UI work.
+
+## Authoritative references & current status
+- **Architecture & evaluation:** `docs/ARCHITECTURE.md` (v2 Revision 2), `docs/DECISIONS.md`, `docs/ROADMAP.md`, `docs/VALIDATION_PLAN.md`.
+- **Education blueprints:** `docs/EDUCATION_V4.md` (supersedes v3 curriculum; ends at §8 — §§9–18 missing), `docs/EDUCATION_V3.md`.
+- **Phase reports:** `docs/PHASE_2_REPORT.md`, `docs/ACADEMY_TRANSFORMATION_REPORT.md`, `docs/PHASE_3_REPORT.md`, `docs/PHASE_4_REPORT.md`.
+- **Status:** Phase 0–3 + Academy v4 + partial Phase 4 Sound Studio v1 verified and committed at `36b7155` on `feature/phase-2-personalised-learning` (local checkpoint `checkpoint/phase4-v1`). Live scored pronunciation assessment remains blocked on Azure Speech access, spending/consent approval, and human calibration.

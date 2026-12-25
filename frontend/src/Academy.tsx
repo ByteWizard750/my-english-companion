@@ -775,7 +775,12 @@ function Class({ id }: { id: string }) {
   }, [stage, i]);
   const next = u.sequence.find((y) => !work[y.id]?.completed);
   const playModel = (
-    <Voice clip={id + "-model"} label="Play example" heard={() => hear(true)} />
+    <Voice
+      clip={id + "-model"}
+      label="Play example"
+      auto
+      heard={() => hear(true)}
+    />
   );
   return (
     <>
@@ -788,7 +793,7 @@ function Class({ id }: { id: string }) {
         </Link>
       </div>
       <h1>{l.title}</h1>
-      <LiveMaya lesson={id} />
+      <LiveMaya lesson={id} voiceFirst />
       <StudioLink id={id} />
       <progress
         aria-label="Lesson stages"
@@ -817,7 +822,7 @@ function Class({ id }: { id: string }) {
           {stage === "intro" ? (
             <>
               {id === "1.1.1" && <Voice clip="welcome" label="Greeting" />}
-              <Voice clip={id} label="Hear introduction" />
+              <Voice clip={id} label="Hear introduction" auto />
               <h2>
                 {test
                   ? "Unit check"

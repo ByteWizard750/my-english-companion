@@ -181,3 +181,71 @@ main:has(> .liveMaya) > :not(.liveMaya, h1) {
 .course4:has(> .liveMaya) > a.quiet {
   display: none;
 }
+.liveMaya .mayaTap {
+  background: transparent;
+  border: 0;
+  padding: 0;
+  border-radius: 50%;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+.liveMaya .orbRow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.liveMaya .voiceOrb {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #cbb4e8;
+  display: inline-block;
+  flex-shrink: 0;
+}
+.liveMaya .voiceOrb.listening {
+  background: #6ee7b7;
+  box-shadow: 0 0 0 6px #6ee7b744;
+  animation: orbPulse 1.4s ease-in-out infinite;
+}
+.liveMaya .voiceOrb.thinking {
+  background: #fcd34d;
+  animation: orbPulse 0.9s ease-in-out infinite;
+}
+.liveMaya .voiceOrb.speaking {
+  background: #ffe3b1;
+  box-shadow: 0 0 0 5px #ffe3b144;
+  animation: orbPulse 0.7s ease-in-out infinite;
+}
+@keyframes orbPulse {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 0.9;
+  }
+  50% {
+    transform: scale(1.25);
+    opacity: 1;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .liveMaya .voiceOrb {
+    animation: none !important;
+  }
+}
+.still .liveMaya .voiceOrb {
+  animation: none !important;
+}
+.liveMaya .callMic {
+  min-height: 58px;
+  padding: 12px 24px;
+  border-radius: 999px;
+  background: #55338a;
+  color: white;
+  border: 0;
+  font-size: 1.05rem;
+  box-shadow: 0 6px 20px #55338a40;
+}
+.liveMaya .callMic.listening {
+  background: #0f766e;
+  box-shadow: 0 0 0 8px #14b8a630;
+}

@@ -5,6 +5,8 @@ const Compass = lazy(() =>
 import { useAccount, Setup } from "./account";
 import { useContext, useState } from "react";
 import { Link } from "react-router-dom";
+import { DailyQuizCard } from "./DailyQuiz";
+import "./mayaClass.css";
 import {
   AudioLines,
   HeartHandshake,
@@ -79,8 +81,35 @@ export function Home() {
       </div>
       {student ? (
         <>
+          <section className="mcHomeHero">
+            <Maya animated state="greeting" />
+            <h1>Good to see you, {student.profile.name}</h1>
+            <p>Today · {student.profile.minutes} minutes · Simple Past</p>
+            <Link className="mcStartBtn" to="/maya">
+              Start with Maya →
+            </Link>
+          </section>
+          <div className="mcQuickGrid">
+            <Link className="mcQuickCard" to="/tutor">
+              <span>Live voice call</span>
+              <small>Talk freely with Maya</small>
+            </Link>
+            <Link className="mcQuickCard" to="/quiz">
+              <span>Daily quiz</span>
+              <small>5 quick questions</small>
+            </Link>
+            <Link className="mcQuickCard" to="/studio">
+              <span>Sound Studio</span>
+              <small>20 pronunciation topics</small>
+            </Link>
+            <Link className="mcQuickCard" to="/journey">
+              <span>Course map</span>
+              <small>All units &amp; Notebook</small>
+            </Link>
+          </div>
+          <DailyQuizCard />
           <Compass />
-          <details open>
+          <details>
             <summary>Earlier practice · {l.title}</summary>
             <p>{l.objective}</p>
             <Link className="quiet" to={href(l)}>

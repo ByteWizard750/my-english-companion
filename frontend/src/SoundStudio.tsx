@@ -7,6 +7,7 @@ import { dateLabel } from "./director";
 import { Maya } from "./Maya";
 import { Voice, stopVoice } from "./Voice";
 import { encodeTurn } from "./record";
+import { contourPath, extractPitchContour } from "./pitch";
 import data from "./v4.json";
 import "./sounds.css";
 
@@ -141,6 +142,7 @@ function Diagram({ x }: { x: Focus }) {
 function Recorder({ x, onSave }: { x: Focus; onSave: () => Promise<boolean> }) {
   const [phase, set] = useState("ready"),
     [clip, save] = useState(""),
+    [contour, setContour] = useState(""),
     [note, tell] = useState(""),
     [attempt, count] = useState(0),
     [mode, pick] = useState(0);
@@ -168,6 +170,7 @@ function Recorder({ x, onSave }: { x: Focus; onSave: () => Promise<boolean> }) {
   function clear() {
     release();
     save("");
+    setContour("");
     tell("");
     set("ready");
   }
@@ -211,6 +214,7 @@ function Recorder({ x, onSave }: { x: Focus; onSave: () => Promise<boolean> }) {
             if (v >= 32750 && v <= 32786) peaks++;
           }
           save("data:audio/wav;base64," + wav);
+          setContour(contourPath(extractPitchContour(wav)));
           count((a) => a + 1);
           tell(
             (n / 16000).toFixed(1) +
@@ -298,6 +302,36 @@ function Recorder({ x, onSave }: { x: Focus; onSave: () => Promise<boolean> }) {
       {clip && (
         <>
           <Voice clip={clip} label="Play my take" />
+          {contour && (
+            <figure className="contour">
+              <svg
+                viewBox="0 0 240 64"
+                role="img"
+                aria-label="Descriptive pitch contour of your recording"
+              >
+                <line
+                  x1="0"
+                  y1="32"
+                  x2="240"
+                  y2="32"
+                  stroke="#d5cce0"
+                  strokeDasharray="4 4"
+                />
+                <path
+                  d={contour}
+                  fill="none"
+                  stroke="#114342"
+                  strokeWidth="2.5"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                />
+              </svg>
+              <figcaption>
+                Descriptive pitch contour (rise and fall only) — not a
+                pronunciation score.
+              </figcaption>
+            </figure>
+          )}
           <p>Take {attempt} · No speech score. Listen for the contrast.</p>
         </>
       )}

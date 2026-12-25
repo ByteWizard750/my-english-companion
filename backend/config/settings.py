@@ -71,6 +71,8 @@ MAYA_TEST_USER = os.getenv("MAYA_TEST_USER", "")
 MAYA_TUTOR = os.getenv("MAYA_TUTOR", "gemini")
 MAYA_SPEECH = os.getenv("MAYA_SPEECH") == "sarvam"
 MAYA_RECOGNIZER = os.getenv("MAYA_RECOGNIZER", "sarvam")
+MAYA_ASSESSMENT_PROVIDER = os.getenv("MAYA_ASSESSMENT_PROVIDER", "")
+MAYA_ASSESSMENT_LOCALE = os.getenv("MAYA_ASSESSMENT_LOCALE", "en-us")
 
 # Synthetic pilot only. Rolling request caps include failures and reservations.
 MAYA_DEV_MINUTE = int(os.getenv("MAYA_DEV_MINUTE", "15"))
